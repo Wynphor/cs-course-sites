@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "explainer",
+  "quality": "showcase",
+  "startedAt": "2026-11-18T12:02:02.638Z",
+  "specification": {
+    "path": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\maps\\reading0.archify.md",
+    "sha256": "3825f197aa4c5a898d0eba2be833fbf5566d486bd889ac6e7f1df40679c84b8a",
+    "bytes": 898
+  },
+  "artifact": {
+    "path": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\maps\\reading0.html",
+    "sha256": "21a733bf9cbb77a18e325edb3afa9a94c1b2d1559ae28a52f9792ec1dd788602",
+    "bytes": 508775
+  },
+  "stages": {
+    "browser-check": {
+      "status": "not-run",
+      "execution": "not-requested"
+    },
+    "validate": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": null,
+      "execution": "embedded-in-deliver",
+      "command": [
+        "D:\\Program Files\\nodejs\\node.exe",
+        "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\vendor\\archify-main\\archify\\bin\\archify.mjs",
+        "deliver",
+        "explainer",
+        "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\maps\\reading0.archify.md",
+        "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\maps\\reading0.html",
+        "--quality",
+        "showcase",
+        "--json"
+      ],
+      "receipt": {
+        "schemaVersion": 1,
+        "ok": true,
+        "command": "validate",
+        "specification": {
+          "sha256": "3825f197aa4c5a898d0eba2be833fbf5566d486bd889ac6e7f1df40679c84b8a",
+          "bytes": 898
+        },
+        "validation": {
+          "checksPassed": 4,
+          "checkCount": 4,
+          "compositionProfile": "showcase",
+          "compositionStatus": "pass",
+          "errors": 0,
+          "warnings": 0
+        }
+      }
+    },
+    "deliver": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": 914,
+      "command": [
+        "D:\\Program Files\\nodejs\\node.exe",
+        "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\vendor\\archify-main\\archify\\bin\\archify.mjs",
+        "deliver",
+        "explainer",
+        "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\maps\\reading0.archify.md",
+        "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\maps\\reading0.html",
+        "--quality",
+        "showcase",
+        "--json"
+      ],
+      "receipt": {
+        "schemaVersion": 1,
+        "receiptId": "f3af103d-2df6-4753-a667-8cc367dceb83",
+        "ok": true,
+        "command": "deliver",
+        "type": "explainer",
+        "input": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\maps\\reading0.archify.md",
+        "output": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\maps\\reading0.html",
+        "explainer": {
+          "preparedSha256": "f91d9be8ed1920adb97618e5daa28564e84abe21e53c13f30dc974e15a4a8da7",
+          "dependencies": [
+            {
+              "kind": "diagram-spec",
+              "id": "learning-flow",
+              "inline": true,
+              "sha256": "9e817410e387bdb9a4b402e971087b1dfd84f050c7fb5ed28c6a1f46ac2f6374",
+              "bytes": 841
+            }
+          ]
+        },
+        "specification": {
+          "sha256": "3825f197aa4c5a898d0eba2be833fbf5566d486bd889ac6e7f1df40679c84b8a",
+          "bytes": 898
+        },
+        "artifact": {
+          "sha256": "21a733bf9cbb77a18e325edb3afa9a94c1b2d1559ae28a52f9792ec1dd788602",
+          "bytes": 508775
+        },
+        "validation": {
+          "checksPassed": 4,
+          "checkCount": 4,
+          "compositionProfile": "showcase",
+          "compositionStatus": "pass",
+          "errors": 0,
+          "warnings": 0
+        },
+        "update": {
+          "status": "unavailable",
+          "installedVersion": null,
+          "availableVersion": null,
+          "releaseNotes": null,
+          "checkedAt": null,
+          "source": null,
+          "noticeRequired": false,
+          "noticeText": null,
+          "reason": "disabled"
+        }
+      }
+    },
+    "check": {
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": 303,
+      "command": [
+        "D:\\Program Files\\nodejs\\node.exe",
+        "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\vendor\\archify-main\\archify\\bin\\archify.mjs",
+        "check",
+        "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\maps\\reading0.html",
+        "--require-provenance"
+      ],
+      "receipt": {
+        "ok": true,
+        "file": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\maps\\reading0.html",
+        "family": "explainer",
+        "artifact": {
+          "sha256": "21a733bf9cbb77a18e325edb3afa9a94c1b2d1559ae28a52f9792ec1dd788602",
+          "bytes": 508775
+        },
+        "checks": [
+          {
+            "name": "explainer_structure",
+            "ok": true,
+            "details": [
+              "29 unique DOM IDs"
+            ]
+          },
+          {
+            "name": "explainer_payload_identity",
+            "ok": true,
+            "details": []
+          },
+          {
+            "name": "explainer_dependencies",
+            "ok": true,
+            "details": [
+              "1 frozen dependencies"
+            ]
+          },
+          {
+            "name": "explainer_native_diagrams",
+            "ok": true,
+            "details": [
+              "learning-flow: pass"
+            ]
+          }
+        ],
+        "composition": {
+          "schemaVersion": 1,
+          "profile": "showcase",
+          "status": "pass",
+          "summary": {
+            "errors": 0,
+            "warnings": 0
+          },
+          "issues": [],
+          "nativeDiagrams": [
+            {
+              "id": "learning-flow",
+              "receipt": {
+                "ok": true,
+                "file": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\archify-explainer-check-rrFIrZ\\child.html",
+                "artifact": {
+                  "sha256": "9a1399377fb52c97bbf6a753c77f8f84568c90e8608398b116602c4fd46fb742",
+                  "bytes": 827755
+                },
+                "checks": [
+                  {
+                    "name": "single_svg",
+                    "ok": true,
+                    "details": [
+                      "found 1 <svg> block(s)"
+                    ]
+                  },
+                  {
+                    "name": "finite_svg",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "orthogonal_arrows",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "label_route_clearance",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "relationship_crossings",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "relationship_corridors",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "container_border_runs",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "route_rhythm",
+                    "ok": true,
+                    "details": []
+                  },
+                  {
+                    "name": "legend_clearance",
+                    "ok": true,
+                    "details": []
+                  }
+                ],
+                "composition": {
+                  "schemaVersion": 1,
+                  "profile": "showcase",
+                  "status": "pass",
+                  "summary": {
+                    "errors": 0,
+                    "warnings": 0
+                  },
+                  "metrics": {
+                    "properCrossings": 0,
+                    "resolvedCrossovers": 0,
+                    "ambiguousCorridors": 0,
+                    "arrowheadCollisions": 0,
+                    "containerBorderRuns": 0,
+                    "labelRouteClearanceIssues": 0,
+                    "labelCanvasOverflowIssues": 0,
+                    "minLabelRouteClearance": null,
+                    "desktopReadabilityIssues": 0,
+                    "viewportHeightIssues": 0,
+                    "minProjectedNodeTextPx": 11,
+                    "maxBends": 0,
+                    "routesOverSuggestedBends": 0,
+                    "maxStretch": 1,
+                    "routesOverSuggestedStretch": 0,
+                    "minSegmentPx": 32,
+                    "minInteriorSegmentPx": null,
+                    "shortSegmentCount": 0,
+                    "shortEndpointSegmentCount": 0,
+                    "shortInteriorSegmentCount": 0,
+                    "microSegmentCount": 0
+                  },
+                  "suggestedLimits": {
+                    "bendsPerRelationship": 2,
+                    "stretch": 1.35,
+                    "segmentPx": 16,
+                    "microSegmentPx": 8
+                  },
+                  "routeReview": {
+                    "crossings": [],
+                    "detours": []
+                  },
+                  "leadingSpace": {
+                    "measured": false,
+                    "reviewSuggested": false
+                  },
+                  "desktopReadability": {
+                    "budgetBasis": "legacy-930",
+                    "readerContract": "declared-wide-v1",
+                    "availableDiagramWidth": 930,
+                    "actualBudgetPx": 930,
+                    "limit": "legacy",
+                    "requestedTargetPx": null,
+                    "requestedTargetMet": null,
+                    "hardFloorPx": 6,
+                    "hardFloorMet": true,
+                    "minimumOwner": {
+                      "kind": "node",
+                      "id": "n0"
+                    },
+                    "minimumSourceTextPx": 11,
+                    "minimumProjectedTextPx": 11,
+                    "semanticTextCount": 5
+                  },
+                  "issues": []
+                }
+              }
+            }
+          ]
+        },
+        "diagnostics": [],
+        "provenance": "current",
+        "deliveryReceiptId": "f3af103d-2df6-4753-a667-8cc367dceb83"
+      }
+    }
+  },
+  "browserCheck": {
+    "requested": false,
+    "ran": false
+  },
+  "diagnostics": [],
+  "evidence": {
+    "receipt": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\maps\\reading0.finalize.json",
+    "summaryReceipt": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\maps\\reading0.finalize-summary.json"
+  },
+  "visualReview": "not-requested",
+  "finishedAt": "2026-11-18T12:02:04.727Z",
+  "durationMs": 2088,
+  "update": {
+    "status": "unavailable",
+    "installedVersion": null,
+    "availableVersion": null,
+    "releaseNotes": null,
+    "checkedAt": null,
+    "source": null,
+    "noticeRequired": false,
+    "noticeText": null,
+    "reason": "check-failed"
+  }
+}

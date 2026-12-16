@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "explainer",
+  "quality": "showcase",
+  "specification": {
+    "path": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\计算机网络\\maps\\dns.archify.md",
+    "sha256": "8c1dee5b931faa88736e3e8fab48a5d300bf9bde774bd027ccad6b8e40855a9d",
+    "bytes": 949
+  },
+  "artifact": {
+    "path": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\计算机网络\\maps\\dns.html",
+    "sha256": "114697702142c11c1a0e6b013fd09e9c18833f6718d13ec1b6628003fea42ffc",
+    "bytes": 497801
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "not-run"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\计算机网络\\maps\\dns.finalize.json",
+    "summaryReceipt": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\计算机网络\\maps\\dns.finalize-summary.json"
+  },
+  "visualReview": "not-requested",
+  "durationMs": 3283,
+  "browserCheck": {
+    "requested": false,
+    "ran": false
+  }
+}

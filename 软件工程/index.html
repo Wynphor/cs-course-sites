@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>软件工程 · 从问题到系统</title><link rel="stylesheet" href="assets/style.css"></head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<aside class="sidebar" id="sidebar">
+ <a class="brand" href="#home"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="3" width="14" height="14" rx="3"/><rect x="23" y="3" width="14" height="14" rx="3"/><rect x="13" y="23" width="14" height="14" rx="3"/><path d="M10 17v3h20v-3M20 20v3" fill="none"/></svg><span>软件工程<small>从问题到系统</small></span></a>
+ <label class="searchbox"><span>搜索知识、术语与图表</span><input id="search" type="search" placeholder="试试：类图、关键路径" autocomplete="off"></label>
+ <nav aria-label="课程目录"><a class="nav-link" href="#home">课程知识总览</a><a class="nav-link" href="#figures">图表与完整样例</a><a class="nav-link" href="#glossary">术语索引</a><a class="nav-link" href="#case">贯穿案例与模型追踪</a><a class="nav-link" href="#sources">资料与校核</a><div class="nav-caption">知识体系</div><div id="chapters"></div></nav>
+ <div class="sidebar-foot"><span>完整讲义 · 原生图表</span><p>资料与示例均在本地<br>本科核心 / 现代补充</p></div>
+</aside>
+<div class="workspace"><header class="topbar"><button id="menu" aria-controls="sidebar" aria-expanded="false" aria-label="展开课程目录">☰</button><span id="breadcrumb">课程 / 知识总览</span><div class="top-actions"><span id="progress"></span><button id="print">打印当前内容</button></div></header><main id="main" tabindex="-1"><div id="view"></div></main><footer>软件工程 · 知识讲义　<span>教学案例与参数均有说明；以理解、建模和验证为主线。</span></footer></div>
+<dialog id="zoom"><div class="dialog-bar"><strong id="zoom-title"></strong><div><button id="zoom-out" aria-label="缩小图表">−</button><button id="zoom-fit">适合宽度</button><button id="zoom-in" aria-label="放大图表">＋</button><button id="zoom-close">关闭</button></div></div><div id="zoom-content"></div><p id="zoom-caption"></p></dialog>
+<div id="notice" role="status" hidden></div>
+<script src="assets/course.js"></script><script src="assets/audit.js"></script><script src="assets/app.js"></script>
+</body></html>

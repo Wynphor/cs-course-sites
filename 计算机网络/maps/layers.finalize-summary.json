@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "explainer",
+  "quality": "showcase",
+  "specification": {
+    "path": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\计算机网络\\maps\\layers.archify.md",
+    "sha256": "1ef2228113da3753c53c311ef17ef52516f5fcd1054265c18a6912983481e674",
+    "bytes": 801
+  },
+  "artifact": {
+    "path": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\计算机网络\\maps\\layers.html",
+    "sha256": "ff08b8f7650c1f37307bd3da1471861b563f05b369609235ec3d359afa1291c8",
+    "bytes": 504186
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "not-run"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\计算机网络\\maps\\layers.finalize.json",
+    "summaryReceipt": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\计算机网络\\maps\\layers.finalize-summary.json"
+  },
+  "visualReview": "not-requested",
+  "durationMs": 3324,
+  "browserCheck": {
+    "requested": false,
+    "ran": false
+  }
+}

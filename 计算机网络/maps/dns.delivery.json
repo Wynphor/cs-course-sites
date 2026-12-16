@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "04391234-09a1-4351-af45-9079749d83b4",
+  "status": "current",
+  "command": "deliver",
+  "type": "explainer",
+  "input": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\计算机网络\\maps\\dns.archify.md",
+  "output": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\计算机网络\\maps\\dns.html",
+  "specification": {
+    "sha256": "8c1dee5b931faa88736e3e8fab48a5d300bf9bde774bd027ccad6b8e40855a9d",
+    "bytes": 949
+  },
+  "artifact": {
+    "sha256": "114697702142c11c1a0e6b013fd09e9c18833f6718d13ec1b6628003fea42ffc",
+    "bytes": 497801
+  },
+  "explainer": {
+    "preparedSha256": "00ec935bf2767190b65e1c43e7948b3e6f1df4a6cff579fd0f854f9bc4488360",
+    "dependencies": [
+      {
+        "kind": "diagram-spec",
+        "id": "dns-flow",
+        "inline": true,
+        "sha256": "020aee4ea623e4740a608a2ccc78a3ea3a68250f907aa798d9bb58443d8979ed",
+        "bytes": 764
+      }
+    ]
+  }
+}

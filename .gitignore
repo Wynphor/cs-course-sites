@@ -1,0 +1,20 @@
+# 原始教学素材（教材、课件原件）
+*/sources/
+
+# 审计与校核中间产物
+*/audit/
+
+# 构建依赖与工具脚本
+*/tools/
+
+# 内嵌的上游 archify 仓库（含嵌套 .git 与归档包）
+*/vendor/
+
+# 依赖与嵌套仓库
+node_modules/
+.git/
+
+# 系统与编辑器文件
+.DS_Store
+Thumbs.db
+desktop.ini

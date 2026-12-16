@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "0e289b4f-da09-484c-91b0-426ecf244ffb",
+  "status": "current",
+  "command": "deliver",
+  "type": "explainer",
+  "input": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\计算机网络\\maps\\layers.archify.md",
+  "output": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\计算机网络\\maps\\layers.html",
+  "specification": {
+    "sha256": "1ef2228113da3753c53c311ef17ef52516f5fcd1054265c18a6912983481e674",
+    "bytes": 801
+  },
+  "artifact": {
+    "sha256": "ff08b8f7650c1f37307bd3da1471861b563f05b369609235ec3d359afa1291c8",
+    "bytes": 504186
+  },
+  "explainer": {
+    "preparedSha256": "a41097534c9138a039eff4a7f22311f39dcab4ff56025053fa3b762ecb2fd904",
+    "dependencies": [
+      {
+        "kind": "diagram-spec",
+        "id": "stack",
+        "inline": true,
+        "sha256": "cca9df216df21c0727b2a8590cb51dc5718f060c9535e53f73b2564beeb5973e",
+        "bytes": 653
+      }
+    ]
+  }
+}

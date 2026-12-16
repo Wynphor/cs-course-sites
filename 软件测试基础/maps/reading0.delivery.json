@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "f3af103d-2df6-4753-a667-8cc367dceb83",
+  "status": "current",
+  "command": "deliver",
+  "type": "explainer",
+  "input": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\maps\\reading0.archify.md",
+  "output": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\maps\\reading0.html",
+  "specification": {
+    "sha256": "3825f197aa4c5a898d0eba2be833fbf5566d486bd889ac6e7f1df40679c84b8a",
+    "bytes": 898
+  },
+  "artifact": {
+    "sha256": "21a733bf9cbb77a18e325edb3afa9a94c1b2d1559ae28a52f9792ec1dd788602",
+    "bytes": 508775
+  },
+  "explainer": {
+    "preparedSha256": "f91d9be8ed1920adb97618e5daa28564e84abe21e53c13f30dc974e15a4a8da7",
+    "dependencies": [
+      {
+        "kind": "diagram-spec",
+        "id": "learning-flow",
+        "inline": true,
+        "sha256": "9e817410e387bdb9a4b402e971087b1dfd84f050c7fb5ed28c6a1f46ac2f6374",
+        "bytes": 841
+      }
+    ]
+  }
+}

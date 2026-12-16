@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "91f3c6cc-7505-4d93-b2de-fcc08e502e89",
+  "status": "current",
+  "command": "deliver",
+  "type": "explainer",
+  "input": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\计算机网络\\maps\\handshake.archify.md",
+  "output": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\计算机网络\\maps\\handshake.html",
+  "specification": {
+    "sha256": "6903ec168e3a65f921a66008d25c6571ff0811e4681c6ee6dc7f4bb8053f6b1b",
+    "bytes": 734
+  },
+  "artifact": {
+    "sha256": "a4ff6f3f9b181b5c47505267a221d96212485aeb9a5002b8644dde82de4dc59c",
+    "bytes": 489723
+  },
+  "explainer": {
+    "preparedSha256": "6de74e30e48a0b12cfff4331c08cac9a8333c10f5b1c1eb35a4ff2df4a5366b3",
+    "dependencies": [
+      {
+        "kind": "diagram-spec",
+        "id": "tcp-flow",
+        "inline": true,
+        "sha256": "e39a25b117b03ba9f9a2b643481eece9f19f1e3434cc83b3ecea7a6eec771e4e",
+        "bytes": 498
+      }
+    ]
+  }
+}

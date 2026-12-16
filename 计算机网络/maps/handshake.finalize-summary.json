@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "explainer",
+  "quality": "showcase",
+  "specification": {
+    "path": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\计算机网络\\maps\\handshake.archify.md",
+    "sha256": "6903ec168e3a65f921a66008d25c6571ff0811e4681c6ee6dc7f4bb8053f6b1b",
+    "bytes": 734
+  },
+  "artifact": {
+    "path": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\计算机网络\\maps\\handshake.html",
+    "sha256": "a4ff6f3f9b181b5c47505267a221d96212485aeb9a5002b8644dde82de4dc59c",
+    "bytes": 489723
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "not-run"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\计算机网络\\maps\\handshake.finalize.json",
+    "summaryReceipt": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\计算机网络\\maps\\handshake.finalize-summary.json"
+  },
+  "visualReview": "not-requested",
+  "durationMs": 3455,
+  "browserCheck": {
+    "requested": false,
+    "ran": false
+  }
+}

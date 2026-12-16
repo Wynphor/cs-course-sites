@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "explainer",
+  "quality": "showcase",
+  "specification": {
+    "path": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\maps\\reading1.archify.md",
+    "sha256": "29e9908506c29f39274c9cade8276b0c67add5e19603df12fddbf10788b1b8a2",
+    "bytes": 925
+  },
+  "artifact": {
+    "path": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\maps\\reading1.html",
+    "sha256": "0fe2ab74bc531f22473b8f1b8e1d32d3947b8f8fe503e8b2a54cee35463bbd54",
+    "bytes": 509306
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "not-run"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\maps\\reading1.finalize.json",
+    "summaryReceipt": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\maps\\reading1.finalize-summary.json"
+  },
+  "visualReview": "not-requested",
+  "durationMs": 2615,
+  "browserCheck": {
+    "requested": false,
+    "ran": false
+  }
+}

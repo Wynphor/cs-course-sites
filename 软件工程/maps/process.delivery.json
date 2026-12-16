@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "2dc64a77-6f6b-44f8-a84c-9dc6bfb9d3d0",
+  "status": "current",
+  "command": "deliver",
+  "type": "explainer",
+  "input": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\软件工程\\maps\\process.archify.md",
+  "output": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\软件工程\\maps\\process.html",
+  "specification": {
+    "sha256": "5edbddc28709334d0d42b90daeb9f0ad7ec10ea86bf2f922f5d367b2795a41a2",
+    "bytes": 1634
+  },
+  "artifact": {
+    "sha256": "65ff503c6d3b9a19cfa53ca9ee82565830d12b03fb68bb0b1c9d1f027172dff2",
+    "bytes": 516123
+  },
+  "explainer": {
+    "preparedSha256": "f04507f5707f8754f8c5e7cc3b74ba49e114f1083aa416cbcd09ba708da95ee8",
+    "dependencies": [
+      {
+        "kind": "diagram-spec",
+        "id": "main-flow",
+        "inline": true,
+        "sha256": "478c6c5c189330f7e55077ceff8f583e666e78f96d10970c2c16b40c1062d60d",
+        "bytes": 897
+      }
+    ]
+  }
+}

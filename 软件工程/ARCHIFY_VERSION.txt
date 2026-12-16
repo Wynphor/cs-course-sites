@@ -1,0 +1,5 @@
+Source: https://github.com/tt-a1i/archify
+Version: 3.2.0 (fixed local snapshot)
+License: Apache-2.0; see vendor/archify/archify/LICENSE and NOTICE
+Package metadata SHA256: ea99289562037cae2deeced0b45e1374ce4c4b4f23a53a607a6aada62c803cd0
+Workflow: explainer authoring -> finalize (validate / deliver / check)
