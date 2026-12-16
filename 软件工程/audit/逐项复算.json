@@ -1,0 +1,834 @@
+{
+  "status": "passed",
+  "records": [
+    {
+      "item": "比较交换排序",
+      "inputs": [
+        -1,
+        0,
+        -2
+      ],
+      "result": [
+        0,
+        -1,
+        -2
+      ],
+      "expected": [
+        0,
+        -1,
+        -2
+      ],
+      "pass_": true
+    },
+    {
+      "item": "比较交换排序",
+      "inputs": [
+        0,
+        0,
+        0
+      ],
+      "result": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "item": "比较交换排序",
+      "inputs": [
+        1,
+        2,
+        2
+      ],
+      "result": [
+        2,
+        2,
+        1
+      ],
+      "expected": [
+        2,
+        2,
+        1
+      ],
+      "pass_": true
+    },
+    {
+      "item": "比较交换排序",
+      "inputs": [
+        1,
+        2,
+        3
+      ],
+      "result": [
+        3,
+        2,
+        1
+      ],
+      "expected": [
+        3,
+        2,
+        1
+      ],
+      "pass_": true
+    },
+    {
+      "item": "比较交换排序",
+      "inputs": [
+        1,
+        3,
+        2
+      ],
+      "result": [
+        3,
+        2,
+        1
+      ],
+      "expected": [
+        3,
+        2,
+        1
+      ],
+      "pass_": true
+    },
+    {
+      "item": "比较交换排序",
+      "inputs": [
+        2,
+        1,
+        2
+      ],
+      "result": [
+        2,
+        2,
+        1
+      ],
+      "expected": [
+        2,
+        2,
+        1
+      ],
+      "pass_": true
+    },
+    {
+      "item": "比较交换排序",
+      "inputs": [
+        2,
+        1,
+        3
+      ],
+      "result": [
+        3,
+        2,
+        1
+      ],
+      "expected": [
+        3,
+        2,
+        1
+      ],
+      "pass_": true
+    },
+    {
+      "item": "比较交换排序",
+      "inputs": [
+        2,
+        2,
+        1
+      ],
+      "result": [
+        2,
+        2,
+        1
+      ],
+      "expected": [
+        2,
+        2,
+        1
+      ],
+      "pass_": true
+    },
+    {
+      "item": "比较交换排序",
+      "inputs": [
+        2,
+        3,
+        1
+      ],
+      "result": [
+        3,
+        2,
+        1
+      ],
+      "expected": [
+        3,
+        2,
+        1
+      ],
+      "pass_": true
+    },
+    {
+      "item": "比较交换排序",
+      "inputs": [
+        3,
+        1,
+        2
+      ],
+      "result": [
+        3,
+        2,
+        1
+      ],
+      "expected": [
+        3,
+        2,
+        1
+      ],
+      "pass_": true
+    },
+    {
+      "item": "比较交换排序",
+      "inputs": [
+        3,
+        2,
+        1
+      ],
+      "result": [
+        3,
+        2,
+        1
+      ],
+      "expected": [
+        3,
+        2,
+        1
+      ],
+      "pass_": true
+    },
+    {
+      "item": "判定表与树",
+      "inputs": {
+        "C1": false,
+        "C2": false,
+        "C3": false
+      },
+      "result": 1,
+      "expected": 1,
+      "pass_": true
+    },
+    {
+      "item": "判定表与树",
+      "inputs": {
+        "C1": false,
+        "C2": false,
+        "C3": true
+      },
+      "result": 1,
+      "expected": 1,
+      "pass_": true
+    },
+    {
+      "item": "判定表与树",
+      "inputs": {
+        "C1": false,
+        "C2": true,
+        "C3": false
+      },
+      "result": 1,
+      "expected": 1,
+      "pass_": true
+    },
+    {
+      "item": "判定表与树",
+      "inputs": {
+        "C1": false,
+        "C2": true,
+        "C3": true
+      },
+      "result": 1,
+      "expected": 1,
+      "pass_": true
+    },
+    {
+      "item": "判定表与树",
+      "inputs": {
+        "C1": true,
+        "C2": false,
+        "C3": false
+      },
+      "result": 2,
+      "expected": 2,
+      "pass_": true
+    },
+    {
+      "item": "判定表与树",
+      "inputs": {
+        "C1": true,
+        "C2": false,
+        "C3": true
+      },
+      "result": 2,
+      "expected": 2,
+      "pass_": true
+    },
+    {
+      "item": "判定表与树",
+      "inputs": {
+        "C1": true,
+        "C2": true,
+        "C3": false
+      },
+      "result": 3,
+      "expected": 3,
+      "pass_": true
+    },
+    {
+      "item": "判定表与树",
+      "inputs": {
+        "C1": true,
+        "C2": true,
+        "C3": true
+      },
+      "result": 4,
+      "expected": 4,
+      "pass_": true
+    },
+    {
+      "item": "L4两两均衡",
+      "inputs": [
+        0,
+        1
+      ],
+      "result": [
+        [
+          [
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          1
+        ]
+      ],
+      "expected": [
+        [
+          [
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          1
+        ]
+      ],
+      "pass_": true
+    },
+    {
+      "item": "L4两两均衡",
+      "inputs": [
+        0,
+        2
+      ],
+      "result": [
+        [
+          [
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          1
+        ]
+      ],
+      "expected": [
+        [
+          [
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          1
+        ]
+      ],
+      "pass_": true
+    },
+    {
+      "item": "L4两两均衡",
+      "inputs": [
+        1,
+        2
+      ],
+      "result": [
+        [
+          [
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          1
+        ]
+      ],
+      "expected": [
+        [
+          [
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          1
+        ]
+      ],
+      "pass_": true
+    },
+    {
+      "item": "控制流节点/边/复杂度",
+      "inputs": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "result": [
+        7,
+        8,
+        3
+      ],
+      "expected": [
+        7,
+        8,
+        3
+      ],
+      "pass_": true
+    },
+    {
+      "item": "两判定预期输出",
+      "inputs": [
+        false,
+        false
+      ],
+      "result": 0,
+      "expected": 0,
+      "pass_": true
+    },
+    {
+      "item": "两判定预期输出",
+      "inputs": [
+        false,
+        true
+      ],
+      "result": 0,
+      "expected": 0,
+      "pass_": true
+    },
+    {
+      "item": "两判定预期输出",
+      "inputs": [
+        true,
+        false
+      ],
+      "result": 1,
+      "expected": 1,
+      "pass_": true
+    },
+    {
+      "item": "两判定预期输出",
+      "inputs": [
+        true,
+        true
+      ],
+      "result": 2,
+      "expected": 2,
+      "pass_": true
+    },
+    {
+      "item": "功能点",
+      "inputs": {
+        "EI": [
+          3,
+          4
+        ],
+        "EO": [
+          2,
+          5
+        ],
+        "EQ": [
+          2,
+          4
+        ],
+        "ILF": [
+          3,
+          10
+        ],
+        "EIF": [
+          1,
+          7
+        ]
+      },
+      "result": 67,
+      "expected": 67,
+      "pass_": true
+    },
+    {
+      "item": "COCOMO基本有机型",
+      "inputs": {
+        "KLOC": 10,
+        "a": 2.4,
+        "b": 1.05,
+        "c": 2.5,
+        "d": 0.38
+      },
+      "result": [
+        26.9284,
+        8.7382,
+        3.0817
+      ],
+      "expected": [
+        26.9284,
+        8.7382,
+        3.0817
+      ],
+      "pass_": true
+    },
+    {
+      "item": "COCOMO II代数练习（非默认参数）",
+      "inputs": {
+        "A": 2,
+        "B": 1,
+        "SFsum": 10,
+        "EMproduct": 1.2,
+        "Size": 10
+      },
+      "result": 30.2142,
+      "expected": 30.2142,
+      "pass_": true
+    },
+    {
+      "item": "净现值",
+      "inputs": {
+        "cash": [
+          -10,
+          5,
+          5,
+          5
+        ],
+        "rate": 0.1
+      },
+      "result": 2.4343,
+      "expected": 2.4343,
+      "pass_": true
+    },
+    {
+      "item": "折现回收期（均匀流入近似）",
+      "inputs": [
+        -10,
+        5,
+        5,
+        5
+      ],
+      "result": 2.352,
+      "expected": 2.352,
+      "pass_": true
+    },
+    {
+      "item": "PERT期望和方差",
+      "inputs": [
+        4,
+        6,
+        14
+      ],
+      "result": [
+        7.0,
+        1.6667,
+        2.7778
+      ],
+      "expected": [
+        7.0,
+        1.6667,
+        2.7778
+      ],
+      "pass_": true
+    },
+    {
+      "item": "关键路径（枚举所有路径）",
+      "inputs": {
+        "A": 2,
+        "B": 3,
+        "C": 2,
+        "D": 4,
+        "E": 2,
+        "F": 1
+      },
+      "result": [
+        [
+          [
+            "A",
+            "B",
+            "D",
+            "E",
+            "F"
+          ],
+          12
+        ],
+        [
+          [
+            "A",
+            "C",
+            "E",
+            "F"
+          ],
+          7
+        ]
+      ],
+      "expected": [
+        [
+          [
+            "A",
+            "B",
+            "D",
+            "E",
+            "F"
+          ],
+          12
+        ],
+        [
+          [
+            "A",
+            "C",
+            "E",
+            "F"
+          ],
+          7
+        ]
+      ],
+      "pass_": true
+    },
+    {
+      "item": "C延至8天后的工期",
+      "inputs": {
+        "A": 2,
+        "B": 3,
+        "C": 8,
+        "D": 4,
+        "E": 2,
+        "F": 1
+      },
+      "result": 13,
+      "expected": 13,
+      "pass_": true
+    },
+    {
+      "item": "挣值",
+      "inputs": [
+        10,
+        8,
+        9
+      ],
+      "result": [
+        -1,
+        -2,
+        0.8889,
+        0.8,
+        22.5
+      ],
+      "expected": [
+        -1,
+        -2,
+        0.8889,
+        0.8,
+        22.5
+      ],
+      "pass_": true
+    },
+    {
+      "item": "稳定流动Little关系",
+      "inputs": {
+        "WIP": 6,
+        "throughput": 3
+      },
+      "result": 2.0,
+      "expected": 2,
+      "pass_": true
+    },
+    {
+      "item": "指数可靠度",
+      "inputs": {
+        "rate": 0.01,
+        "hours": 10
+      },
+      "result": 0.9048,
+      "expected": 0.9048,
+      "pass_": true
+    },
+    {
+      "item": "稳态可用性",
+      "inputs": {
+        "uptime": 1000,
+        "repair": 1
+      },
+      "result": 99.9001,
+      "expected": 99.9001,
+      "pass_": true
+    },
+    {
+      "item": "日期加14自然日",
+      "inputs": "2026-11-01",
+      "result": "2026-11-15",
+      "expected": "2026-11-15",
+      "pass_": true
+    }
+  ],
+  "limits": [
+    "示例计算在列明假设下成立，不是生产系统执行证据。",
+    "COCOMO参数取经典基本模型，非COCOMO II。"
+  ]
+}

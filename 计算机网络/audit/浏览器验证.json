@@ -1,0 +1,1192 @@
+{
+  "status": "passed",
+  "sections": 85,
+  "svg": 114,
+  "desktopAndMobile": true,
+  "bodyImages": 0,
+  "errors": [],
+  "httpRequests": [],
+  "sectionsChecked": [
+    {
+      "id": "network",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "layers",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "service",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "encapsulation",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "switching",
+      "overflow": false,
+      "images": 0,
+      "figures": 2,
+      "calcErrors": []
+    },
+    {
+      "id": "delay",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "metrics",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "standards",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "physical",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "signals",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "nyquist",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "shannon",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "encoding",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "modulation-media",
+      "overflow": false,
+      "images": 0,
+      "figures": 2,
+      "calcErrors": []
+    },
+    {
+      "id": "multiplex",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "cdma",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "access",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "framing",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "stuffing",
+      "overflow": false,
+      "images": 0,
+      "figures": 2,
+      "calcErrors": []
+    },
+    {
+      "id": "crc",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "error-codes",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "stop-wait",
+      "overflow": false,
+      "images": 0,
+      "figures": 2,
+      "calcErrors": []
+    },
+    {
+      "id": "gbn",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "sr",
+      "overflow": false,
+      "images": 0,
+      "figures": 2,
+      "calcErrors": []
+    },
+    {
+      "id": "ppp",
+      "overflow": false,
+      "images": 0,
+      "figures": 2,
+      "calcErrors": []
+    },
+    {
+      "id": "ethernet",
+      "overflow": false,
+      "images": 0,
+      "figures": 2,
+      "calcErrors": []
+    },
+    {
+      "id": "csma-cd",
+      "overflow": false,
+      "images": 0,
+      "figures": 2,
+      "calcErrors": []
+    },
+    {
+      "id": "switch-learning",
+      "overflow": false,
+      "images": 0,
+      "figures": 2,
+      "calcErrors": []
+    },
+    {
+      "id": "vlan",
+      "overflow": false,
+      "images": 0,
+      "figures": 2,
+      "calcErrors": []
+    },
+    {
+      "id": "network-service",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "ipv4-address",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "subnet",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "vlsm",
+      "overflow": false,
+      "images": 0,
+      "figures": 2,
+      "calcErrors": []
+    },
+    {
+      "id": "longest-prefix",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "ip-header",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "fragment",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "arp",
+      "overflow": false,
+      "images": 0,
+      "figures": 2,
+      "calcErrors": []
+    },
+    {
+      "id": "icmp",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "dhcp",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "ipv6",
+      "overflow": false,
+      "images": 0,
+      "figures": 2,
+      "calcErrors": []
+    },
+    {
+      "id": "transition",
+      "overflow": false,
+      "images": 0,
+      "figures": 2,
+      "calcErrors": []
+    },
+    {
+      "id": "routing-dv",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "routing-ls",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "routing-protocols",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "multicast-qos",
+      "overflow": false,
+      "images": 0,
+      "figures": 2,
+      "calcErrors": []
+    },
+    {
+      "id": "transport-ports",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "udp",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "checksum",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "tcp-header",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "tcp-sequence",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "tcp-reliable",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "rtt-rto",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "tcp-flow",
+      "overflow": false,
+      "images": 0,
+      "figures": 2,
+      "calcErrors": []
+    },
+    {
+      "id": "congestion",
+      "overflow": false,
+      "images": 0,
+      "figures": 2,
+      "calcErrors": []
+    },
+    {
+      "id": "congestion-example",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "tcp-open",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "tcp-close",
+      "overflow": false,
+      "images": 0,
+      "figures": 2,
+      "calcErrors": []
+    },
+    {
+      "id": "tcp-ecn",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "application",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "dns",
+      "overflow": false,
+      "images": 0,
+      "figures": 2,
+      "calcErrors": []
+    },
+    {
+      "id": "http",
+      "overflow": false,
+      "images": 0,
+      "figures": 2,
+      "calcErrors": []
+    },
+    {
+      "id": "http-performance",
+      "overflow": false,
+      "images": 0,
+      "figures": 2,
+      "calcErrors": []
+    },
+    {
+      "id": "ftp-telnet",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "mail",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "p2p-cdn",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "management",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "multimedia",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "security-goals",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "symmetric",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "public-key",
+      "overflow": false,
+      "images": 0,
+      "figures": 2,
+      "calcErrors": []
+    },
+    {
+      "id": "hash-mac",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "signature-cert",
+      "overflow": false,
+      "images": 0,
+      "figures": 2,
+      "calcErrors": []
+    },
+    {
+      "id": "tls",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "ipsec-firewall",
+      "overflow": false,
+      "images": 0,
+      "figures": 2,
+      "calcErrors": []
+    },
+    {
+      "id": "wireless",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "wlan",
+      "overflow": false,
+      "images": 0,
+      "figures": 2,
+      "calcErrors": []
+    },
+    {
+      "id": "csma-ca",
+      "overflow": false,
+      "images": 0,
+      "figures": 2,
+      "calcErrors": []
+    },
+    {
+      "id": "hidden-terminal",
+      "overflow": false,
+      "images": 0,
+      "figures": 2,
+      "calcErrors": []
+    },
+    {
+      "id": "mobile-ip",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "cellular",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "sdn",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "flow-table",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    },
+    {
+      "id": "nfv",
+      "overflow": false,
+      "images": 0,
+      "figures": 2,
+      "calcErrors": []
+    },
+    {
+      "id": "datacenter",
+      "overflow": false,
+      "images": 0,
+      "figures": 2,
+      "calcErrors": []
+    },
+    {
+      "id": "newtech-review",
+      "overflow": false,
+      "images": 0,
+      "figures": 1,
+      "calcErrors": []
+    }
+  ],
+  "geometry": [
+    {
+      "id": "network-map",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "layers",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "protocol-service",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "encap",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "switching",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "pipeline",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "delay-time",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "bdp",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "standards-map",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "duplex",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "signal-wave",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "capacity-compare",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "shannon-curve",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "encoding",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "modulation",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "media",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "multiplex",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "cdma",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "access",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "framing",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "bit-stuff",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "byte-stuff",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "crc-division",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "error-codes",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "stop-wait",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "ack-loss",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "gbn",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "sr",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "sequence-window",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "ppp-frame",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "ppp-process",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "ethernet-frame",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "mac-address",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "collision",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "backoff",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "switch-learning",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "bridge-loop",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "vlan",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "ethernet-evolution",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "datagram-service",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "ipv4-bits",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "subnet-bits",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "vlsm",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "aggregation",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "prefix-match",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "ipv4-header",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "ip-fragments",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "arp",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "next-hop",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "icmp",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "dhcp",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "ipv6-header",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "ipv6-address",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "transition",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "nat-table",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "distance-vector",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "dijkstra",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "as-routing",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "multicast",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "qos",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "ports",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "udp-header",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "checksum",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "tcp-header",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "tcp-sequence",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "tcp-loss",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "rto",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "tcp-windows",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "zero-window",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "congestion-causes",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "congestion-curve",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "reno-events",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "tcp-handshake",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "tcp-close",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "tcp-states",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "ecn",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "app-architecture",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "dns-tree",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "dns-sequence",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "http-message",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "http-sequence",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "http-versions",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "cache-validation",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "ftp",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "mail",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "p2p-cdn",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "snmp",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "playout",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "security-goals",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "symmetric",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "public-key",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "dh-exchange",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "hash-mac",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "signature",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "certificate-chain",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "tls",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "ipsec",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "firewall",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "wireless",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "wlan-bss",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "wifi-frame",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "csma-ca",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "wifi-backoff",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "hidden",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "rts-cts",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "mobile-ip",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "cellular",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "sdn",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "flow-table",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "nfv",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "function-chain",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "leaf-spine",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "datacenter",
+      "outside": [],
+      "overlap": []
+    },
+    {
+      "id": "newtech-map",
+      "outside": [],
+      "overlap": []
+    }
+  ],
+  "portablePath": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\cn-independent-jDZhmH",
+  "checks": [
+    "搜索定位",
+    "图表筛选放大",
+    "答案",
+    "保存",
+    "存储降级",
+    "非法输入",
+    "TCP回绕",
+    "十类默认交互",
+    "打印",
+    "独立复制",
+    "Archify嵌入及独立打开"
+  ]
+}

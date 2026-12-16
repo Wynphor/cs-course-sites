@@ -1,0 +1,438 @@
+{
+  "date": "2026-11-21",
+  "candidateCount": 15,
+  "paperCount": 6,
+  "schoolCount": 2,
+  "target": {
+    "schools": 5,
+    "papers": 10,
+    "met": false
+  },
+  "recentFiveYearCutoff": "2021-11-21",
+  "recentPapers": 0,
+  "olderPapers": 6,
+  "questionRecords": 80,
+  "regularQuestionRecords": 79,
+  "mainScoreTotal": 600,
+  "topics": {
+    "crc": {
+      "samples": [
+        "sysu-2009",
+        "sysu-2010",
+        "sysu-2011",
+        "sysu-2014",
+        "ustc-2020"
+      ],
+      "schools": [
+        "中国科学技术大学",
+        "中山大学"
+      ],
+      "items": 7,
+      "mainScore": 49,
+      "sampleCount": 5,
+      "schoolCount": 2,
+      "crossSchoolCommon": false
+    },
+    "ethernet": {
+      "samples": [
+        "sysu-2009",
+        "sysu-2010",
+        "sysu-2011",
+        "sysu-2012",
+        "sysu-2014",
+        "ustc-2020"
+      ],
+      "schools": [
+        "中国科学技术大学",
+        "中山大学"
+      ],
+      "items": 12,
+      "mainScore": 40,
+      "sampleCount": 6,
+      "schoolCount": 2,
+      "crossSchoolCommon": false
+    },
+    "delay": {
+      "samples": [
+        "sysu-2009",
+        "sysu-2010",
+        "sysu-2011",
+        "sysu-2012",
+        "sysu-2014"
+      ],
+      "schools": [
+        "中山大学"
+      ],
+      "items": 17,
+      "mainScore": 42,
+      "sampleCount": 5,
+      "schoolCount": 1,
+      "crossSchoolCommon": false
+    },
+    "routing": {
+      "samples": [
+        "sysu-2009",
+        "sysu-2010",
+        "sysu-2011",
+        "sysu-2012",
+        "sysu-2014",
+        "ustc-2020"
+      ],
+      "schools": [
+        "中国科学技术大学",
+        "中山大学"
+      ],
+      "items": 17,
+      "mainScore": 133,
+      "sampleCount": 6,
+      "schoolCount": 2,
+      "crossSchoolCommon": false
+    },
+    "subnet": {
+      "samples": [
+        "sysu-2009",
+        "sysu-2010",
+        "sysu-2011",
+        "ustc-2020"
+      ],
+      "schools": [
+        "中国科学技术大学",
+        "中山大学"
+      ],
+      "items": 5,
+      "mainScore": 22,
+      "sampleCount": 4,
+      "schoolCount": 2,
+      "crossSchoolCommon": false
+    },
+    "layers": {
+      "samples": [
+        "sysu-2009",
+        "sysu-2010",
+        "sysu-2011",
+        "sysu-2012"
+      ],
+      "schools": [
+        "中山大学"
+      ],
+      "items": 4,
+      "mainScore": 38,
+      "sampleCount": 4,
+      "schoolCount": 1,
+      "crossSchoolCommon": false
+    },
+    "connection": {
+      "samples": [
+        "sysu-2009"
+      ],
+      "schools": [
+        "中山大学"
+      ],
+      "items": 1,
+      "mainScore": 10,
+      "sampleCount": 1,
+      "schoolCount": 1,
+      "crossSchoolCommon": false
+    },
+    "tcp": {
+      "samples": [
+        "sysu-2009",
+        "sysu-2011",
+        "sysu-2014"
+      ],
+      "schools": [
+        "中山大学"
+      ],
+      "items": 5,
+      "mainScore": 4,
+      "sampleCount": 3,
+      "schoolCount": 1,
+      "crossSchoolCommon": false
+    },
+    "congestion": {
+      "samples": [
+        "sysu-2009",
+        "sysu-2010",
+        "sysu-2012",
+        "sysu-2014"
+      ],
+      "schools": [
+        "中山大学"
+      ],
+      "items": 7,
+      "mainScore": 48,
+      "sampleCount": 4,
+      "schoolCount": 1,
+      "crossSchoolCommon": false
+    },
+    "wifi": {
+      "samples": [
+        "sysu-2009",
+        "sysu-2010",
+        "sysu-2011",
+        "sysu-2014",
+        "ustc-2020"
+      ],
+      "schools": [
+        "中国科学技术大学",
+        "中山大学"
+      ],
+      "items": 6,
+      "mainScore": 41,
+      "sampleCount": 5,
+      "schoolCount": 2,
+      "crossSchoolCommon": false
+    },
+    "security": {
+      "samples": [
+        "sysu-2009",
+        "ustc-2020"
+      ],
+      "schools": [
+        "中国科学技术大学",
+        "中山大学"
+      ],
+      "items": 4,
+      "mainScore": 14,
+      "sampleCount": 2,
+      "schoolCount": 2,
+      "crossSchoolCommon": false
+    },
+    "udp": {
+      "samples": [
+        "sysu-2010",
+        "sysu-2012"
+      ],
+      "schools": [
+        "中山大学"
+      ],
+      "items": 2,
+      "mainScore": 15,
+      "sampleCount": 2,
+      "schoolCount": 1,
+      "crossSchoolCommon": false
+    },
+    "ip": {
+      "samples": [
+        "sysu-2010",
+        "sysu-2011",
+        "sysu-2012",
+        "sysu-2014",
+        "ustc-2020"
+      ],
+      "schools": [
+        "中国科学技术大学",
+        "中山大学"
+      ],
+      "items": 6,
+      "mainScore": 15,
+      "sampleCount": 5,
+      "schoolCount": 2,
+      "crossSchoolCommon": false
+    },
+    "seq": {
+      "samples": [
+        "sysu-2010",
+        "sysu-2011",
+        "sysu-2012"
+      ],
+      "schools": [
+        "中山大学"
+      ],
+      "items": 3,
+      "mainScore": 4,
+      "sampleCount": 3,
+      "schoolCount": 1,
+      "crossSchoolCommon": false
+    },
+    "http": {
+      "samples": [
+        "sysu-2010",
+        "sysu-2011",
+        "sysu-2012",
+        "sysu-2014"
+      ],
+      "schools": [
+        "中山大学"
+      ],
+      "items": 8,
+      "mainScore": 57,
+      "sampleCount": 4,
+      "schoolCount": 1,
+      "crossSchoolCommon": false
+    },
+    "dns": {
+      "samples": [
+        "sysu-2010",
+        "sysu-2011",
+        "sysu-2012"
+      ],
+      "schools": [
+        "中山大学"
+      ],
+      "items": 3,
+      "mainScore": 0,
+      "sampleCount": 3,
+      "schoolCount": 1,
+      "crossSchoolCommon": false
+    },
+    "arp": {
+      "samples": [
+        "sysu-2010",
+        "sysu-2011",
+        "sysu-2012",
+        "sysu-2014"
+      ],
+      "schools": [
+        "中山大学"
+      ],
+      "items": 6,
+      "mainScore": 26,
+      "sampleCount": 4,
+      "schoolCount": 1,
+      "crossSchoolCommon": false
+    },
+    "signals": {
+      "samples": [
+        "sysu-2011"
+      ],
+      "schools": [
+        "中山大学"
+      ],
+      "items": 1,
+      "mainScore": 0,
+      "sampleCount": 1,
+      "schoolCount": 1,
+      "crossSchoolCommon": false
+    },
+    "mail": {
+      "samples": [
+        "sysu-2011"
+      ],
+      "schools": [
+        "中山大学"
+      ],
+      "items": 1,
+      "mainScore": 12,
+      "sampleCount": 1,
+      "schoolCount": 1,
+      "crossSchoolCommon": false
+    },
+    "dhcp": {
+      "samples": [
+        "sysu-2011"
+      ],
+      "schools": [
+        "中山大学"
+      ],
+      "items": 1,
+      "mainScore": 0,
+      "sampleCount": 1,
+      "schoolCount": 1,
+      "crossSchoolCommon": false
+    },
+    "switching": {
+      "samples": [
+        "sysu-2012",
+        "ustc-2020"
+      ],
+      "schools": [
+        "中国科学技术大学",
+        "中山大学"
+      ],
+      "items": 4,
+      "mainScore": 12,
+      "sampleCount": 2,
+      "schoolCount": 2,
+      "crossSchoolCommon": false
+    },
+    "arq": {
+      "samples": [
+        "sysu-2012"
+      ],
+      "schools": [
+        "中山大学"
+      ],
+      "items": 1,
+      "mainScore": 0,
+      "sampleCount": 1,
+      "schoolCount": 1,
+      "crossSchoolCommon": false
+    },
+    "fragment": {
+      "samples": [
+        "sysu-2012",
+        "ustc-2020"
+      ],
+      "schools": [
+        "中国科学技术大学",
+        "中山大学"
+      ],
+      "items": 2,
+      "mainScore": 12,
+      "sampleCount": 2,
+      "schoolCount": 2,
+      "crossSchoolCommon": false
+    },
+    "switch": {
+      "samples": [
+        "sysu-2012"
+      ],
+      "schools": [
+        "中山大学"
+      ],
+      "items": 1,
+      "mainScore": 0,
+      "sampleCount": 1,
+      "schoolCount": 1,
+      "crossSchoolCommon": false
+    },
+    "ipv6": {
+      "samples": [
+        "ustc-2020"
+      ],
+      "schools": [
+        "中国科学技术大学"
+      ],
+      "items": 1,
+      "mainScore": 2,
+      "sampleCount": 1,
+      "schoolCount": 1,
+      "crossSchoolCommon": false
+    },
+    "nat": {
+      "samples": [
+        "ustc-2020"
+      ],
+      "schools": [
+        "中国科学技术大学"
+      ],
+      "items": 1,
+      "mainScore": 2,
+      "sampleCount": 1,
+      "schoolCount": 1,
+      "crossSchoolCommon": false
+    },
+    "icmp": {
+      "samples": [
+        "ustc-2020"
+      ],
+      "schools": [
+        "中国科学技术大学"
+      ],
+      "items": 1,
+      "mainScore": 2,
+      "sampleCount": 1,
+      "schoolCount": 1,
+      "crossSchoolCommon": false
+    }
+  },
+  "limitations": [
+    "未达到5校10套目标，不能据此推断个人考试概率。",
+    "5套来自同一学校；跨校学校数避免同校多年份支配。",
+    "USTC2020校属为仓库课程表归属，非卷面校名或校方认证；严格仅认可卷面校属时只剩SYSU5套。",
+    "所有计入卷均早于近五年界线，不能推断第9版新增内容不考。",
+    "题目多标签只用于覆盖，分值只计主考点；加分题未计入100分基数。",
+    "无任何知识点达到至少3校真实卷出现的跨校常见门槛。"
+  ]
+}

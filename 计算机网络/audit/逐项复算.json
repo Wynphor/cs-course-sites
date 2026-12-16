@@ -1,0 +1,396 @@
+{
+  "status": "passed",
+  "count": 46,
+  "records": [
+    {
+      "item": "时延/传播/流水",
+      "result": [
+        1.2,
+        10.0,
+        6.0
+      ],
+      "expected": [
+        1.2,
+        10,
+        6
+      ],
+      "passed": true
+    },
+    {
+      "item": "BDP bit/byte",
+      "result": [
+        2000000.0,
+        250000.0,
+        500000.0
+      ],
+      "expected": [
+        2000000,
+        250000,
+        500000
+      ],
+      "passed": true
+    },
+    {
+      "item": "奈氏",
+      "result": [
+        12000.0,
+        7200.0
+      ],
+      "expected": [
+        12000,
+        7200
+      ],
+      "passed": true
+    },
+    {
+      "item": "香农dB",
+      "result": 29901.68,
+      "expected": 29901.68,
+      "passed": true
+    },
+    {
+      "item": "CDMA",
+      "result": [
+        1.0,
+        -1.0
+      ],
+      "expected": [
+        1,
+        -1
+      ],
+      "passed": true
+    },
+    {
+      "item": "CRC余数",
+      "result": "1110",
+      "expected": "1110",
+      "passed": true
+    },
+    {
+      "item": "CRC码字校验",
+      "result": "0000",
+      "expected": "0000",
+      "passed": true
+    },
+    {
+      "item": "CRC单比特翻转0",
+      "result": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "item": "CRC单比特翻转1",
+      "result": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "item": "CRC单比特翻转2",
+      "result": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "item": "CRC单比特翻转3",
+      "result": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "item": "CRC单比特翻转4",
+      "result": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "item": "CRC单比特翻转5",
+      "result": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "item": "CRC单比特翻转6",
+      "result": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "item": "CRC单比特翻转7",
+      "result": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "item": "CRC单比特翻转8",
+      "result": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "item": "CRC单比特翻转9",
+      "result": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "item": "CRC单比特翻转10",
+      "result": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "item": "CRC单比特翻转11",
+      "result": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "item": "CRC单比特翻转12",
+      "result": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "item": "CRC单比特翻转13",
+      "result": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "item": "比特填充",
+      "result": "011111010",
+      "expected": "011111010",
+      "passed": true
+    },
+    {
+      "item": "子网",
+      "result": [
+        "192.0.2.128",
+        "192.0.2.191",
+        62
+      ],
+      "expected": [
+        "192.0.2.128",
+        "192.0.2.191",
+        62
+      ],
+      "passed": true
+    },
+    {
+      "item": "VLSM地址数",
+      "result": 256,
+      "expected": 256,
+      "passed": true
+    },
+    {
+      "item": "分片载荷及偏移",
+      "result": [
+        3980,
+        3980,
+        185,
+        370
+      ],
+      "expected": [
+        3980,
+        3980,
+        185,
+        370
+      ],
+      "passed": true
+    },
+    {
+      "item": "PPP字节转义",
+      "result": "41 7D 5E 7D 5D",
+      "expected": "41 7D 5E 7D 5D",
+      "passed": true
+    },
+    {
+      "item": "Ethernet填充及MAC帧",
+      "result": [
+        26,
+        64
+      ],
+      "expected": [
+        26,
+        64
+      ],
+      "passed": true
+    },
+    {
+      "item": "碰撞最短帧",
+      "result": 512,
+      "expected": 512,
+      "passed": true
+    },
+    {
+      "item": "GBN与SR3位窗口",
+      "result": [
+        7,
+        4
+      ],
+      "expected": [
+        7,
+        4
+      ],
+      "passed": true
+    },
+    {
+      "item": "停止等待利用率",
+      "result": 9.0909,
+      "expected": 9.0909,
+      "passed": true
+    },
+    {
+      "item": "TCP数据与FIN占号",
+      "result": [
+        1001,
+        1501,
+        1502,
+        2
+      ],
+      "expected": [
+        1001,
+        1501,
+        1502,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "item": "TCP可新发字节",
+      "result": 1500,
+      "expected": 1500,
+      "passed": true
+    },
+    {
+      "item": "RTO核心教学式",
+      "result": [
+        25.0,
+        105.0,
+        205
+      ],
+      "expected": [
+        25,
+        105,
+        205
+      ],
+      "passed": true
+    },
+    {
+      "item": "反码回卷校验和",
+      "result": "0xfffe",
+      "expected": "0xfffe",
+      "passed": true
+    },
+    {
+      "item": "RSA",
+      "result": [
+        13,
+        7
+      ],
+      "expected": [
+        13,
+        7
+      ],
+      "passed": true
+    },
+    {
+      "item": "DH",
+      "result": [
+        8,
+        19,
+        2,
+        2
+      ],
+      "expected": [
+        8,
+        19,
+        2,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "item": "两两共享密钥",
+      "result": 10,
+      "expected": 10,
+      "passed": true
+    },
+    {
+      "item": "分发理想下界",
+      "result": [
+        50.0,
+        25.0
+      ],
+      "expected": [
+        50,
+        25
+      ],
+      "passed": true
+    },
+    {
+      "item": "最短路径独立枚举",
+      "result": [
+        4,
+        [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      ],
+      "expected": [
+        4,
+        [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "item": "样本数",
+      "result": 6,
+      "expected": 6,
+      "passed": true
+    },
+    {
+      "item": "原卷分值基数sysu-2009",
+      "result": 100,
+      "expected": 100,
+      "passed": true
+    },
+    {
+      "item": "原卷分值基数sysu-2010",
+      "result": 100,
+      "expected": 100,
+      "passed": true
+    },
+    {
+      "item": "原卷分值基数sysu-2011",
+      "result": 100,
+      "expected": 100,
+      "passed": true
+    },
+    {
+      "item": "原卷分值基数sysu-2012",
+      "result": 100,
+      "expected": 100,
+      "passed": true
+    },
+    {
+      "item": "原卷分值基数sysu-2014",
+      "result": 100,
+      "expected": 100,
+      "passed": true
+    },
+    {
+      "item": "原卷分值基数ustc-2020",
+      "result": 100,
+      "expected": 100,
+      "passed": true
+    }
+  ]
+}

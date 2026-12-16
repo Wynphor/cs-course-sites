@@ -1,0 +1,48 @@
+{
+  "status": "checked",
+  "dfd": {
+    "parentP1": {
+      "in": [
+        "借阅申请",
+        "读者信息",
+        "馆藏信息",
+        "借阅信息"
+      ],
+      "out": [
+        "借阅结果",
+        "馆藏更新",
+        "借阅记录"
+      ]
+    },
+    "childP1": {
+      "in": [
+        "借阅申请",
+        "读者信息",
+        "馆藏信息",
+        "借阅信息"
+      ],
+      "out": [
+        "借阅结果",
+        "馆藏更新",
+        "借阅记录"
+      ]
+    },
+    "balanced": true,
+    "notation": "Gane–Sarson；重复存储同一D编号"
+  },
+  "entities": {
+    "Reader": "readerId",
+    "BookTitle": "titleId",
+    "Copy": "copyId",
+    "Loan": "loanId",
+    "Reservation": "reservationId"
+  },
+  "invariants": [
+    "每条Loan关联1个Reader和1个Copy",
+    "每条Reservation关联1个Reader和1个BookTitle",
+    "同一Copy历史Loan为0..*，有效Loan至多1条",
+    "同一Reader有效Loan上限5，读者维度并发须受控"
+  ],
+  "uml": "14图种全部有独立原生例图；关系与符号进行人工语义核对。",
+  "limits": "本记录列出模型约束及核对结果；不声称仅靠符号或计数可证明业务实现正确。"
+}

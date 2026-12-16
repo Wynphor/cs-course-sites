@@ -1,0 +1,2896 @@
+{
+  "rows": [
+    {
+      "group": "两判定程序",
+      "source": "f3p24",
+      "input": [
+        3,
+        -1,
+        2
+      ],
+      "expected": "a→c→e",
+      "actual": "a→c→e",
+      "status": "一致",
+      "trace": {
+        "conditions": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "evaluated": [
+          true,
+          true,
+          true,
+          null
+        ],
+        "decisions": [
+          true,
+          true
+        ],
+        "z_after_first": -2,
+        "z_final": 0,
+        "path": "a→c→e"
+      }
+    },
+    {
+      "group": "两判定程序",
+      "source": "f3p27",
+      "input": [
+        2,
+        -1,
+        1
+      ],
+      "expected": "a→c→d",
+      "actual": "a→c→d",
+      "status": "一致",
+      "trace": {
+        "conditions": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "evaluated": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "decisions": [
+          true,
+          false
+        ],
+        "z_after_first": -2,
+        "z_final": -2,
+        "path": "a→c→d"
+      }
+    },
+    {
+      "group": "两判定程序",
+      "source": "f3p27",
+      "input": [
+        -3,
+        1,
+        -1
+      ],
+      "expected": "a→b→d",
+      "actual": "a→b→d",
+      "status": "一致",
+      "trace": {
+        "conditions": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "evaluated": [
+          false,
+          null,
+          false,
+          false
+        ],
+        "decisions": [
+          false,
+          false
+        ],
+        "z_after_first": -1,
+        "z_final": -1,
+        "path": "a→b→d"
+      }
+    },
+    {
+      "group": "两判定程序",
+      "source": "f3p27",
+      "input": [
+        3,
+        -1,
+        5
+      ],
+      "expected": "a→c→e",
+      "actual": "a→c→e",
+      "status": "一致",
+      "trace": {
+        "conditions": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evaluated": [
+          true,
+          true,
+          true,
+          null
+        ],
+        "decisions": [
+          true,
+          true
+        ],
+        "z_after_first": 1,
+        "z_final": 3,
+        "path": "a→c→e"
+      }
+    },
+    {
+      "group": "两判定程序",
+      "source": "f3p27",
+      "input": [
+        1,
+        1,
+        1
+      ],
+      "expected": "a→b→e",
+      "actual": "a→b→e",
+      "status": "一致",
+      "trace": {
+        "conditions": [
+          true,
+          false,
+          false,
+          true
+        ],
+        "evaluated": [
+          true,
+          false,
+          false,
+          true
+        ],
+        "decisions": [
+          false,
+          true
+        ],
+        "z_after_first": 1,
+        "z_final": 3,
+        "path": "a→b→e"
+      }
+    },
+    {
+      "group": "两判定程序",
+      "source": "f3p30",
+      "input": [
+        3,
+        1,
+        5
+      ],
+      "expected": "a→b→e",
+      "actual": "a→b→e",
+      "status": "一致",
+      "trace": {
+        "conditions": [
+          true,
+          false,
+          true,
+          true
+        ],
+        "evaluated": [
+          true,
+          false,
+          true,
+          null
+        ],
+        "decisions": [
+          false,
+          true
+        ],
+        "z_after_first": 5,
+        "z_final": 9,
+        "path": "a→b→e"
+      }
+    },
+    {
+      "group": "两判定程序",
+      "source": "f3p30",
+      "input": [
+        -3,
+        1,
+        -1
+      ],
+      "expected": "a→b→d",
+      "actual": "a→b→d",
+      "status": "一致",
+      "trace": {
+        "conditions": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "evaluated": [
+          false,
+          null,
+          false,
+          false
+        ],
+        "decisions": [
+          false,
+          false
+        ],
+        "z_after_first": -1,
+        "z_final": -1,
+        "path": "a→b→d"
+      }
+    },
+    {
+      "group": "两判定程序",
+      "source": "f3p30",
+      "input": [
+        3,
+        -1,
+        1
+      ],
+      "expected": "a→c→e",
+      "actual": "a→c→e",
+      "status": "一致",
+      "trace": {
+        "conditions": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "evaluated": [
+          true,
+          true,
+          true,
+          null
+        ],
+        "decisions": [
+          true,
+          true
+        ],
+        "z_after_first": -3,
+        "z_final": -1,
+        "path": "a→c→e"
+      }
+    },
+    {
+      "group": "两判定程序",
+      "source": "f3p33",
+      "input": [
+        3,
+        1,
+        5
+      ],
+      "expected": "a→b→e",
+      "actual": "a→b→e",
+      "status": "一致",
+      "trace": {
+        "conditions": [
+          true,
+          false,
+          true,
+          true
+        ],
+        "evaluated": [
+          true,
+          false,
+          true,
+          null
+        ],
+        "decisions": [
+          false,
+          true
+        ],
+        "z_after_first": 5,
+        "z_final": 9,
+        "path": "a→b→e"
+      }
+    },
+    {
+      "group": "两判定程序",
+      "source": "f3p33",
+      "input": [
+        -3,
+        1,
+        -1
+      ],
+      "expected": "a→b→d",
+      "actual": "a→b→d",
+      "status": "一致",
+      "trace": {
+        "conditions": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "evaluated": [
+          false,
+          null,
+          false,
+          false
+        ],
+        "decisions": [
+          false,
+          false
+        ],
+        "z_after_first": -1,
+        "z_final": -1,
+        "path": "a→b→d"
+      }
+    },
+    {
+      "group": "两判定程序",
+      "source": "f3p33",
+      "input": [
+        3,
+        -1,
+        1
+      ],
+      "expected": "a→c→e",
+      "actual": "a→c→e",
+      "status": "一致",
+      "trace": {
+        "conditions": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "evaluated": [
+          true,
+          true,
+          true,
+          null
+        ],
+        "decisions": [
+          true,
+          true
+        ],
+        "z_after_first": -3,
+        "z_final": -1,
+        "path": "a→c→e"
+      }
+    },
+    {
+      "group": "两判定程序",
+      "source": "f3p33",
+      "input": [
+        2,
+        -1,
+        1
+      ],
+      "expected": "a→c→d",
+      "actual": "a→c→d",
+      "status": "一致",
+      "trace": {
+        "conditions": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "evaluated": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "decisions": [
+          true,
+          false
+        ],
+        "z_after_first": -2,
+        "z_final": -2,
+        "path": "a→c→d"
+      }
+    },
+    {
+      "group": "两判定程序",
+      "source": "f3p38",
+      "input": [
+        3,
+        -1,
+        5
+      ],
+      "expected": "a→c→e",
+      "actual": "a→c→e",
+      "status": "一致",
+      "trace": {
+        "conditions": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "evaluated": [
+          true,
+          true,
+          true,
+          null
+        ],
+        "decisions": [
+          true,
+          true
+        ],
+        "z_after_first": 1,
+        "z_final": 3,
+        "path": "a→c→e"
+      }
+    },
+    {
+      "group": "两判定程序",
+      "source": "f3p38",
+      "input": [
+        -5,
+        -2,
+        1
+      ],
+      "expected": "a→b→e",
+      "actual": "a→b→e",
+      "status": "一致",
+      "trace": {
+        "conditions": [
+          false,
+          true,
+          false,
+          true
+        ],
+        "evaluated": [
+          false,
+          null,
+          false,
+          true
+        ],
+        "decisions": [
+          false,
+          true
+        ],
+        "z_after_first": 1,
+        "z_final": -6,
+        "path": "a→b→e"
+      }
+    },
+    {
+      "group": "两判定程序",
+      "source": "f3p38",
+      "input": [
+        6,
+        1,
+        -2
+      ],
+      "expected": "a→b→e",
+      "actual": "a→b→e",
+      "status": "一致",
+      "trace": {
+        "conditions": [
+          true,
+          false,
+          true,
+          false
+        ],
+        "evaluated": [
+          true,
+          false,
+          true,
+          null
+        ],
+        "decisions": [
+          false,
+          true
+        ],
+        "z_after_first": -2,
+        "z_final": 5,
+        "path": "a→b→e"
+      }
+    },
+    {
+      "group": "两判定程序",
+      "source": "f3p38",
+      "input": [
+        -3,
+        1,
+        -1
+      ],
+      "expected": "a→b→d",
+      "actual": "a→b→d",
+      "status": "一致",
+      "trace": {
+        "conditions": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "evaluated": [
+          false,
+          null,
+          false,
+          false
+        ],
+        "decisions": [
+          false,
+          false
+        ],
+        "z_after_first": -1,
+        "z_final": -1,
+        "path": "a→b→d"
+      }
+    },
+    {
+      "group": "条件标记",
+      "source": "f3p33",
+      "input": [
+        3,
+        -1,
+        1
+      ],
+      "expected": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "status": "不一致"
+    },
+    {
+      "group": "圈复杂度",
+      "source": "f3p11",
+      "input": {
+        "E": 10,
+        "N": 8
+      },
+      "expected": 4,
+      "actual": 4,
+      "status": "一致"
+    },
+    {
+      "group": "圈复杂度",
+      "source": "f3p14",
+      "input": {
+        "E": 13,
+        "N": 11
+      },
+      "expected": 4,
+      "actual": 4,
+      "status": "一致"
+    },
+    {
+      "group": "圈复杂度",
+      "source": "f3p18",
+      "input": {
+        "E": 10,
+        "N": 8
+      },
+      "expected": 4,
+      "actual": 4,
+      "status": "一致"
+    },
+    {
+      "group": "圈复杂度",
+      "source": "f3p42",
+      "input": {
+        "E": 13,
+        "N": 11
+      },
+      "expected": 4,
+      "actual": 4,
+      "status": "一致"
+    },
+    {
+      "group": "闰年",
+      "source": "f3p19",
+      "input": 1999,
+      "expected": 0,
+      "actual": 0,
+      "status": "一致"
+    },
+    {
+      "group": "闰年",
+      "source": "f3p19",
+      "input": 2000,
+      "expected": 1,
+      "actual": 1,
+      "status": "一致"
+    },
+    {
+      "group": "闰年",
+      "source": "f3p19",
+      "input": 1900,
+      "expected": 0,
+      "actual": 0,
+      "status": "一致"
+    },
+    {
+      "group": "闰年",
+      "source": "f3p19",
+      "input": 2020,
+      "expected": 1,
+      "actual": 1,
+      "status": "一致"
+    },
+    {
+      "group": "三角形",
+      "source": "f3p43",
+      "input": [
+        6,
+        6,
+        6
+      ],
+      "expected": "等边三角形",
+      "actual": "等边三角形",
+      "status": "一致"
+    },
+    {
+      "group": "三角形",
+      "source": "f3p43",
+      "input": [
+        6,
+        6,
+        8
+      ],
+      "expected": "等腰三角形",
+      "actual": "等腰三角形",
+      "status": "一致"
+    },
+    {
+      "group": "三角形",
+      "source": "f3p43",
+      "input": [
+        3,
+        4,
+        5
+      ],
+      "expected": "一般三角形",
+      "actual": "一般三角形",
+      "status": "一致"
+    },
+    {
+      "group": "三角形",
+      "source": "f3p43",
+      "input": [
+        3,
+        3,
+        6
+      ],
+      "expected": "不构成三角形",
+      "actual": "不构成三角形",
+      "status": "一致"
+    },
+    {
+      "group": "除法预期值",
+      "source": "f3p54",
+      "input": [
+        1,
+        1
+      ],
+      "expected": 1,
+      "actual": 1.0,
+      "status": "一致"
+    },
+    {
+      "group": "除法预期值",
+      "source": "f3p54",
+      "input": [
+        1,
+        -1
+      ],
+      "expected": -1,
+      "actual": -1.0,
+      "status": "一致"
+    },
+    {
+      "group": "除法预期值",
+      "source": "f3p54",
+      "input": [
+        -1,
+        -1
+      ],
+      "expected": 1,
+      "actual": 1.0,
+      "status": "一致"
+    },
+    {
+      "group": "除法预期值",
+      "source": "f3p54",
+      "input": [
+        -1,
+        1
+      ],
+      "expected": -1,
+      "actual": -1.0,
+      "status": "一致"
+    },
+    {
+      "group": "除法预期值",
+      "source": "f3p54",
+      "input": [
+        1,
+        0
+      ],
+      "expected": "错误",
+      "actual": "错误",
+      "status": "一致"
+    },
+    {
+      "group": "除法预期值",
+      "source": "f3p54",
+      "input": [
+        -1,
+        0
+      ],
+      "expected": "错误",
+      "actual": "错误",
+      "status": "一致"
+    },
+    {
+      "group": "除法预期值",
+      "source": "f3p54",
+      "input": [
+        0,
+        0
+      ],
+      "expected": "错误",
+      "actual": "错误",
+      "status": "一致"
+    },
+    {
+      "group": "除法预期值",
+      "source": "f3p54",
+      "input": [
+        0,
+        1
+      ],
+      "expected": 0,
+      "actual": 0.0,
+      "status": "一致"
+    },
+    {
+      "group": "除法预期值",
+      "source": "f3p54",
+      "input": [
+        0,
+        -1
+      ],
+      "expected": 0,
+      "actual": -0.0,
+      "status": "一致"
+    },
+    {
+      "group": "中间值预期",
+      "source": "f3p60",
+      "input": [
+        1,
+        1,
+        2
+      ],
+      "expected": 1,
+      "actual": 1,
+      "status": "一致"
+    },
+    {
+      "group": "课件记载输出对比",
+      "source": "f3p61",
+      "input": [
+        1,
+        1,
+        2
+      ],
+      "expected": 1,
+      "actual": 1,
+      "status": "一致"
+    },
+    {
+      "group": "中间值预期",
+      "source": "f3p60",
+      "input": [
+        1,
+        2,
+        3
+      ],
+      "expected": 2,
+      "actual": 2,
+      "status": "一致"
+    },
+    {
+      "group": "课件记载输出对比",
+      "source": "f3p61",
+      "input": [
+        1,
+        2,
+        3
+      ],
+      "expected": 2,
+      "actual": 2,
+      "status": "一致"
+    },
+    {
+      "group": "中间值预期",
+      "source": "f3p60",
+      "input": [
+        3,
+        2,
+        1
+      ],
+      "expected": 2,
+      "actual": 2,
+      "status": "一致"
+    },
+    {
+      "group": "课件记载输出对比",
+      "source": "f3p61",
+      "input": [
+        3,
+        2,
+        1
+      ],
+      "expected": 2,
+      "actual": 2,
+      "status": "一致"
+    },
+    {
+      "group": "中间值预期",
+      "source": "f3p60",
+      "input": [
+        3,
+        3,
+        3
+      ],
+      "expected": 3,
+      "actual": 3,
+      "status": "一致"
+    },
+    {
+      "group": "课件记载输出对比",
+      "source": "f3p61",
+      "input": [
+        3,
+        3,
+        3
+      ],
+      "expected": 3,
+      "actual": 3,
+      "status": "一致"
+    },
+    {
+      "group": "中间值预期",
+      "source": "f3p60",
+      "input": [
+        6,
+        4,
+        5
+      ],
+      "expected": 5,
+      "actual": 5,
+      "status": "一致"
+    },
+    {
+      "group": "课件记载输出对比",
+      "source": "f3p61",
+      "input": [
+        6,
+        4,
+        5
+      ],
+      "expected": 5,
+      "actual": 5,
+      "status": "一致"
+    },
+    {
+      "group": "中间值预期",
+      "source": "f3p60",
+      "input": [
+        6,
+        8,
+        4
+      ],
+      "expected": 6,
+      "actual": 6,
+      "status": "一致"
+    },
+    {
+      "group": "课件记载输出对比",
+      "source": "f3p61",
+      "input": [
+        6,
+        8,
+        4
+      ],
+      "expected": 6,
+      "actual": 6,
+      "status": "一致"
+    },
+    {
+      "group": "中间值预期",
+      "source": "f3p60",
+      "input": [
+        8,
+        4,
+        9
+      ],
+      "expected": 8,
+      "actual": 8,
+      "status": "一致"
+    },
+    {
+      "group": "课件记载输出对比",
+      "source": "f3p61",
+      "input": [
+        8,
+        4,
+        9
+      ],
+      "expected": 8,
+      "actual": 4,
+      "status": "不一致"
+    },
+    {
+      "group": "QQ等价类",
+      "source": "f1p16",
+      "input": "147258",
+      "expected": true,
+      "actual": true,
+      "status": "一致"
+    },
+    {
+      "group": "QQ等价类",
+      "source": "f1p16",
+      "input": "12345",
+      "expected": false,
+      "actual": false,
+      "status": "一致"
+    },
+    {
+      "group": "QQ等价类",
+      "source": "f1p16",
+      "input": "14725836912",
+      "expected": false,
+      "actual": false,
+      "status": "一致"
+    },
+    {
+      "group": "QQ等价类",
+      "source": "f1p16",
+      "input": "1234@&",
+      "expected": false,
+      "actual": false,
+      "status": "一致"
+    },
+    {
+      "group": "QQ等价类",
+      "source": "f1p16",
+      "input": "",
+      "expected": false,
+      "actual": false,
+      "status": "一致"
+    },
+    {
+      "group": "QQ等价类",
+      "source": "f1p16",
+      "input": "@#&88888888",
+      "expected": false,
+      "actual": false,
+      "status": "一致"
+    },
+    {
+      "group": "QQ边界长度",
+      "source": "f1p24",
+      "input": "14725",
+      "expected": 5,
+      "actual": 5,
+      "status": "一致"
+    },
+    {
+      "group": "QQ边界有效性",
+      "source": "f1p24",
+      "input": "14725",
+      "expected": false,
+      "actual": false,
+      "status": "一致"
+    },
+    {
+      "group": "QQ边界长度",
+      "source": "f1p24",
+      "input": "123456",
+      "expected": 6,
+      "actual": 6,
+      "status": "一致"
+    },
+    {
+      "group": "QQ边界有效性",
+      "source": "f1p24",
+      "input": "123456",
+      "expected": true,
+      "actual": true,
+      "status": "一致"
+    },
+    {
+      "group": "QQ边界长度",
+      "source": "f1p24",
+      "input": "1345678",
+      "expected": 7,
+      "actual": 7,
+      "status": "一致"
+    },
+    {
+      "group": "QQ边界有效性",
+      "source": "f1p24",
+      "input": "1345678",
+      "expected": true,
+      "actual": true,
+      "status": "一致"
+    },
+    {
+      "group": "QQ边界长度",
+      "source": "f1p24",
+      "input": "23616666",
+      "expected": 8,
+      "actual": 8,
+      "status": "一致"
+    },
+    {
+      "group": "QQ边界有效性",
+      "source": "f1p24",
+      "input": "23616666",
+      "expected": true,
+      "actual": true,
+      "status": "一致"
+    },
+    {
+      "group": "QQ边界长度",
+      "source": "f1p24",
+      "input": "564789100",
+      "expected": 9,
+      "actual": 9,
+      "status": "一致"
+    },
+    {
+      "group": "QQ边界有效性",
+      "source": "f1p24",
+      "input": "564789100",
+      "expected": true,
+      "actual": true,
+      "status": "一致"
+    },
+    {
+      "group": "QQ边界长度",
+      "source": "f1p24",
+      "input": "3316556666",
+      "expected": 10,
+      "actual": 10,
+      "status": "一致"
+    },
+    {
+      "group": "QQ边界有效性",
+      "source": "f1p24",
+      "input": "3316556666",
+      "expected": true,
+      "actual": true,
+      "status": "一致"
+    },
+    {
+      "group": "QQ边界长度",
+      "source": "f1p24",
+      "input": "33165566897",
+      "expected": 11,
+      "actual": 11,
+      "status": "一致"
+    },
+    {
+      "group": "QQ边界有效性",
+      "source": "f1p24",
+      "input": "33165566897",
+      "expected": false,
+      "actual": false,
+      "status": "一致"
+    },
+    {
+      "group": "正交性",
+      "source": "f1p56",
+      "input": {
+        "rows": 4,
+        "columns": 3
+      },
+      "expected": true,
+      "actual": true,
+      "status": "一致"
+    },
+    {
+      "group": "正交性",
+      "source": "f1p58",
+      "input": {
+        "rows": 8,
+        "columns": 5
+      },
+      "expected": true,
+      "actual": true,
+      "status": "一致"
+    },
+    {
+      "group": "正交性",
+      "source": "f1p62",
+      "input": {
+        "rows": 9,
+        "columns": 4
+      },
+      "expected": true,
+      "actual": true,
+      "status": "一致"
+    },
+    {
+      "group": "正交性",
+      "source": "f1p68",
+      "input": {
+        "rows": 16,
+        "columns": 5
+      },
+      "expected": true,
+      "actual": true,
+      "status": "一致"
+    },
+    {
+      "group": "阅读决策表",
+      "source": "f1p41/f1p48",
+      "input": [
+        1,
+        1,
+        1
+      ],
+      "expected": "休息",
+      "actual": "休息",
+      "status": "一致"
+    },
+    {
+      "group": "阅读决策表",
+      "source": "f1p41/f1p48",
+      "input": [
+        1,
+        1,
+        0
+      ],
+      "expected": "休息",
+      "actual": "休息",
+      "status": "一致"
+    },
+    {
+      "group": "阅读决策表",
+      "source": "f1p41/f1p48",
+      "input": [
+        1,
+        0,
+        0
+      ],
+      "expected": "休息",
+      "actual": "休息",
+      "status": "一致"
+    },
+    {
+      "group": "阅读决策表",
+      "source": "f1p41/f1p48",
+      "input": [
+        1,
+        0,
+        1
+      ],
+      "expected": "休息",
+      "actual": "休息",
+      "status": "一致"
+    },
+    {
+      "group": "阅读决策表",
+      "source": "f1p41/f1p48",
+      "input": [
+        0,
+        0,
+        1
+      ],
+      "expected": "跳章",
+      "actual": "跳章",
+      "status": "一致"
+    },
+    {
+      "group": "阅读决策表",
+      "source": "f1p41/f1p48",
+      "input": [
+        0,
+        1,
+        1
+      ],
+      "expected": "重读",
+      "actual": "重读",
+      "status": "一致"
+    },
+    {
+      "group": "阅读决策表",
+      "source": "f1p41/f1p48",
+      "input": [
+        0,
+        1,
+        0
+      ],
+      "expected": "继续",
+      "actual": "继续",
+      "status": "一致"
+    },
+    {
+      "group": "阅读决策表",
+      "source": "f1p41/f1p48",
+      "input": [
+        0,
+        0,
+        0
+      ],
+      "expected": "跳章",
+      "actual": "跳章",
+      "status": "一致"
+    },
+    {
+      "group": "整数取值个数",
+      "source": "f2p25",
+      "input": "[30,100000]",
+      "expected": 99971,
+      "actual": 99971,
+      "status": "一致"
+    },
+    {
+      "group": "32位双输入",
+      "source": "f0p101",
+      "input": "组合总数",
+      "expected": 18446744073709551616,
+      "actual": 18446744073709551616,
+      "status": "一致"
+    },
+    {
+      "group": "精确有理数表达式",
+      "source": "f0p14",
+      "input": "(4195835/3145727)*3145727-4195835",
+      "expected": 0,
+      "actual": 0,
+      "status": "一致"
+    },
+    {
+      "group": "朋友圈需求判断",
+      "source": "f0p126",
+      "input": [
+        50,
+        0,
+        0
+      ],
+      "expected": true,
+      "actual": true,
+      "status": "一致"
+    },
+    {
+      "group": "朋友圈需求判断",
+      "source": "f0p126",
+      "input": [
+        0,
+        0,
+        0
+      ],
+      "expected": false,
+      "actual": false,
+      "status": "一致"
+    },
+    {
+      "group": "朋友圈需求判断",
+      "source": "f0p126",
+      "input": [
+        0,
+        1,
+        0
+      ],
+      "expected": true,
+      "actual": true,
+      "status": "一致"
+    },
+    {
+      "group": "朋友圈需求判断",
+      "source": "f0p126",
+      "input": [
+        0,
+        10,
+        0
+      ],
+      "expected": false,
+      "actual": false,
+      "status": "一致"
+    },
+    {
+      "group": "朋友圈需求判断",
+      "source": "f0p127",
+      "input": [
+        0,
+        0,
+        15
+      ],
+      "expected": true,
+      "actual": true,
+      "status": "一致"
+    },
+    {
+      "group": "朋友圈需求判断",
+      "source": "f0p127",
+      "input": [
+        0,
+        0,
+        20
+      ],
+      "expected": false,
+      "actual": false,
+      "status": "一致"
+    },
+    {
+      "group": "朋友圈需求判断",
+      "source": "f0p127",
+      "input": [
+        10,
+        9,
+        0
+      ],
+      "expected": true,
+      "actual": true,
+      "status": "一致"
+    },
+    {
+      "group": "朋友圈需求判断",
+      "source": "f0p127",
+      "input": [
+        10,
+        0,
+        10
+      ],
+      "expected": true,
+      "actual": true,
+      "status": "一致"
+    },
+    {
+      "group": "机票路径合法",
+      "source": "f1p97",
+      "input": [
+        "预订",
+        "取消"
+      ],
+      "expected": true,
+      "actual": true,
+      "status": "一致"
+    },
+    {
+      "group": "机票路径合法",
+      "source": "f1p97",
+      "input": [
+        "预订",
+        "支付",
+        "取消"
+      ],
+      "expected": true,
+      "actual": true,
+      "status": "一致"
+    },
+    {
+      "group": "机票路径合法",
+      "source": "f1p97",
+      "input": [
+        "预订",
+        "支付",
+        "出票",
+        "取消"
+      ],
+      "expected": true,
+      "actual": true,
+      "status": "一致"
+    },
+    {
+      "group": "机票路径合法",
+      "source": "f1p97",
+      "input": [
+        "预订",
+        "支付",
+        "出票",
+        "使用"
+      ],
+      "expected": true,
+      "actual": true,
+      "status": "一致"
+    },
+    {
+      "group": "机票合法迁移覆盖",
+      "source": "f1p97",
+      "input": [
+        [
+          "出票",
+          "使用"
+        ],
+        [
+          "支付",
+          "出票"
+        ],
+        [
+          "出票",
+          "取消"
+        ],
+        [
+          "预订",
+          "支付"
+        ],
+        [
+          "预订",
+          "取消"
+        ],
+        [
+          "支付",
+          "取消"
+        ]
+      ],
+      "expected": 6,
+      "actual": 6,
+      "status": "一致"
+    }
+  ],
+  "coverage": {
+    "24": {
+      "decision_outcomes": [
+        [
+          true
+        ],
+        [
+          true
+        ]
+      ],
+      "logical_condition_values": [
+        [
+          true
+        ],
+        [
+          true
+        ],
+        [
+          true
+        ],
+        [
+          false
+        ]
+      ],
+      "short_circuit_evaluated_values": [
+        [
+          true
+        ],
+        [
+          true
+        ],
+        [
+          true
+        ],
+        []
+      ],
+      "local_combinations": [
+        [
+          [
+            true,
+            true
+          ]
+        ],
+        [
+          [
+            true,
+            false
+          ]
+        ]
+      ]
+    },
+    "27": {
+      "decision_outcomes": [
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ]
+      ],
+      "logical_condition_values": [
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ]
+      ],
+      "short_circuit_evaluated_values": [
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ]
+      ],
+      "local_combinations": [
+        [
+          [
+            false,
+            false
+          ],
+          [
+            true,
+            false
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ]
+      ]
+    },
+    "30": {
+      "decision_outcomes": [
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ]
+      ],
+      "logical_condition_values": [
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ]
+      ],
+      "short_circuit_evaluated_values": [
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          false
+        ]
+      ],
+      "local_combinations": [
+        [
+          [
+            false,
+            false
+          ],
+          [
+            true,
+            false
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        [
+          [
+            false,
+            false
+          ],
+          [
+            true,
+            false
+          ],
+          [
+            true,
+            true
+          ]
+        ]
+      ]
+    },
+    "33": {
+      "decision_outcomes": [
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ]
+      ],
+      "logical_condition_values": [
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ]
+      ],
+      "short_circuit_evaluated_values": [
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          false
+        ]
+      ],
+      "local_combinations": [
+        [
+          [
+            false,
+            false
+          ],
+          [
+            true,
+            false
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        [
+          [
+            false,
+            false
+          ],
+          [
+            true,
+            false
+          ],
+          [
+            true,
+            true
+          ]
+        ]
+      ]
+    },
+    "38": {
+      "decision_outcomes": [
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ]
+      ],
+      "logical_condition_values": [
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ]
+      ],
+      "short_circuit_evaluated_values": [
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ]
+      ],
+      "local_combinations": [
+        [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            true
+          ],
+          [
+            true,
+            false
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            true
+          ],
+          [
+            true,
+            false
+          ],
+          [
+            true,
+            true
+          ]
+        ]
+      ]
+    }
+  },
+  "graphs": {
+    "f3p11": {
+      "edges": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "E": 10,
+      "N": 8,
+      "V": 4,
+      "branch_outdegrees": {
+        "1": 2,
+        "2": 2,
+        "4": 2
+      }
+    },
+    "f3p14": {
+      "edges": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "E": 13,
+      "N": 11,
+      "V": 4,
+      "branch_outdegrees": {
+        "1": 2,
+        "3": 2,
+        "4": 2
+      }
+    },
+    "f3p18": {
+      "edges": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "E": 10,
+      "N": 8,
+      "V": 4,
+      "branch_outdegrees": {
+        "1": 2,
+        "3": 2,
+        "4": 2
+      }
+    },
+    "f3p42": {
+      "edges": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "E": 13,
+      "N": 11,
+      "V": 4,
+      "branch_outdegrees": {
+        "1": 2,
+        "2": 3
+      }
+    }
+  },
+  "orthogonal": {
+    "f1p56": {
+      "table": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "pair_checks": [
+        {
+          "columns": [
+            1,
+            2
+          ],
+          "expected_frequency": 1.0,
+          "observed": {
+            "(0, 0)": 1,
+            "(0, 1)": 1,
+            "(1, 0)": 1,
+            "(1, 1)": 1
+          },
+          "pass": true
+        },
+        {
+          "columns": [
+            1,
+            3
+          ],
+          "expected_frequency": 1.0,
+          "observed": {
+            "(0, 0)": 1,
+            "(0, 1)": 1,
+            "(1, 0)": 1,
+            "(1, 1)": 1
+          },
+          "pass": true
+        },
+        {
+          "columns": [
+            2,
+            3
+          ],
+          "expected_frequency": 1.0,
+          "observed": {
+            "(0, 0)": 1,
+            "(0, 1)": 1,
+            "(1, 0)": 1,
+            "(1, 1)": 1
+          },
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    "f1p58": {
+      "table": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          3
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "pair_checks": [
+        {
+          "columns": [
+            1,
+            2
+          ],
+          "expected_frequency": 2.0,
+          "observed": {
+            "(0, 0)": 2,
+            "(0, 1)": 2,
+            "(1, 0)": 2,
+            "(1, 1)": 2
+          },
+          "pass": true
+        },
+        {
+          "columns": [
+            1,
+            3
+          ],
+          "expected_frequency": 2.0,
+          "observed": {
+            "(0, 0)": 2,
+            "(0, 1)": 2,
+            "(1, 0)": 2,
+            "(1, 1)": 2
+          },
+          "pass": true
+        },
+        {
+          "columns": [
+            1,
+            4
+          ],
+          "expected_frequency": 2.0,
+          "observed": {
+            "(0, 0)": 2,
+            "(0, 1)": 2,
+            "(1, 0)": 2,
+            "(1, 1)": 2
+          },
+          "pass": true
+        },
+        {
+          "columns": [
+            1,
+            5
+          ],
+          "expected_frequency": 1.0,
+          "observed": {
+            "(0, 0)": 1,
+            "(0, 1)": 1,
+            "(0, 2)": 1,
+            "(0, 3)": 1,
+            "(1, 0)": 1,
+            "(1, 1)": 1,
+            "(1, 2)": 1,
+            "(1, 3)": 1
+          },
+          "pass": true
+        },
+        {
+          "columns": [
+            2,
+            3
+          ],
+          "expected_frequency": 2.0,
+          "observed": {
+            "(0, 0)": 2,
+            "(0, 1)": 2,
+            "(1, 0)": 2,
+            "(1, 1)": 2
+          },
+          "pass": true
+        },
+        {
+          "columns": [
+            2,
+            4
+          ],
+          "expected_frequency": 2.0,
+          "observed": {
+            "(0, 0)": 2,
+            "(0, 1)": 2,
+            "(1, 0)": 2,
+            "(1, 1)": 2
+          },
+          "pass": true
+        },
+        {
+          "columns": [
+            2,
+            5
+          ],
+          "expected_frequency": 1.0,
+          "observed": {
+            "(0, 0)": 1,
+            "(0, 1)": 1,
+            "(0, 2)": 1,
+            "(0, 3)": 1,
+            "(1, 0)": 1,
+            "(1, 1)": 1,
+            "(1, 2)": 1,
+            "(1, 3)": 1
+          },
+          "pass": true
+        },
+        {
+          "columns": [
+            3,
+            4
+          ],
+          "expected_frequency": 2.0,
+          "observed": {
+            "(0, 0)": 2,
+            "(0, 1)": 2,
+            "(1, 0)": 2,
+            "(1, 1)": 2
+          },
+          "pass": true
+        },
+        {
+          "columns": [
+            3,
+            5
+          ],
+          "expected_frequency": 1.0,
+          "observed": {
+            "(0, 0)": 1,
+            "(0, 1)": 1,
+            "(0, 2)": 1,
+            "(0, 3)": 1,
+            "(1, 0)": 1,
+            "(1, 1)": 1,
+            "(1, 2)": 1,
+            "(1, 3)": 1
+          },
+          "pass": true
+        },
+        {
+          "columns": [
+            4,
+            5
+          ],
+          "expected_frequency": 1.0,
+          "observed": {
+            "(0, 0)": 1,
+            "(0, 1)": 1,
+            "(0, 2)": 1,
+            "(0, 3)": 1,
+            "(1, 0)": 1,
+            "(1, 1)": 1,
+            "(1, 2)": 1,
+            "(1, 3)": 1
+          },
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    "f1p62": {
+      "table": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          0
+        ]
+      ],
+      "pair_checks": [
+        {
+          "columns": [
+            1,
+            2
+          ],
+          "expected_frequency": 1.0,
+          "observed": {
+            "(0, 0)": 1,
+            "(0, 1)": 1,
+            "(0, 2)": 1,
+            "(1, 0)": 1,
+            "(1, 1)": 1,
+            "(1, 2)": 1,
+            "(2, 0)": 1,
+            "(2, 1)": 1,
+            "(2, 2)": 1
+          },
+          "pass": true
+        },
+        {
+          "columns": [
+            1,
+            3
+          ],
+          "expected_frequency": 1.0,
+          "observed": {
+            "(0, 0)": 1,
+            "(0, 1)": 1,
+            "(0, 2)": 1,
+            "(1, 0)": 1,
+            "(1, 1)": 1,
+            "(1, 2)": 1,
+            "(2, 0)": 1,
+            "(2, 1)": 1,
+            "(2, 2)": 1
+          },
+          "pass": true
+        },
+        {
+          "columns": [
+            1,
+            4
+          ],
+          "expected_frequency": 1.0,
+          "observed": {
+            "(0, 0)": 1,
+            "(0, 1)": 1,
+            "(0, 2)": 1,
+            "(1, 0)": 1,
+            "(1, 1)": 1,
+            "(1, 2)": 1,
+            "(2, 0)": 1,
+            "(2, 1)": 1,
+            "(2, 2)": 1
+          },
+          "pass": true
+        },
+        {
+          "columns": [
+            2,
+            3
+          ],
+          "expected_frequency": 1.0,
+          "observed": {
+            "(0, 0)": 1,
+            "(0, 1)": 1,
+            "(0, 2)": 1,
+            "(1, 0)": 1,
+            "(1, 1)": 1,
+            "(1, 2)": 1,
+            "(2, 0)": 1,
+            "(2, 1)": 1,
+            "(2, 2)": 1
+          },
+          "pass": true
+        },
+        {
+          "columns": [
+            2,
+            4
+          ],
+          "expected_frequency": 1.0,
+          "observed": {
+            "(0, 0)": 1,
+            "(0, 1)": 1,
+            "(0, 2)": 1,
+            "(1, 0)": 1,
+            "(1, 1)": 1,
+            "(1, 2)": 1,
+            "(2, 0)": 1,
+            "(2, 1)": 1,
+            "(2, 2)": 1
+          },
+          "pass": true
+        },
+        {
+          "columns": [
+            3,
+            4
+          ],
+          "expected_frequency": 1.0,
+          "observed": {
+            "(0, 0)": 1,
+            "(0, 1)": 1,
+            "(0, 2)": 1,
+            "(1, 0)": 1,
+            "(1, 1)": 1,
+            "(1, 2)": 1,
+            "(2, 0)": 1,
+            "(2, 1)": 1,
+            "(2, 2)": 1
+          },
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    "f1p68": {
+      "table": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          1,
+          0,
+          3,
+          2
+        ],
+        [
+          1,
+          2,
+          3,
+          0,
+          1
+        ],
+        [
+          1,
+          3,
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          0,
+          2,
+          3,
+          1
+        ],
+        [
+          2,
+          1,
+          3,
+          2,
+          0
+        ],
+        [
+          2,
+          2,
+          0,
+          1,
+          3
+        ],
+        [
+          2,
+          3,
+          1,
+          0,
+          2
+        ],
+        [
+          3,
+          0,
+          3,
+          1,
+          2
+        ],
+        [
+          3,
+          1,
+          2,
+          0,
+          3
+        ],
+        [
+          3,
+          2,
+          1,
+          3,
+          0
+        ],
+        [
+          3,
+          3,
+          0,
+          2,
+          1
+        ]
+      ],
+      "pair_checks": [
+        {
+          "columns": [
+            1,
+            2
+          ],
+          "expected_frequency": 1.0,
+          "observed": {
+            "(0, 0)": 1,
+            "(0, 1)": 1,
+            "(0, 2)": 1,
+            "(0, 3)": 1,
+            "(1, 0)": 1,
+            "(1, 1)": 1,
+            "(1, 2)": 1,
+            "(1, 3)": 1,
+            "(2, 0)": 1,
+            "(2, 1)": 1,
+            "(2, 2)": 1,
+            "(2, 3)": 1,
+            "(3, 0)": 1,
+            "(3, 1)": 1,
+            "(3, 2)": 1,
+            "(3, 3)": 1
+          },
+          "pass": true
+        },
+        {
+          "columns": [
+            1,
+            3
+          ],
+          "expected_frequency": 1.0,
+          "observed": {
+            "(0, 0)": 1,
+            "(0, 1)": 1,
+            "(0, 2)": 1,
+            "(0, 3)": 1,
+            "(1, 0)": 1,
+            "(1, 1)": 1,
+            "(1, 2)": 1,
+            "(1, 3)": 1,
+            "(2, 0)": 1,
+            "(2, 1)": 1,
+            "(2, 2)": 1,
+            "(2, 3)": 1,
+            "(3, 0)": 1,
+            "(3, 1)": 1,
+            "(3, 2)": 1,
+            "(3, 3)": 1
+          },
+          "pass": true
+        },
+        {
+          "columns": [
+            1,
+            4
+          ],
+          "expected_frequency": 1.0,
+          "observed": {
+            "(0, 0)": 1,
+            "(0, 1)": 1,
+            "(0, 2)": 1,
+            "(0, 3)": 1,
+            "(1, 0)": 1,
+            "(1, 1)": 1,
+            "(1, 2)": 1,
+            "(1, 3)": 1,
+            "(2, 0)": 1,
+            "(2, 1)": 1,
+            "(2, 2)": 1,
+            "(2, 3)": 1,
+            "(3, 0)": 1,
+            "(3, 1)": 1,
+            "(3, 2)": 1,
+            "(3, 3)": 1
+          },
+          "pass": true
+        },
+        {
+          "columns": [
+            1,
+            5
+          ],
+          "expected_frequency": 1.0,
+          "observed": {
+            "(0, 0)": 1,
+            "(0, 1)": 1,
+            "(0, 2)": 1,
+            "(0, 3)": 1,
+            "(1, 0)": 1,
+            "(1, 1)": 1,
+            "(1, 2)": 1,
+            "(1, 3)": 1,
+            "(2, 0)": 1,
+            "(2, 1)": 1,
+            "(2, 2)": 1,
+            "(2, 3)": 1,
+            "(3, 0)": 1,
+            "(3, 1)": 1,
+            "(3, 2)": 1,
+            "(3, 3)": 1
+          },
+          "pass": true
+        },
+        {
+          "columns": [
+            2,
+            3
+          ],
+          "expected_frequency": 1.0,
+          "observed": {
+            "(0, 0)": 1,
+            "(0, 1)": 1,
+            "(0, 2)": 1,
+            "(0, 3)": 1,
+            "(1, 0)": 1,
+            "(1, 1)": 1,
+            "(1, 2)": 1,
+            "(1, 3)": 1,
+            "(2, 0)": 1,
+            "(2, 1)": 1,
+            "(2, 2)": 1,
+            "(2, 3)": 1,
+            "(3, 0)": 1,
+            "(3, 1)": 1,
+            "(3, 2)": 1,
+            "(3, 3)": 1
+          },
+          "pass": true
+        },
+        {
+          "columns": [
+            2,
+            4
+          ],
+          "expected_frequency": 1.0,
+          "observed": {
+            "(0, 0)": 1,
+            "(0, 1)": 1,
+            "(0, 2)": 1,
+            "(0, 3)": 1,
+            "(1, 0)": 1,
+            "(1, 1)": 1,
+            "(1, 2)": 1,
+            "(1, 3)": 1,
+            "(2, 0)": 1,
+            "(2, 1)": 1,
+            "(2, 2)": 1,
+            "(2, 3)": 1,
+            "(3, 0)": 1,
+            "(3, 1)": 1,
+            "(3, 2)": 1,
+            "(3, 3)": 1
+          },
+          "pass": true
+        },
+        {
+          "columns": [
+            2,
+            5
+          ],
+          "expected_frequency": 1.0,
+          "observed": {
+            "(0, 0)": 1,
+            "(0, 1)": 1,
+            "(0, 2)": 1,
+            "(0, 3)": 1,
+            "(1, 0)": 1,
+            "(1, 1)": 1,
+            "(1, 2)": 1,
+            "(1, 3)": 1,
+            "(2, 0)": 1,
+            "(2, 1)": 1,
+            "(2, 2)": 1,
+            "(2, 3)": 1,
+            "(3, 0)": 1,
+            "(3, 1)": 1,
+            "(3, 2)": 1,
+            "(3, 3)": 1
+          },
+          "pass": true
+        },
+        {
+          "columns": [
+            3,
+            4
+          ],
+          "expected_frequency": 1.0,
+          "observed": {
+            "(0, 0)": 1,
+            "(0, 1)": 1,
+            "(0, 2)": 1,
+            "(0, 3)": 1,
+            "(1, 0)": 1,
+            "(1, 1)": 1,
+            "(1, 2)": 1,
+            "(1, 3)": 1,
+            "(2, 0)": 1,
+            "(2, 1)": 1,
+            "(2, 2)": 1,
+            "(2, 3)": 1,
+            "(3, 0)": 1,
+            "(3, 1)": 1,
+            "(3, 2)": 1,
+            "(3, 3)": 1
+          },
+          "pass": true
+        },
+        {
+          "columns": [
+            3,
+            5
+          ],
+          "expected_frequency": 1.0,
+          "observed": {
+            "(0, 0)": 1,
+            "(0, 1)": 1,
+            "(0, 2)": 1,
+            "(0, 3)": 1,
+            "(1, 0)": 1,
+            "(1, 1)": 1,
+            "(1, 2)": 1,
+            "(1, 3)": 1,
+            "(2, 0)": 1,
+            "(2, 1)": 1,
+            "(2, 2)": 1,
+            "(2, 3)": 1,
+            "(3, 0)": 1,
+            "(3, 1)": 1,
+            "(3, 2)": 1,
+            "(3, 3)": 1
+          },
+          "pass": true
+        },
+        {
+          "columns": [
+            4,
+            5
+          ],
+          "expected_frequency": 1.0,
+          "observed": {
+            "(0, 0)": 1,
+            "(0, 1)": 1,
+            "(0, 2)": 1,
+            "(0, 3)": 1,
+            "(1, 0)": 1,
+            "(1, 1)": 1,
+            "(1, 2)": 1,
+            "(1, 3)": 1,
+            "(2, 0)": 1,
+            "(2, 1)": 1,
+            "(2, 2)": 1,
+            "(2, 3)": 1,
+            "(3, 0)": 1,
+            "(3, 1)": 1,
+            "(3, 2)": 1,
+            "(3, 3)": 1
+          },
+          "pass": true
+        }
+      ],
+      "pass": true
+    }
+  },
+  "exhaustive_years_1000_per_second": 584942417.355072,
+  "note": "不一致包含课件故意展示的中间值缺陷输出；不代表两处都是教材笔误。未运行缺失源码。"
+}

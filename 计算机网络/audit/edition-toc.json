@@ -1,0 +1,514 @@
+{
+  "book": {
+    "title": "计算机网络（第9版）",
+    "authors": [
+      "谢希仁",
+      "谢钧",
+      "邢长友"
+    ],
+    "publisher": "电子工业出版社",
+    "isbn": "9787121527852",
+    "publication": "2026-06",
+    "prefaceDate": "2026-01",
+    "bibliographyVerified": true,
+    "source": "https://cbjj.phei.com.cn/module/goods/wssd_content.jsp?bookid=70139"
+  },
+  "verifiedAt": "2026-11-21",
+  "complete": false,
+  "chapterTitlesComplete": true,
+  "chapters": [
+    {
+      "number": "1",
+      "title": "概述",
+      "verified": true,
+      "coverage": "complete-sections",
+      "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy",
+      "sections": [
+        {
+          "number": "1.1",
+          "title": "计算机网络在信息时代中的作用",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "1.2",
+          "title": "互联网概述",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "1.2.1",
+          "title": "网络的网络",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "1.2.2",
+          "title": "互联网基础结构发展的三个阶段",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "1.2.3",
+          "title": "互联网的标准化工作",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "1.3",
+          "title": "互联网的组成",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "1.3.1",
+          "title": "互联网的边缘部分",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "1.3.2",
+          "title": "互联网的核心部分",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "1.4",
+          "title": "计算机网络在我国的发展",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "1.5",
+          "title": "计算机网络的类别",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "1.5.1",
+          "title": "计算机网络的定义",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "1.5.2",
+          "title": "几种不同类别的计算机网络",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "1.6",
+          "title": "计算机网络的性能",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "1.6.1",
+          "title": "计算机网络的性能指标",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "1.6.2",
+          "title": "计算机网络的非性能特征",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "1.7",
+          "title": "计算机网络体系结构",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "1.7.1",
+          "title": "计算机网络体系结构的形成",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "1.7.2",
+          "title": "协议与划分层次",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "1.7.3",
+          "title": "具有五层协议的体系结构",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "1.7.4",
+          "title": "TCP/IP的体系结构",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        }
+      ]
+    },
+    {
+      "number": "2",
+      "title": "物理层",
+      "verified": true,
+      "coverage": "complete-sections",
+      "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy",
+      "sections": [
+        {
+          "number": "2.1",
+          "title": "物理层的基本概念",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "2.2",
+          "title": "现代通信的基础知识",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "2.2.1",
+          "title": "通信中的常用术语",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "2.2.2",
+          "title": "有关信道的几个基本概念",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "2.2.3",
+          "title": "信道的极限容量",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "2.3",
+          "title": "物理层使用的传输媒体",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "2.3.1",
+          "title": "导引型传输媒体",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "2.3.2",
+          "title": "非导引型传输媒体",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "2.4",
+          "title": "信道复用技术",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "2.5",
+          "title": "数字传输系统",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "2.6",
+          "title": "宽带接入技术",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "2.6.1",
+          "title": "光纤接入",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "2.6.2",
+          "title": "非对称数字用户线ADSL",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "2.6.3",
+          "title": "光纤同轴混合网（HFC网）",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        }
+      ]
+    },
+    {
+      "number": "3",
+      "title": "数据链路层",
+      "verified": true,
+      "coverage": "complete-sections",
+      "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy",
+      "sections": [
+        {
+          "number": "3.1",
+          "title": "数据链路层的几个共同问题",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "3.1.1",
+          "title": "数据链路和帧",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "3.1.2",
+          "title": "三个基本问题",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "3.2",
+          "title": "点对点协议PPP",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "3.2.1",
+          "title": "PPP协议的特点",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "3.2.2",
+          "title": "PPP协议的帧格式",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "3.2.3",
+          "title": "PPP协议的工作状态",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "3.3",
+          "title": "以太网",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "3.3.1",
+          "title": "局域网中的以太网",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "3.3.2",
+          "title": "CSMA/CD协议",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "3.3.3",
+          "title": "以太网的信道利用率",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "3.3.4",
+          "title": "以太网的MAC地址",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "3.3.5",
+          "title": "以太网的MAC帧格式",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "3.4",
+          "title": "以太网演变成星形网",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "3.4.1",
+          "title": "从集线器到以太网交换机",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "3.4.2",
+          "title": "以太网交换机的自学习功能",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "3.4.3",
+          "title": "虚拟局域网",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "3.5",
+          "title": "高速以太网",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "3.5.1",
+          "title": "100BASE-T以太网",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "3.5.2",
+          "title": "吉比特以太网",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "3.5.3",
+          "title": "10吉比特以太网（10GbE）和更快的以太网",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "3.5.4",
+          "title": "使用以太网进行宽带接入",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        }
+      ]
+    },
+    {
+      "number": "4",
+      "title": "网络层",
+      "verified": true,
+      "coverage": "partial-sections",
+      "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy",
+      "sections": [
+        {
+          "number": "4.1",
+          "title": "互联网协议IP",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "4.1.1",
+          "title": "网络层提供的两种服务",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "4.1.2",
+          "title": "网络层中的重要协议",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "4.1.3",
+          "title": "虚拟互连网络",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "4.1.4",
+          "title": "IP地址",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "4.1.5",
+          "title": "IP地址与MAC地址",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "4.1.6",
+          "title": "地址解析协议ARP",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        },
+        {
+          "number": "4.1.7",
+          "title": "IP数据报的格式",
+          "verified": true,
+          "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy"
+        }
+      ]
+    },
+    {
+      "number": "5",
+      "title": "传输层",
+      "verified": true,
+      "coverage": "chapter-title-only",
+      "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy",
+      "sections": []
+    },
+    {
+      "number": "6",
+      "title": "应用层",
+      "verified": true,
+      "coverage": "chapter-title-only",
+      "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy",
+      "sections": []
+    },
+    {
+      "number": "7",
+      "title": "网络安全",
+      "verified": true,
+      "coverage": "chapter-title-only",
+      "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy",
+      "sections": []
+    },
+    {
+      "number": "8",
+      "title": "无线网络和移动网络",
+      "verified": true,
+      "coverage": "chapter-title-only",
+      "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy",
+      "sections": []
+    },
+    {
+      "number": "9",
+      "title": "新型网络技术",
+      "verified": true,
+      "coverage": "chapter-title-only",
+      "source": "https://www.yuntaigo.com/book.action?recordid=b2hvZmxtaGM5Nzg3MTIxNTI3ODUy",
+      "sections": []
+    }
+  ],
+  "limitations": [
+    "仅第1—3章节/小节标题及第4章至4.1.7可由匹配ISBN的公开商品目录核对；其后目录在来源中以省略号截断。第5—9章仅章名已核对，不补造节/小节。",
+    "出版社www正文为动态占位；cbjj正文直接访问超时，前言可由搜索索引核对。不能声称已完整读取出版社目录。",
+    "公开书商页数存在424与436页差异，未据此标注第9版页码。",
+    "不把第8版目录或页码冒作第9版。",
+    "源目录3.5.1、3.5.3排版连字已规范为空格；未改变技术标题含义。"
+  ],
+  "versionNotes": [
+    {
+      "subject": "DHCP",
+      "change": "从旧版应用层移到第9版网络层",
+      "verified": true,
+      "source": "https://cbjj.phei.com.cn/module/goods/wssd_content.jsp?bookid=70139"
+    },
+    {
+      "subject": "IPv6",
+      "change": "扩充IPv6编址及与IPv4互通内容；前言明确提及4.5.6协议转换",
+      "verified": true,
+      "source": "https://cbjj.phei.com.cn/module/goods/wssd_content.jsp?bookid=70139"
+    },
+    {
+      "subject": "第9章",
+      "change": "集中介绍SDN、NFV和数据中心网络",
+      "verified": true,
+      "source": "https://cbjj.phei.com.cn/module/goods/wssd_content.jsp?bookid=70139"
+    },
+    {
+      "subject": "ECN",
+      "change": "前言提及ECT/CE及5.9.3；正文应按RFC核对ECN位，不能把ECT/CE当作DSCP字段。",
+      "verified": true,
+      "source": "https://cbjj.phei.com.cn/module/goods/wssd_content.jsp?bookid=70139"
+    }
+  ]
+}

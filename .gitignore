@@ -1,8 +1,31 @@
 # 原始教学素材（教材、课件原件）
 */sources/
 
-# 审计与校核中间产物
-*/audit/
+# 审计与校核中间产物：仅保留站点页面实际链接的 23 个附件，其余不发布
+*/audit/*
+!计算机网络/audit/计算与题型核对说明.md
+!计算机网络/audit/exam-research.md
+!计算机网络/audit/exam-items.json
+!计算机网络/audit/exam-statistics.json
+!计算机网络/audit/edition-toc.json
+!计算机网络/audit/基础概念清单.csv
+!计算机网络/audit/基础概念验证.json
+!计算机网络/audit/计算与题型清单.csv
+!计算机网络/audit/题型覆盖核对.json
+!计算机网络/audit/题型验证.json
+!计算机网络/audit/验证说明.md
+!计算机网络/audit/逐项复算.json
+!计算机网络/audit/浏览器验证.json
+!计算机网络/audit/知识覆盖清单.csv
+!计算机网络/audit/教材目录对应.csv
+!计算机网络/audit/图表清单.csv
+!软件工程/audit/逐项复算.json
+!软件工程/audit/模型一致性.json
+!软件工程/audit/知识覆盖清单.csv
+!软件工程/audit/图表清单.csv
+!软件工程/audit/浏览器验证.json
+!软件测试基础/audit/逐项复算.csv
+!软件测试基础/audit/recalculation.json
 
 # 构建依赖与工具脚本
 */tools/

@@ -1,0 +1,886 @@
+[
+  {
+    "sampleId": "sysu-2009",
+    "question": "1",
+    "topicId": "crc",
+    "secondaryTopics": [],
+    "kind": "计算",
+    "score": 10,
+    "evidence": "PDF第1页；二进制多项式余数",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2009",
+    "question": "2",
+    "topicId": "ethernet",
+    "secondaryTopics": [
+      "delay"
+    ],
+    "kind": "综合",
+    "score": 10,
+    "evidence": "PDF第1页；争用机制与最短帧",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2009",
+    "question": "3",
+    "topicId": "routing",
+    "secondaryTopics": [
+      "delay"
+    ],
+    "kind": "简答",
+    "score": 10,
+    "evidence": "PDF第1页；路由器排队条件",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2009",
+    "question": "4",
+    "topicId": "routing",
+    "secondaryTopics": [
+      "subnet"
+    ],
+    "kind": "综合",
+    "score": 15,
+    "evidence": "PDF第1页；距离向量及路由表查找",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2009",
+    "question": "5",
+    "topicId": "layers",
+    "secondaryTopics": [
+      "ethernet"
+    ],
+    "kind": "综合",
+    "score": 15,
+    "evidence": "PDF第2页；四层封装及开销",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2009",
+    "question": "6",
+    "topicId": "connection",
+    "secondaryTopics": [
+      "tcp"
+    ],
+    "kind": "协议读图",
+    "score": 10,
+    "evidence": "PDF第2页；连接释放过程",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2009",
+    "question": "7",
+    "topicId": "congestion",
+    "secondaryTopics": [
+      "tcp"
+    ],
+    "kind": "曲线读图",
+    "score": 15,
+    "evidence": "PDF第3页；Reno阶段与丢失判定",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2009",
+    "question": "8",
+    "topicId": "wifi",
+    "secondaryTopics": [],
+    "kind": "简答",
+    "score": 15,
+    "evidence": "PDF第4页；无线争用机制",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2009",
+    "question": "加分题",
+    "topicId": "security",
+    "secondaryTopics": [],
+    "kind": "分析",
+    "score": 10,
+    "evidence": "PDF第4页；对称认证协议缺陷",
+    "bonus": true
+  },
+  {
+    "sampleId": "sysu-2010",
+    "question": "1",
+    "topicId": "crc",
+    "secondaryTopics": [],
+    "kind": "计算",
+    "score": 10,
+    "evidence": "PDF第1页；多项式检验",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2010",
+    "question": "2",
+    "topicId": "wifi",
+    "secondaryTopics": [],
+    "kind": "简答",
+    "score": 10,
+    "evidence": "PDF第1页；无线访问冲突避免",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2010",
+    "question": "3",
+    "topicId": "routing",
+    "secondaryTopics": [
+      "delay"
+    ],
+    "kind": "简答",
+    "score": 10,
+    "evidence": "PDF第1页；输入输出排队",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2010",
+    "question": "4",
+    "topicId": "routing",
+    "secondaryTopics": [
+      "subnet"
+    ],
+    "kind": "综合",
+    "score": 10,
+    "evidence": "PDF第1页；链路状态与CIDR路由表",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2010",
+    "question": "5",
+    "topicId": "layers",
+    "secondaryTopics": [
+      "ethernet"
+    ],
+    "kind": "综合",
+    "score": 15,
+    "evidence": "PDF第2页；分层封装和链路开销",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2010",
+    "question": "6",
+    "topicId": "udp",
+    "secondaryTopics": [
+      "ip",
+      "ethernet"
+    ],
+    "kind": "综合",
+    "score": 15,
+    "evidence": "PDF第2页；跨路由器交付过程",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2010",
+    "question": "7",
+    "topicId": "congestion",
+    "secondaryTopics": [
+      "seq"
+    ],
+    "kind": "曲线读图",
+    "score": 15,
+    "evidence": "PDF第3页；Reno门限与发送轮次",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2010",
+    "question": "8",
+    "topicId": "http",
+    "secondaryTopics": [
+      "dns",
+      "arp"
+    ],
+    "kind": "综合",
+    "score": 15,
+    "evidence": "PDF第4页；访问网页的层间过程",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2011",
+    "question": "1",
+    "topicId": "delay",
+    "secondaryTopics": [
+      "signals"
+    ],
+    "kind": "计算",
+    "score": 12,
+    "evidence": "PDF第1页；分组形成发送传播时间",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2011",
+    "question": "2",
+    "topicId": "mail",
+    "secondaryTopics": [
+      "http"
+    ],
+    "kind": "简答",
+    "score": 12,
+    "evidence": "PDF第1页；Web邮件与POP3投递",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2011",
+    "question": "3a",
+    "topicId": "seq",
+    "secondaryTopics": [
+      "tcp"
+    ],
+    "kind": "计算",
+    "score": 4,
+    "evidence": "PDF第1页；序号空间限制",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2011",
+    "question": "3b",
+    "topicId": "delay",
+    "secondaryTopics": [
+      "layers"
+    ],
+    "kind": "计算",
+    "score": 6,
+    "evidence": "PDF第1页；报文封装后的连续发送时间",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2011",
+    "question": "4a",
+    "topicId": "routing",
+    "secondaryTopics": [],
+    "kind": "简答",
+    "score": 6,
+    "evidence": "PDF第1页；RIP工作机制",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2011",
+    "question": "4b",
+    "topicId": "routing",
+    "secondaryTopics": [],
+    "kind": "路由读表",
+    "score": 6,
+    "evidence": "PDF第2页；邻居通告后的表更新",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2011",
+    "question": "5",
+    "topicId": "subnet",
+    "secondaryTopics": [],
+    "kind": "计算",
+    "score": 12,
+    "evidence": "PDF第2页；按接口数量划子网",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2011",
+    "question": "6",
+    "topicId": "crc",
+    "secondaryTopics": [],
+    "kind": "计算",
+    "score": 8,
+    "evidence": "PDF第2页；给定比特串求校验余数",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2011",
+    "question": "7",
+    "topicId": "http",
+    "secondaryTopics": [
+      "dns",
+      "arp",
+      "dhcp"
+    ],
+    "kind": "综合",
+    "score": 16,
+    "evidence": "PDF第2页；无线接入后访问网页的层间过程",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2011",
+    "question": "8",
+    "topicId": "arp",
+    "secondaryTopics": [
+      "ip",
+      "ethernet"
+    ],
+    "kind": "拓扑读图",
+    "score": 10,
+    "evidence": "PDF第3页；逐跳IP与MAC变化",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2011",
+    "question": "9",
+    "topicId": "wifi",
+    "secondaryTopics": [],
+    "kind": "简答",
+    "score": 8,
+    "evidence": "PDF第3页；无线相对于有线的额外问题",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2012",
+    "question": "1a",
+    "topicId": "switching",
+    "secondaryTopics": [],
+    "kind": "简答",
+    "score": 6,
+    "evidence": "PDF第1页；电路交换传输机制",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2012",
+    "question": "1b",
+    "topicId": "switching",
+    "secondaryTopics": [],
+    "kind": "计算",
+    "score": 3,
+    "evidence": "PDF第1页；并发连接上界",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2012",
+    "question": "1c",
+    "topicId": "switching",
+    "secondaryTopics": [],
+    "kind": "计算",
+    "score": 3,
+    "evidence": "PDF第1页；指定端点下的连接数",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2012",
+    "question": "2a",
+    "topicId": "http",
+    "secondaryTopics": [
+      "dns",
+      "delay"
+    ],
+    "kind": "计算",
+    "score": 8,
+    "evidence": "PDF第2页；域名解析加单对象获取时延",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2012",
+    "question": "2b",
+    "topicId": "http",
+    "secondaryTopics": [
+      "delay"
+    ],
+    "kind": "计算",
+    "score": 4,
+    "evidence": "PDF第2页；非持续无并行多对象时延",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2012",
+    "question": "2c",
+    "topicId": "http",
+    "secondaryTopics": [
+      "delay"
+    ],
+    "kind": "计算",
+    "score": 4,
+    "evidence": "PDF第2页；持续连接多对象时延",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2012",
+    "question": "3",
+    "topicId": "layers",
+    "secondaryTopics": [
+      "seq",
+      "arq",
+      "udp"
+    ],
+    "kind": "判断",
+    "score": 8,
+    "evidence": "PDF第2页；进程通信序号SR及UDP可靠性",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2012",
+    "question": "4a",
+    "topicId": "congestion",
+    "secondaryTopics": [],
+    "kind": "计算",
+    "score": 4,
+    "evidence": "PDF第2页；AIMD窗口增长轮次",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2012",
+    "question": "4b",
+    "topicId": "congestion",
+    "secondaryTopics": [
+      "delay"
+    ],
+    "kind": "计算",
+    "score": 6,
+    "evidence": "PDF第2页；给定轮次平均吞吐率",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2012",
+    "question": "5a",
+    "topicId": "routing",
+    "secondaryTopics": [],
+    "kind": "简答",
+    "score": 6,
+    "evidence": "PDF第3页；RIP依据的算法",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2012",
+    "question": "5b",
+    "topicId": "routing",
+    "secondaryTopics": [],
+    "kind": "路由读表",
+    "score": 4,
+    "evidence": "PDF第3页；初始化路由项",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2012",
+    "question": "5c",
+    "topicId": "routing",
+    "secondaryTopics": [],
+    "kind": "路由读表",
+    "score": 6,
+    "evidence": "PDF第3页；周期交换后的路由项",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2012",
+    "question": "6",
+    "topicId": "fragment",
+    "secondaryTopics": [
+      "ip"
+    ],
+    "kind": "计算",
+    "score": 10,
+    "evidence": "PDF第3页；MTU限制下分片字段",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2012",
+    "question": "7a",
+    "topicId": "arp",
+    "secondaryTopics": [
+      "ip",
+      "ethernet"
+    ],
+    "kind": "拓扑读图",
+    "score": 8,
+    "evidence": "PDF第4页；同网段交付的IP与MAC",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2012",
+    "question": "7b",
+    "topicId": "arp",
+    "secondaryTopics": [
+      "switch"
+    ],
+    "kind": "过程分析",
+    "score": 8,
+    "evidence": "PDF第4页；交换机处理ARP请求和回答",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2012",
+    "question": "8a",
+    "topicId": "ethernet",
+    "secondaryTopics": [],
+    "kind": "简答",
+    "score": 6,
+    "evidence": "PDF第4页；碰撞检测与退避",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2012",
+    "question": "8b",
+    "topicId": "ethernet",
+    "secondaryTopics": [
+      "delay"
+    ],
+    "kind": "计算",
+    "score": 6,
+    "evidence": "PDF第4页；第六次碰撞退避概率与时间",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2014",
+    "question": "1a",
+    "topicId": "delay",
+    "secondaryTopics": [],
+    "kind": "简答",
+    "score": 6,
+    "evidence": "PDF第1页；分组丢失原因",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2014",
+    "question": "1b",
+    "topicId": "delay",
+    "secondaryTopics": [],
+    "kind": "分析",
+    "score": 8,
+    "evidence": "PDF第1页；时延组成与主导因素",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2014",
+    "question": "2a",
+    "topicId": "congestion",
+    "secondaryTopics": [
+      "tcp"
+    ],
+    "kind": "分析",
+    "score": 4,
+    "evidence": "PDF第1页；重传及超时机制修改影响",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2014",
+    "question": "2b",
+    "topicId": "congestion",
+    "secondaryTopics": [],
+    "kind": "分析",
+    "score": 4,
+    "evidence": "PDF第1页；个体修改对全网的影响",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2014",
+    "question": "2c",
+    "topicId": "tcp",
+    "secondaryTopics": [
+      "congestion"
+    ],
+    "kind": "分析",
+    "score": 4,
+    "evidence": "PDF第2页；TCP性能修改的取舍",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2014",
+    "question": "3a",
+    "topicId": "routing",
+    "secondaryTopics": [],
+    "kind": "计算",
+    "score": 12,
+    "evidence": "PDF第2页；Dijkstra逐步填表",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2014",
+    "question": "3b",
+    "topicId": "routing",
+    "secondaryTopics": [],
+    "kind": "比较",
+    "score": 4,
+    "evidence": "PDF第2页；全网链路状态及距离向量局限",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2014",
+    "question": "4a",
+    "topicId": "delay",
+    "secondaryTopics": [],
+    "kind": "计算",
+    "score": 5,
+    "evidence": "PDF第3页；多跳端到端时延",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2014",
+    "question": "4b",
+    "topicId": "delay",
+    "secondaryTopics": [],
+    "kind": "计算",
+    "score": 5,
+    "evidence": "PDF第3页；单客户端瓶颈速率",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2014",
+    "question": "4c",
+    "topicId": "http",
+    "secondaryTopics": [
+      "delay"
+    ],
+    "kind": "计算",
+    "score": 5,
+    "evidence": "PDF第3页；缓存命中时的获取速率",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2014",
+    "question": "4d",
+    "topicId": "http",
+    "secondaryTopics": [
+      "delay"
+    ],
+    "kind": "计算",
+    "score": 5,
+    "evidence": "PDF第3页；多客户端共享瓶颈与缓存",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2014",
+    "question": "5a",
+    "topicId": "crc",
+    "secondaryTopics": [],
+    "kind": "计算",
+    "score": 6,
+    "evidence": "PDF第3页；多项式余数",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2014",
+    "question": "5b",
+    "topicId": "crc",
+    "secondaryTopics": [],
+    "kind": "分析",
+    "score": 3,
+    "evidence": "PDF第3页；校验和漏检构造",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2014",
+    "question": "6a",
+    "topicId": "ethernet",
+    "secondaryTopics": [
+      "delay"
+    ],
+    "kind": "简答",
+    "score": 8,
+    "evidence": "PDF第4页；最短帧与争用期",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2014",
+    "question": "6b",
+    "topicId": "wifi",
+    "secondaryTopics": [],
+    "kind": "简答",
+    "score": 6,
+    "evidence": "PDF第4页；无线环境不能沿用碰撞检测的原因",
+    "bonus": false
+  },
+  {
+    "sampleId": "sysu-2014",
+    "question": "7",
+    "topicId": "ip",
+    "secondaryTopics": [
+      "arp",
+      "ethernet"
+    ],
+    "kind": "综合",
+    "score": 15,
+    "evidence": "PDF第4页；网页访问中的网络及链路行为",
+    "bonus": false
+  },
+  {
+    "sampleId": "ustc-2020",
+    "question": "一.1",
+    "topicId": "crc",
+    "secondaryTopics": [],
+    "kind": "单选",
+    "score": 2,
+    "evidence": "PDF第1页；CRC检错能力",
+    "bonus": false
+  },
+  {
+    "sampleId": "ustc-2020",
+    "question": "一.2",
+    "topicId": "ethernet",
+    "secondaryTopics": [],
+    "kind": "单选",
+    "score": 2,
+    "evidence": "PDF第1页；BEB作用",
+    "bonus": false
+  },
+  {
+    "sampleId": "ustc-2020",
+    "question": "一.3",
+    "topicId": "wifi",
+    "secondaryTopics": [],
+    "kind": "单选",
+    "score": 2,
+    "evidence": "PDF第1页；802.11访问机制",
+    "bonus": false
+  },
+  {
+    "sampleId": "ustc-2020",
+    "question": "一.4",
+    "topicId": "fragment",
+    "secondaryTopics": [],
+    "kind": "单选",
+    "score": 2,
+    "evidence": "PDF第1页；IPv4标识字段",
+    "bonus": false
+  },
+  {
+    "sampleId": "ustc-2020",
+    "question": "一.5",
+    "topicId": "ipv6",
+    "secondaryTopics": [
+      "ip"
+    ],
+    "kind": "单选",
+    "score": 2,
+    "evidence": "PDF第1页；两版IP地址宽度",
+    "bonus": false
+  },
+  {
+    "sampleId": "ustc-2020",
+    "question": "一.6",
+    "topicId": "nat",
+    "secondaryTopics": [],
+    "kind": "单选",
+    "score": 2,
+    "evidence": "PDF第1页；地址转换依据",
+    "bonus": false
+  },
+  {
+    "sampleId": "ustc-2020",
+    "question": "一.7",
+    "topicId": "routing",
+    "secondaryTopics": [
+      "subnet"
+    ],
+    "kind": "单选",
+    "score": 2,
+    "evidence": "PDF第1页；无分类路由前缀匹配",
+    "bonus": false
+  },
+  {
+    "sampleId": "ustc-2020",
+    "question": "一.8",
+    "topicId": "icmp",
+    "secondaryTopics": [],
+    "kind": "单选",
+    "score": 2,
+    "evidence": "PDF第2页；差错消息行为",
+    "bonus": false
+  },
+  {
+    "sampleId": "ustc-2020",
+    "question": "一.9",
+    "topicId": "security",
+    "secondaryTopics": [],
+    "kind": "单选",
+    "score": 2,
+    "evidence": "PDF第2页；安全目标",
+    "bonus": false
+  },
+  {
+    "sampleId": "ustc-2020",
+    "question": "一.10",
+    "topicId": "security",
+    "secondaryTopics": [],
+    "kind": "单选",
+    "score": 2,
+    "evidence": "PDF第2页；摘要长度（旧算法历史题）",
+    "bonus": false
+  },
+  {
+    "sampleId": "ustc-2020",
+    "question": "二.1",
+    "topicId": "routing",
+    "secondaryTopics": [],
+    "kind": "简答",
+    "score": 8,
+    "evidence": "PDF第2页；RIP局限",
+    "bonus": false
+  },
+  {
+    "sampleId": "ustc-2020",
+    "question": "二.2",
+    "topicId": "routing",
+    "secondaryTopics": [],
+    "kind": "简答",
+    "score": 8,
+    "evidence": "PDF第2页；OSPF局限",
+    "bonus": false
+  },
+  {
+    "sampleId": "ustc-2020",
+    "question": "二.3",
+    "topicId": "ethernet",
+    "secondaryTopics": [
+      "wifi"
+    ],
+    "kind": "比较",
+    "score": 8,
+    "evidence": "PDF第2页；有线与无线冲突处理",
+    "bonus": false
+  },
+  {
+    "sampleId": "ustc-2020",
+    "question": "二.4",
+    "topicId": "routing",
+    "secondaryTopics": [],
+    "kind": "简答",
+    "score": 8,
+    "evidence": "PDF第2页；BGP边界交换的信息",
+    "bonus": false
+  },
+  {
+    "sampleId": "ustc-2020",
+    "question": "二.5",
+    "topicId": "routing",
+    "secondaryTopics": [
+      "switching"
+    ],
+    "kind": "比较",
+    "score": 8,
+    "evidence": "PDF第2页；数据报与虚电路转发表",
+    "bonus": false
+  },
+  {
+    "sampleId": "ustc-2020",
+    "question": "三.1",
+    "topicId": "subnet",
+    "secondaryTopics": [],
+    "kind": "计算",
+    "score": 10,
+    "evidence": "PDF第2页；给定掩码求地址边界",
+    "bonus": false
+  },
+  {
+    "sampleId": "ustc-2020",
+    "question": "三.2",
+    "topicId": "crc",
+    "secondaryTopics": [],
+    "kind": "计算",
+    "score": 10,
+    "evidence": "PDF第2页；给定生成式求余数",
+    "bonus": false
+  },
+  {
+    "sampleId": "ustc-2020",
+    "question": "三.3",
+    "topicId": "routing",
+    "secondaryTopics": [],
+    "kind": "计算",
+    "score": 10,
+    "evidence": "PDF第2页；距离向量迭代填表",
+    "bonus": false
+  },
+  {
+    "sampleId": "ustc-2020",
+    "question": "三.4",
+    "topicId": "security",
+    "secondaryTopics": [],
+    "kind": "过程分析",
+    "score": 10,
+    "evidence": "PDF第3页；加密与摘要签名组合",
+    "bonus": false
+  }
+]
