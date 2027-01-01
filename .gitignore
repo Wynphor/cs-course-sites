@@ -1,7 +1,7 @@
 # 原始教学素材（教材、课件原件）
 */sources/
 
-# 审计与校核中间产物：仅保留站点页面实际链接的 23 个附件，其余不发布
+# 审计与校核中间产物：仅保留站点页面实际链接的 24 个附件，其余不发布
 */audit/*
 !计算机网络/audit/计算与题型核对说明.md
 !计算机网络/audit/exam-research.md
@@ -24,6 +24,7 @@
 !软件工程/audit/知识覆盖清单.csv
 !软件工程/audit/图表清单.csv
 !软件工程/audit/浏览器验证.json
+!软件工程/audit/课件知识点核对表.csv
 !软件测试基础/audit/逐项复算.csv
 !软件测试基础/audit/recalculation.json
 
@@ -35,6 +36,7 @@
 
 # 依赖与嵌套仓库
 node_modules/
+__pycache__/
 .git/
 
 # 系统与编辑器文件

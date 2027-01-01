@@ -1,107 +1,98 @@
-﻿图表标识,图表名称,表示法,关联知识,样例状态
-engineering-map,软件工程约束之间的平衡,分类／层次图,engineering,原生完整例图
-case-boundary,校园借阅案例的边界,对照示意,case-contract,原生完整例图
-lifecycle-loop,生命周期与持续反馈,工程流程示意,lifecycle,原生完整例图
-waterfall,瀑布模型及反馈,过程模型,process-models,原生完整例图
-incremental,增量与迭代的两个维度,过程模型,process-models,原生完整例图
-spiral,风险驱动的螺旋模型,过程模型,process-models,原生完整例图
-rup,统一过程阶段与工作流,过程示意,process-models,原生完整例图
-agile-feedback,价值驱动的反馈循环,工程流程示意,agile,原生完整例图
-scrum-cycle,Scrum一个Sprint的工作节奏,工程流程示意,scrum,原生完整例图
-kanban,看板与在制品限制,对照示意,kanban-xp,原生完整例图
-knowledge-domains,课程主线与专业知识背景,对照示意,professional,原生完整例图
-feasibility-options,从问题到立项决定,工程流程示意,feasibility,原生完整例图
-cash-flow,现金流时间轴,现金流图,economics,原生完整例图
-requirement-levels,从业务目标细化为软件承诺,分类／层次图,requirements-types,原生完整例图
-elicitation-flow,需求获取与确认,工程流程示意,elicitation,原生完整例图
-priority-matrix,需求优先级讨论矩阵,决策矩阵,analysis-priority,原生完整例图
-requirement-template,R-BOR完整需求的六个面,对照示意,specification,原生完整例图
-usecase-flow,UC-BOR的基本成功场景,工程流程示意,stories-usecases,原生完整例图
-requirements-review,需求基线前后的闭环,工程流程示意,requirements-validation,原生完整例图
-trace-chain,需求与下游证据的追踪,工程流程示意,traceability,原生完整例图
-model-views,同一系统的四种分析视角,对照示意,analysis-models,原生完整例图
-dictionary-structure,数据结构的逐层定义,工程流程示意,data-dictionary,原生完整例图
-consistency-loop,从规则出发核对模型,工程流程示意,model-consistency,原生完整例图
-dfd-context,借阅系统上下文DFD,DFD,dfd-context,原生完整例图
-dfd-level1,第一层DFD：借阅、归还、预约,DFD,dfd-levels,原生完整例图
-dfd-child,P1办理借阅的子DFD,DFD,dfd-levels,原生完整例图
-decision-tree,借阅规则判定树,判定树,decision-models,原生完整例图
-er-crow,校园借阅ER图（Crow’s Foot）,ER图,er-model,原生完整例图
-er-chen,Chen ER记法的完成样例,ER图,er-model,原生完整例图
-relational-schema,关系模式与约束,对照示意,relational-mapping,原生完整例图
-normalization,消除传递依赖的分解,分类／层次图,normalization,原生完整例图
-crc,CRC职责讨论卡,对照示意,oo-foundations,原生完整例图
-uml-taxonomy,UML十四种图的正确分类,UML分类图,uml-map,原生完整例图
-uml-usecase,借阅系统用例图,UML用例图,uml-usecase,原生完整例图
-uml-class,借阅领域分析类图,UML类图,uml-class,原生完整例图
-uml-relations,类图关系符号对照,UML类图,uml-class,原生完整例图
-uml-object,对象与链接的具体快照,UML对象图,uml-object,原生完整例图
-uml-sequence,办理借阅顺序图,UML顺序图,uml-sequence,原生完整例图
-uml-activity,借阅活动图,UML活动图,uml-activity,原生完整例图
-uml-state,副本状态与事件迁移,UML状态机,uml-state,原生完整例图
-uml-package,包组织与依赖图,UML包图,uml-modules,原生完整例图
-uml-component,接口与组件装配,UML组件图,uml-modules,原生完整例图
-uml-deployment,校园系统部署图,UML部署图,uml-modules,原生完整例图
-uml-composite,服务内部复合结构,UML复合结构图,uml-advanced-structure,原生完整例图
-uml-profile,UML轮廓的完成样例,UML轮廓图,uml-advanced-structure,原生完整例图
-uml-communication,借阅通信图,UML通信图,uml-advanced-interaction,原生完整例图
-uml-interaction-overview,交互概览完成样例,UML交互概览图,uml-advanced-interaction,原生完整例图
-uml-timing,副本状态定时图,UML定时图,uml-advanced-interaction,原生完整例图
-design-levels,从分析到实现的决策尺度,分类／层次图,design-levels,原生完整例图
-information-hiding,隐藏变化：借期规则只有一个所有者,对照示意,modularity,原生完整例图
-cohesion-coupling,同一功能的两种组织方式,对照示意,cohesion-coupling,原生完整例图
-structure-chart,借阅功能模块结构图,结构图,structured-design,原生完整例图
-transform-analysis,变换分析：识别输入、中心与输出,工程流程示意,structured-design,原生完整例图
-transaction-analysis,事务中心及三条处理路径,结构化设计,structured-design,原生完整例图
-hipo,HIPO：层次图与IPO说明,分类／层次图,structured-design,原生完整例图
-architecture-styles,同一系统的三种架构选择,对照示意,architecture-styles,原生完整例图
-mvc,MVC协作示意,架构示意,architecture-styles,原生完整例图
-event-driven,业务事件与订阅者,架构示意,architecture-styles,原生完整例图
-quality-scenarios,质量场景驱动架构决定,对照示意,quality-architecture,原生完整例图
-design-class,借阅服务设计类及依赖,UML设计类图,solid,原生完整例图
-interface-contract,borrow接口契约,对照示意,solid,原生完整例图
-pattern-strategy,策略模式完成样例,设计模式,design-patterns,原生完整例图
-pattern-observer,观察者模式完成样例,设计模式,design-patterns,原生完整例图
-pattern-adapter,适配器：转换接口而不改变业务语义,工程流程示意,design-patterns,原生完整例图
-borrow-transaction,借阅一致性的事务边界,工程流程示意,data-interface-design,原生完整例图
-sort-flow,三个数排序的程序流程图,程序流程图,algorithm-example；flowchart,原生完整例图
-sort-ns,三个数排序的N-S盒图,N-S图,ns-diagram,原生完整例图
-loop-forms,N-S循环结构对照,N-S图,ns-diagram,原生完整例图
-sort-pad,三个数排序的PAD图,PAD图,pad-pdl,原生完整例图
-petri-borrow,副本资源的Petri网教学例,Petri网,formal-contracts,原生完整例图
-construction-feedback,构造中的快速质量反馈,工程流程示意,construction,原生完整例图
-review-refactor,安全重构循环,工程流程示意,review-refactor,原生完整例图
-quality-model,质量证据的三个视角,对照示意,quality-model,原生完整例图
-v-model,开发产物与测试级别的V模型,V模型,verification-validation,原生完整例图
-test-process,基于风险的测试过程,工程流程示意,test-process,原生完整例图
-boundary-values,借阅上限的边界值样例,数轴图,blackbox-equivalence,原生完整例图
-cause-effect,借阅成功的因果关系图,因果图,rule-combinations,原生完整例图
-pairwise,L4两两覆盖如何核验,对照示意,rule-combinations,原生完整例图
-state-test-paths,状态测试的一条完整路径,工程流程示意,scenario-state-tests,原生完整例图
-control-flow,两判定程序控制流图,控制流图,whitebox-cfg,原生完整例图
-coverage-relations,覆盖关系的局部偏序,覆盖关系图,coverage-criteria,原生完整例图
-defect-flow,缺陷生命周期,状态流程,defects-automation,原生完整例图
-test-pyramid,测试金字塔的投入启发,策略示意,defects-automation,原生完整例图
-wbs,WBS：以可交付成果分解,分类／层次图,wbs,原生完整例图
-estimate-dimensions,估算中不能混用的四种量,对照示意,estimation,原生完整例图
-function-points,功能点计量的五类对象,分类／层次图,function-points,原生完整例图
-cocomo-model,经典基本COCOMO估算链,工程流程示意,cocomo,原生完整例图
-aon-network,六活动关键路径网络,AON,network-critical,原生完整例图
-aoa-network,同一计划的AOA网络,AOA,network-critical,原生完整例图
-gantt,六活动计划甘特图,甘特图,gantt-pert,原生完整例图
-risk-matrix,概率—影响定性矩阵,风险矩阵,risk,原生完整例图
-earned-value,PV、EV、AC对比,挣值图,earned-value,原生完整例图
-improvement-cycle,过程改进从证据开始,工程流程示意,team-control,原生完整例图
-baseline,一个发布基线包含哪些配置项,分类／层次图,configuration,原生完整例图
-change-control,受控变更流程,工程流程示意,change-control,原生完整例图
-branch-merge,版本历史中的分支合并,版本图,version-control,原生完整例图
-delivery-pipeline,同一制品逐环境推广,工程流程示意,ci-cd,原生完整例图
-release-strategies,三种渐进发布的约束,对照示意,release-operations,原生完整例图
-incident-flow,运行事件处理闭环,工程流程示意,release-operations,原生完整例图
-maintenance-types,同一系统的四种维护目的,对照示意,maintenance-types,原生完整例图
-reengineering,从旧系统到可持续演化结构,工程流程示意,reengineering,原生完整例图
-reuse-productline,产品线：管理公共资产与可变点,分类／层次图,reuse-components,原生完整例图
-security-boundaries,身份与资源授权的信任边界,安全架构示意,security-privacy,原生完整例图
-jackson-structure,Jackson顺序与重复结构例图,Jackson结构图,jackson-design,原生完整例图
-ui-wireframe,借阅界面完成线框样例,界面线框图,interface-usability,原生完整例图
-reliability-curve,可靠度随时间的教学曲线,可靠性曲线,reliability,原生完整例图
+﻿图表标识,图表名称,表示法,关联知识,状态
+software-bathtub,硬件与软件失效曲线对比,对比曲线图,se-software,原生矢量SVG
+software-taxonomy,软件分类的 4 个维度（第 1 章 SmartArt）,对照示意,se-software,原生矢量SVG
+crisis-insights,软件危机的启示与“人月神话”,对照示意,se-crisis,原生矢量SVG
+se-layers,软件工程层次化技术与三要素,层次图,se-engineering,原生矢量SVG
+swebok-18,IEEE 2022 SWEBOK 18 个知识领域,对照示意,se-engineering,原生矢量SVG
+case-tools,CASE 工具按支持范围划分的 3 个层次,分类／层次图,se-methods-tools,原生矢量SVG
+se-ethics-grid,软件工程人员职业道德全景,对照示意,se-ethics,原生矢量SVG
+lifecycle-6stages,传统软件生命周期的 6 个阶段（第 2 章）,流程示意,proc-lifecycle,原生矢量SVG
+waterfall,瀑布模型与反馈环,过程模型,proc-classic-models,原生矢量SVG
+prototype-model,快速原型模型基本流程,流程示意,proc-classic-models,原生矢量SVG
+incremental,增量模型示意,过程模型,proc-classic-models,原生矢量SVG
+spiral,螺旋模型,过程模型,proc-classic-models,原生矢量SVG
+fountain-model,喷泉模型,过程模型,proc-modern-models,原生矢量SVG
+rup,统一软件开发过程（RUP）,过程模型,proc-modern-models,原生矢量SVG
+component-model,基于组件的开发模型（体现软件复用）,流程示意,proc-modern-models,原生矢量SVG
+model-relations,4 组过程模型之间的包含与演进关系,对照示意,proc-compare-select,原生矢量SVG
+agile-feedback,敏捷软件开发：4 价值观驱动短周期反馈,流程示意,agile-manifesto,原生矢量SVG
+xp-practices,极限编程（XP）：4 价值观与 12 核心实践,对照示意,agile-xp,原生矢量SVG
+scrum-cycle,Scrum 会议步骤与迭代周期（第 3 章 3.3）,流程示意,agile-scrum,原生矢量SVG
+user-story-3c,用户故事：3 要素、3C 原则与 INVEST 原则,对照示意,agile-scrum,原生矢量SVG
+kanban,看板可视化工作流,看板示意,agile-kanban,原生矢量SVG
+cicd-devops,CI/CD 与 DevOps 生命周期,工程流程,agile-cicd-devops,原生矢量SVG
+project-initiation,项目立项的 4 个过程与可行性研究 3 种结论,流程示意,feas-initiation,原生矢量SVG
+feasibility-8dims,可行性研究的 8 个评估维度（课件 Slide 8）,对照示意,feas-dimensions,原生矢量SVG
+cash-flow,现金流折现时间轴,财务示意图,feas-economics,原生矢量SVG
+feasibility-steps,可行性研究 5 步骤与项目开发计划衔接,流程示意,feas-steps-plan,原生矢量SVG
+req-overview,软件开发的 3 个核心问题与需求分类,对照示意,sa-req-overview,原生矢量SVG
+req-steps,需求分析 4 个步骤,流程示意,sa-req-process,原生矢量SVG
+sa-4steps,结构化分析（SA）从当前系统到目标系统的 4 个步骤,流程示意,sa-method,原生矢量SVG
+sa-model-hub,结构化分析模型总图（同心圆）,SA分析模型,sa-modeling-core,原生矢量SVG
+dfd-order-top,定货系统顶层环境图（0 层 DFD）,DFD数据流图,sa-dfd,原生矢量SVG
+dfd-order-l1,定货系统 1 层功能级 DFD,DFD数据流图,sa-dfd,原生矢量SVG
+dfd-order-l2,定货系统子图分解（1.1~1.3）,DFD数据流图,sa-dfd,原生矢量SVG
+dfd-errors,DFD 常见两类绘图错误,DFD规范对照,sa-dfd,原生矢量SVG
+er-relations-3,E-R 图三种基本联系类型,ER图,sa-er,原生矢量SVG
+er-store-chen,商业集团商店—商品—职工 E-R 图,ER图（Chen氏）,sa-er,原生矢量SVG
+std-library,图书状态转换图,状态转换图,sa-behavior-dd,原生矢量SVG
+dd-symbols,数据字典常用符号速查（还原 Slide 75）,对照示意,sa-behavior-dd,原生矢量SVG
+decision-tree-ab,产品 A/B 超产奖励判定树,判定树,sa-process-spec,原生矢量SVG
+hierarchy-box,层次方框图示例（数据组成关系，非调用关系）,分类／层次图,sa-extra-tools,原生矢量SVG
+warnier-news,Warnier 图示例（报纸结构）,Warnier图,sa-extra-tools,原生矢量SVG
+ipo-diagram,IPO 图基本形式,IPO图,sa-extra-tools,原生矢量SVG
+design-taxonomy,软件设计的两种分类观点（第 6 章 6.1.3）,对照示意,sd-concepts,原生矢量SVG
+modular-abstraction,抽象、模块化与逐步求精（CAD 图形软件示例）,分类／层次图,sd-principles,原生矢量SVG
+information-hiding,信息隐藏示意图,设计原则示意,sd-principles,原生矢量SVG
+coupling-7,7 种模块耦合度阶梯图,对照示意,sd-cohesion-coupling,原生矢量SVG
+cohesion-7,7 种模块内聚性阶梯图,对照示意,sd-cohesion-coupling,原生矢量SVG
+coupling-refactor,特征/控制耦合改写为数据耦合,重构对照图,sd-cohesion-coupling,原生矢量SVG
+sa-to-sd-map,结构化分析与结构化设计的关系映射图,核心映射图,sd-sa-relation,原生矢量SVG
+hipo-sales,销售管理系统 HIPO 图（H 图）,HIPO图,sd-arch-tools,原生矢量SVG
+structure-chart-symbols,结构图符号对照,结构图,sd-arch-tools,原生矢量SVG
+transform-analysis,变换分析映射示意,结构化设计,sd-dataflow-design,原生矢量SVG
+transaction-analysis,事务分析映射示意,结构化设计,sd-dataflow-design,原生矢量SVG
+jackson-structure,Jackson 三种基本结构,Jackson图,sd-jackson,原生矢量SVG
+db-design-5steps,数据库设计的 5 个步骤（第 6 章 6.8）,流程示意,sd-db-data,原生矢量SVG
+ui-ux-compare,UX 设计 vs UI 设计本质区别（第 6 章 6.7.3）,对照示意,sd-interface-ui,原生矢量SVG
+flowchart-5ctrl,程序流程图 5 种基本控制结构,程序流程图,sd-flowchart,原生矢量SVG
+flowchart-exercises,程序流程图练习：0~9 与 5 数平均值,程序流程图,sd-flowchart,原生矢量SVG
+ns-symbols,N-S 盒图 6 种基本控制结构,N-S图,sd-ns-diagram,原生矢量SVG
+pad-symbols,PAD 图基本控制结构（含单分支与锯齿多分支）,PAD图,sd-pad-pdl,原生矢量SVG
+trigraph-x1456-flow,Slide 126 三图转换 ①：程序流程图,程序流程图,sd-three-convert,原生矢量SVG
+trigraph-x1456-ns,Slide 126 三图转换 ②：N-S 盒图,N-S图,sd-three-convert,原生矢量SVG
+trigraph-x1456-pad,Slide 126 三图转换 ③：PAD 图,PAD图,sd-three-convert,原生矢量SVG
+oo-pillars,面向对象核心特性与 4 大优势（第 7 章）,对照示意,oo-concepts,原生矢量SVG
+uml-9-taxonomy,本课件 UML 9 种图体系（静态 5 图 + 动态 4 图）,对照示意,uml-overview,原生矢量SVG
+uml-usecase-ticket,机票预订系统 UML 用例图,UML用例图,uml-usecase,原生矢量SVG
+uml-class-lib,图书管理系统 UML 类图,UML类图,uml-class-object,原生矢量SVG
+uml-relations-full,UML 类图 7 种关系符号对照,UML类图,uml-class-object,原生矢量SVG
+uml-object-lib,图书管理系统 UML 对象图快照,UML对象图,uml-class-object,原生矢量SVG
+uml-seq-login,用户登录 UML 顺序图,UML顺序图,uml-dynamic,原生矢量SVG
+uml-collab-login,用户登录 UML 协作图,UML协作图,uml-dynamic,原生矢量SVG
+uml-state-order,网上购物订单 UML 状态图,UML状态图,uml-dynamic,原生矢量SVG
+uml-activity-swim,UML 活动图：泳道与分叉/结合,UML活动图,uml-dynamic,原生矢量SVG
+uml-component-lib,图书管理系统 UML 组件图,UML组件图,uml-physical,原生矢量SVG
+uml-deployment-lib,图书管理系统 UML 部署图,UML部署图,uml-physical,原生矢量SVG
+lang-evolution,编程语言发展与分类（第 10 章）,流程示意,impl-languages,原生矢量SVG
+coding-style-8,良好编程风格与编码规范 8 大要素,对照示意,impl-style,原生矢量SVG
+code-reuse-quality,代码重用 3 方式与代码质量 7 评价指标,对照示意,impl-oo-reuse-quality,原生矢量SVG
+vwh-models,V / W / H 软件测试模型对比,测试模型,test-basics-models,原生矢量SVG
+test-taxonomy,按质量因素与常见目标划分的软件测试分类,对照示意,test-basics-models,原生矢量SVG
+static-dynamic-test,静态测试 vs 动态测试,对照示意,test-cases-methods,原生矢量SVG
+eq-date-partition,6 位报表日期等价类划分图,等价类划分,test-blackbox-eq,原生矢量SVG
+boundary-values,边界值分析法数轴示意,数轴图,test-blackbox-bv-other,原生矢量SVG
+cause-effect-symbols,因果图：4 种关系符号与 5 种约束符号（Slides 46–47）,对照示意,test-blackbox-bv-other,原生矢量SVG
+scenario-flows,场景法基本流与备选流,场景流程,test-blackbox-bv-other,原生矢量SVG
+whitebox-overview,白盒测试基础 3 项技术（Slides 58–63）,对照示意,test-whitebox-static,原生矢量SVG
+logic-cov-flow,Slide 67 逻辑覆盖双判定例图,逻辑覆盖流程图,test-whitebox-coverage,原生矢量SVG
+coverage-levels,逻辑覆盖 6 级关系图,覆盖关系图,test-whitebox-coverage,原生矢量SVG
+cfg-from-flowchart,Slide 85 流程图映射控制流图（V(G)=4）,控制流图,test-whitebox-path,原生矢量SVG
+cfg-from-pdl,Slide 86 PDL 映射控制流图（V(G)=4）,控制流图,test-whitebox-path,原生矢量SVG
+cfg-compound-split,Slides 88–89 复合条件 OR / AND 拆分流图,控制流图,test-whitebox-path,原生矢量SVG
+test-4stages,软件测试的 4 个一般步骤（回归测试贯穿全程）,流程示意,test-stages,原生矢量SVG
+integration-strategies,集成测试的 4 种策略（Slides 108–114）,对照示意,test-stages,原生矢量SVG
+debug-3ways,软件调试的 3 种途径（调试 ≠ 测试）,对照示意,test-oo-auto-debug,原生矢量SVG
+maintenance-types,软件维护的 4 种类型与工作量分布（Slides 151–155）,对照示意,maint-process-types,原生矢量SVG
+maintainability-3,影响软件可维护性的 3 大因素,分类／层次图,maint-process-types,原生矢量SVG
+reengineering-loop,软件再工程：逆向工程、重构与正向工程,流程示意,maint-side-ops-reeng,原生矢量SVG

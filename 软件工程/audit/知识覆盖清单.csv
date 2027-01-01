@@ -1,84 +1,61 @@
-﻿章节,知识标识,知识点,层次,术语,图表,来源,网页位置,正文,例题自测
-工程基础与过程,engineering,软件工程的对象、目标与基本原则,本科核心,软件工程；软件危机；抽象；信息隐藏,engineering-map,book；swebok,index.html#engineering,已提供,已提供
-工程基础与过程,case-contract,贯穿案例：校园借阅与预约系统,本科核心,书目；馆藏副本；教学假设,case-boundary,book；swebok,index.html#case-contract,已提供,已提供
-工程基础与过程,lifecycle,生命周期、过程、活动与产物,本科核心,软件生命周期；过程；验证；确认,lifecycle-loop,book；swebok,index.html#lifecycle,已提供,已提供
-工程基础与过程,process-models,过程模型：按不确定性选择组织方式,本科核心,瀑布模型；原型模型；增量；迭代；螺旋模型；统一过程,waterfall；incremental；spiral；rup,book；swebok,index.html#process-models,已提供,已提供
-工程基础与过程,agile,敏捷：缩短反馈，而非取消工程纪律,本科核心,敏捷；用户故事；验收条件,agile-feedback,agile；book,index.html#agile,已提供,已提供
-工程基础与过程,scrum,Scrum：职责、事件、工件与承诺,本科核心,Scrum；Sprint；Product Backlog；完成定义,scrum-cycle,scrum,index.html#scrum,已提供,已提供
-工程基础与过程,kanban-xp,看板、XP与持续工程实践,现代补充,看板；WIP；XP；持续集成；DevOps,kanban,book；agile,index.html#kanban-xp,已提供,已提供
-工程基础与过程,professional,工程伦理、责任与知识范围,本科核心,职业伦理；工程责任；SWEBOK,knowledge-domains,ethics；swebok,index.html#professional,已提供,已提供
-可行性与需求工程,feasibility,问题定义、范围与可行性,本科核心,问题定义；范围；可行性研究,feasibility-options,book；swebok,index.html#feasibility,已提供,已提供
-可行性与需求工程,economics,经济分析：现金流、净现值与回收期,本科核心,净现值；NPV；回收期；盈亏平衡,cash-flow,book；swebok,index.html#economics,已提供,已提供
-可行性与需求工程,requirements-types,需求分类：行为、质量与约束,本科核心,需求；功能需求；质量需求；约束；派生需求,requirement-levels,book；swebok,index.html#requirements-types,已提供,已提供
-可行性与需求工程,elicitation,需求获取：从多种证据交叉确认,本科核心,利益相关者；访谈；原型；需求获取,elicitation-flow,book；swebok,index.html#elicitation,已提供,已提供
-可行性与需求工程,analysis-priority,需求分析、冲突与优先级,本科核心,需求分析；MoSCoW；冲突解决,priority-matrix,book；swebok,index.html#analysis-priority,已提供,已提供
-可行性与需求工程,specification,规格说明：把模糊描述写成可验证条目,本科核心,SRS；需求规格说明；前置条件；后置条件,requirement-template,book；swebok,index.html#specification,已提供,已提供
-可行性与需求工程,stories-usecases,用户故事、用例与验收条件,本科核心,用户故事；用例；基本流；备选流；Given-When-Then,usecase-flow,book；swebok,index.html#stories-usecases,已提供,已提供
-可行性与需求工程,requirements-validation,需求验证、确认与基线,本科核心,需求评审；基线；可追踪性,requirements-review,book；swebok,index.html#requirements-validation,已提供,已提供
-可行性与需求工程,traceability,需求追踪：让模型与证据连成链,本科核心,追踪矩阵；影响分析,trace-chain,book；swebok,index.html#traceability,已提供,已提供
-结构化分析与数据建模,analysis-models,模型分工：功能、数据、动态与词典,本科核心,结构化分析；功能模型；数据模型；动态模型,model-views,book；swebok,index.html#analysis-models,已提供,已提供
-结构化分析与数据建模,dfd-context,DFD基本图元与系统边界,本科核心,DFD；上下文图；外部实体；加工；数据存储,dfd-context,book；swebok,index.html#dfd-context,已提供,已提供
-结构化分析与数据建模,dfd-levels,DFD分层、编号与父子平衡,本科核心,父子平衡；分层DFD；加工编号,dfd-level1；dfd-child,book；swebok,index.html#dfd-levels,已提供,已提供
-结构化分析与数据建模,data-dictionary,数据字典与加工说明,本科核心,数据字典；数据项；加工说明；PDL,dictionary-structure,book；swebok,index.html#data-dictionary,已提供,已提供
-结构化分析与数据建模,decision-models,判定表与判定树：把规则组合填完整,本科核心,判定表；判定树；无关项,decision-tree,book；swebok,index.html#decision-models,已提供,已提供
-结构化分析与数据建模,er-model,ER模型：实体、属性、联系与基数,本科核心,ER图；基数；实体；主键；外键,er-crow；er-chen,book；swebok,index.html#er-model,已提供,已提供
-结构化分析与数据建模,relational-mapping,从ER到关系模式：键与约束,本科核心,关系模式；候选键；参照完整性；唯一约束,relational-schema,book；swebok,index.html#relational-mapping,已提供,已提供
-结构化分析与数据建模,normalization,函数依赖、范式与无损分解,本科核心,函数依赖；1NF；2NF；3NF；BCNF；无损连接；依赖保持,normalization,book；swebok,index.html#normalization,已提供,已提供
-结构化分析与数据建模,model-consistency,分析模型的一致性与评审,本科核心,模型一致性；分析评审,consistency-loop,book；swebok,index.html#model-consistency,已提供,已提供
-面向对象分析与 UML,oo-foundations,对象、类、职责与分析过程,本科核心,对象；类；封装；继承；多态；CRC,crc,book；uml,index.html#oo-foundations,已提供,已提供
-面向对象分析与 UML,uml-map,UML十四种图：按问题选图,本科核心,UML；结构图；行为图；交互图,uml-taxonomy,uml,index.html#uml-map,已提供,已提供
-面向对象分析与 UML,uml-usecase,用例图：目标、参与者与三类关系,本科核心,用例图；include；extend；参与者；泛化,uml-usecase,uml；book,index.html#uml-usecase,已提供,已提供
-面向对象分析与 UML,uml-class,类图：关联、泛化、实现与整体—部分,本科核心,类图；关联；多重性；依赖；组合；聚合；实现,uml-class；uml-relations,uml；book,index.html#uml-class,已提供,已提供
-面向对象分析与 UML,uml-object,对象图：用具体快照验证类关系,本科核心,对象图；实例；槽；链接,uml-object,uml,index.html#uml-object,已提供,已提供
-面向对象分析与 UML,uml-sequence,顺序图：消息、返回与组合片段,本科核心,顺序图；生命线；激活；alt；同步消息,uml-sequence,uml,index.html#uml-sequence,已提供,已提供
-面向对象分析与 UML,uml-activity,活动图：决策、合并、分叉与汇合,本科核心,活动图；决策；合并；分叉；汇合；泳道,uml-activity,uml,index.html#uml-activity,已提供,已提供
-面向对象分析与 UML,uml-state,状态机：一个对象如何响应事件,本科核心,状态机；事件；守卫；迁移；状态,uml-state,uml,index.html#uml-state,已提供,已提供
-面向对象分析与 UML,uml-modules,包图、组件图与部署图：三种不同边界,本科核心,包图；组件图；部署图；接口；制品,uml-package；uml-component；uml-deployment,uml,index.html#uml-modules,已提供,已提供
-面向对象分析与 UML,uml-advanced-structure,复合结构图与轮廓图,现代补充,复合结构图；端口；部件；轮廓图；构造型,uml-composite；uml-profile,uml,index.html#uml-advanced-structure,已提供,已提供
-面向对象分析与 UML,uml-advanced-interaction,通信图、交互概览图与定时图,现代补充,通信图；交互概览图；定时图,uml-communication；uml-interaction-overview；uml-timing,uml,index.html#uml-advanced-interaction,已提供,已提供
-架构与概要设计,design-levels,分析、架构、概要与详细设计,本科核心,概要设计；详细设计；架构；设计决策,design-levels,book；swebok,index.html#design-levels,已提供,已提供
-架构与概要设计,modularity,模块化、独立性与信息隐藏,本科核心,模块化；信息隐藏；扇入；扇出；模块独立性,information-hiding,book；swebok,index.html#modularity,已提供,已提供
-架构与概要设计,cohesion-coupling,内聚与耦合：识别类型及实际代价,本科核心,内聚；耦合；控制耦合；数据耦合,cohesion-coupling,book；swebok,index.html#cohesion-coupling,已提供,已提供
-架构与概要设计,structured-design,结构图、变换分析与事务分析,本科核心,结构图；变换分析；事务分析；数据偶；控制偶；HIPO,structure-chart；transform-analysis；transaction-analysis；hipo,book；swebok,index.html#structured-design,已提供,已提供
-架构与概要设计,architecture-styles,常见架构风格及质量取舍,本科核心,分层架构；MVC；微服务；事件驱动；管道过滤器,architecture-styles；mvc；event-driven,book；swebok,index.html#architecture-styles,已提供,已提供
-架构与概要设计,quality-architecture,质量属性场景、架构评估与决策记录,本科核心,质量属性场景；ADR；架构评估,quality-scenarios,book；swebok,index.html#quality-architecture,已提供,已提供
-架构与概要设计,solid,面向对象设计原则与接口契约,本科核心,SOLID；契约；里氏替换；依赖倒置,design-class；interface-contract,book；swebok,index.html#solid,已提供,已提供
-架构与概要设计,design-patterns,设计模式：意图、结构与代价,本科核心,设计模式；策略模式；观察者模式；状态模式；适配器,pattern-strategy；pattern-observer；pattern-adapter,book；swebok,index.html#design-patterns,已提供,已提供
-架构与概要设计,data-interface-design,数据库、接口与设计评审,本科核心,事务；幂等；索引；设计评审,borrow-transaction,book；swebok,index.html#data-interface-design,已提供,已提供
-详细设计与构造,jackson-design,Jackson方法：从数据结构推导程序结构,历史方法,Jackson；数据结构驱动；结构冲突,jackson-structure,book；swebok,index.html#jackson-design,已提供,已提供
-详细设计与构造,algorithm-example,统一算法：三个数按从大到小排序,本科核心,算法；不变量；比较交换,sort-flow,labs；book,index.html#algorithm-example,已提供,已提供
-详细设计与构造,flowchart,程序流程图：显式控制转移,本科核心,程序流程图；控制流；结构化程序设计,sort-flow,labs；book,index.html#flowchart,已提供,已提供
-详细设计与构造,ns-diagram,N-S图：用嵌套区域限制任意跳转,本科核心,N-S图；盒图；前测循环；后测循环,sort-ns；loop-forms,labs；book,index.html#ns-diagram,已提供,已提供
-详细设计与构造,pad-pdl,PAD与PDL：层次化逻辑与结构化伪代码,本科核心,PAD；PDL；伪代码,sort-pad,labs；book,index.html#pad-pdl,已提供,已提供
-详细设计与构造,formal-contracts,契约、断言与形式化说明基础,本科核心,形式化方法；Hoare三元组；断言；不变量；Petri网,petri-borrow,book；swebok,index.html#formal-contracts,已提供,已提供
-详细设计与构造,construction,构造质量：命名、错误处理与防御边界,本科核心,编码规范；防御式编程；异常处理；可重复构建,construction-feedback,book；swebok,index.html#construction,已提供,已提供
-详细设计与构造,review-refactor,评审、技术债与保持行为的重构,本科核心,代码评审；重构；技术债,review-refactor,book；swebok,index.html#review-refactor,已提供,已提供
-详细设计与构造,interface-usability,用户界面设计：让状态、操作与错误可理解,本科核心,界面设计；可用性；可访问性；线框图,ui-wireframe,book；swebok,index.html#interface-usability,已提供,已提供
-质量、验证与测试,quality-model,质量模型、保证与控制,本科核心,软件质量；质量保证；质量控制；ISO 25010,quality-model,book；quality,index.html#quality-model,已提供,已提供
-质量、验证与测试,reliability,可靠性、可用性与故障度量,本科核心,可靠性；可用性；MTTF；MTTR；MTBF；失效,reliability-curve,book；swebok,index.html#reliability,已提供,已提供
-质量、验证与测试,verification-validation,验证、确认、静态检查与动态测试,本科核心,验证；确认；静态测试；动态测试；V模型；调试,v-model,book；swebok,index.html#verification-validation,已提供,已提供
-质量、验证与测试,test-process,测试计划、用例与可复现结果,本科核心,测试用例；测试计划；测试依据；退出条件,test-process,book；swebok,index.html#test-process,已提供,已提供
-质量、验证与测试,blackbox-equivalence,等价类与边界值：从输入域选择代表,本科核心,等价类；边界值；有效类；无效类,boundary-values,book；swebok,index.html#blackbox-equivalence,已提供,已提供
-质量、验证与测试,rule-combinations,因果图、判定表与组合测试,本科核心,因果图；判定表；正交测试；两两覆盖；pairwise,cause-effect；pairwise,book；swebok,index.html#rule-combinations,已提供,已提供
-质量、验证与测试,scenario-state-tests,场景、状态迁移与非功能测试,本科核心,场景测试；状态迁移测试；性能测试；安全测试,state-test-paths,book；swebok,index.html#scenario-state-tests,已提供,已提供
-质量、验证与测试,whitebox-cfg,控制流、圈复杂度与基本路径,本科核心,控制流图；圈复杂度；基本路径；独立路径,control-flow,book；swebok,index.html#whitebox-cfg,已提供,已提供
-质量、验证与测试,coverage-criteria,覆盖准则及其边界,本科核心,语句覆盖；判定覆盖；条件覆盖；MC/DC；路径覆盖,coverage-relations,book；swebok,index.html#coverage-criteria,已提供,已提供
-质量、验证与测试,defects-automation,缺陷生命周期、回归与自动化策略,本科核心,缺陷；严重程度；优先级；回归测试；测试替身；测试金字塔,defect-flow；test-pyramid,book；swebok,index.html#defects-automation,已提供,已提供
-项目计划、估算与控制,wbs,范围、WBS与责任分配,本科核心,WBS；工作包；RACI；范围基线,wbs,book；swebok,index.html#wbs,已提供,已提供
-项目计划、估算与控制,estimation,估算：规模、工作量、工期与成本,本科核心,规模；工作量；工期；生产率；类比估算,estimate-dimensions,book；swebok,index.html#estimation,已提供,已提供
-项目计划、估算与控制,function-points,功能点：按边界计数用户可见功能,本科核心,功能点；UFP；EI；EO；EQ；ILF；EIF,function-points,book；swebok,index.html#function-points,已提供,已提供
-项目计划、估算与控制,cocomo,COCOMO：明确模型版本再代入,本科核心,COCOMO；KLOC；人月,cocomo-model,book；cocomo,index.html#cocomo,已提供,已提供
-项目计划、估算与控制,network-critical,活动网络与关键路径：先依赖，后工期,本科核心,AON；AOA；关键路径；总时差；自由时差,aon-network；aoa-network,book；swebok,index.html#network-critical,已提供,已提供
-项目计划、估算与控制,gantt-pert,甘特图、里程碑与PERT三点估算,本科核心,甘特图；里程碑；PERT；虚活动,gantt,book；swebok,index.html#gantt-pert,已提供,已提供
-项目计划、估算与控制,risk,风险管理：概率、影响与应对触发,本科核心,风险；EMV；风险应对；残余风险,risk-matrix,book；swebok,index.html#risk,已提供,已提供
-项目计划、估算与控制,earned-value,挣值与度量：同时看范围、成本和进度,本科核心,PV；EV；AC；CPI；SPI；挣值,earned-value,book；swebok,index.html#earned-value,已提供,已提供
-项目计划、估算与控制,team-control,团队、计划跟踪与过程改进,本科核心,范围蔓延；过程改进；CMM；CMMI,improvement-cycle,book；swebok,index.html#team-control,已提供,已提供
-配置、交付与持续演化,configuration,配置管理：配置项、版本与基线,本科核心,配置管理；配置项；基线；配置审计,baseline,book；swebok,index.html#configuration,已提供,已提供
-配置、交付与持续演化,change-control,变更控制与影响分析,本科核心,变更请求；影响分析；CCB,change-control,book；swebok,index.html#change-control,已提供,已提供
-配置、交付与持续演化,version-control,版本控制、分支合并与可追踪构建,本科核心,版本控制；分支；合并；制品；可追踪构建,branch-merge,book；swebok,index.html#version-control,已提供,已提供
-配置、交付与持续演化,ci-cd,CI、持续交付与持续部署,现代补充,CI；持续交付；持续部署；流水线,delivery-pipeline,book；swebok,index.html#ci-cd,已提供,已提供
-配置、交付与持续演化,release-operations,发布、运行、可观测性与恢复,现代补充,可观测性；RTO；RPO；金丝雀发布；事件响应,release-strategies；incident-flow,book；swebok,index.html#release-operations,已提供,已提供
-配置、交付与持续演化,maintenance-types,软件维护四类型与可维护性,本科核心,改正性维护；适应性维护；完善性维护；预防性维护；可维护性,maintenance-types,book；swebok,index.html#maintenance-types,已提供,已提供
-配置、交付与持续演化,reengineering,逆向工程、再工程与渐进迁移,本科核心,逆向工程；再工程；渐进迁移；特征测试,reengineering,book；swebok,index.html#reengineering,已提供,已提供
-配置、交付与持续演化,reuse-components,复用、构件与产品线,本科核心,软件复用；构件；框架；软件产品线,reuse-productline,book；swebok,index.html#reuse-components,已提供,已提供
-配置、交付与持续演化,security-privacy,安全与隐私贯穿生命周期,现代补充,认证；授权；信任边界；威胁建模；最小权限；隐私,security-boundaries,ssdf；book,index.html#security-privacy,已提供,已提供
+﻿课件章号,章节,知识标识,目录名,知识点,重点等级,优先级,术语,图表,来源,网页位置
+第01章,软件与软件工程,se-software,软件的概念、特点、失效曲线与分类,软件的概念、特点、失效曲线与分类,课件完整覆盖,base,软件；程序；数据；文档；软件退化,software-bathtub；software-taxonomy,ch1,index.html#se-software
+第01章,软件与软件工程,se-crisis,软件危机的表现、原因与启示,软件危机的表现、原因与启示,课件完整覆盖,base,软件危机；人月神话,crisis-insights,ch1,index.html#se-crisis
+第01章,软件与软件工程,se-engineering,软件工程概念、层次结构、目标、7条原则与知识体系,软件工程概念、层次结构、目标、7条原则与知识体系,课件完整覆盖,base,软件工程；过程层；方法层；工具层；SWEBOK,se-layers；swebok-18,ch1,index.html#se-engineering
+第01章,软件与软件工程,se-methods-tools,软件开发方法与 CASE 工具,软件开发方法与 CASE 工具,课件完整覆盖,base,软件开发方法；CASE工具；工作台；环境,case-tools,ch1,index.html#se-methods-tools
+第01章,软件与软件工程,se-ethics,软件工程人员的职业道德,软件工程人员的职业道德,课件完整覆盖,base,职业道德；ACM/IEEE道德准则；知识产权,se-ethics-grid,ch1,index.html#se-ethics
+第02章,软件过程,proc-lifecycle,软件过程概述与传统软件生命周期（6 个阶段）,软件过程概述与传统软件生命周期（6 个阶段）,考试重点,key,软件过程；软件生命周期；里程碑；概要设计；详细设计,lifecycle-6stages,ch2；focus,index.html#proc-lifecycle
+第02章,软件过程,proc-classic-models,经典模型：瀑布、原型、增量与螺旋,经典过程模型：瀑布、快速原型、增量与螺旋,考试重点,key,瀑布模型；反馈环；快速原型模型；增量模型；螺旋模型；风险分析,waterfall；prototype-model；incremental；spiral,ch2；focus,index.html#proc-classic-models
+第02章,软件过程,proc-modern-models,喷泉、RUP、基于组件与敏捷概览,喷泉模型、统一过程（RUP）、基于组件开发与敏捷概览,考试重点,key,喷泉模型；无间隙性；RUP；先启；细化；构建；产品化；基于组件开发,fountain-model；rup；component-model,ch2；focus,index.html#proc-modern-models
+第02章,软件过程,proc-compare-select,8 种过程模型对比、模型间关系与选择策略,8 种过程模型对比、模型间关系与选择策略,考试重点,key,模型选择；宏观增量微观瀑布,model-relations,ch2；focus,index.html#proc-compare-select
+第03章,敏捷软件开发,agile-manifesto,敏捷方法：4 价值观与 12 原则,敏捷方法：4 个价值观、12 条原则与常见方法,考试重点,key,敏捷软件开发；敏捷宣言；12条原则,agile-feedback,ch3；focus,index.html#agile-manifesto
+第03章,敏捷软件开发,agile-xp,极限编程 XP：4 价值观与 12 实践,极限编程（XP）：4 个价值观与 12 个核心实践,考试重点,key,极限编程；XP；CRC卡；测试驱动；结对编程,xp-practices,ch3；focus,index.html#agile-xp
+第03章,敏捷软件开发,agile-scrum,Scrum：角色、会议、工件与用户故事,Scrum：角色、会议、工件、Sprint、用户故事与 Backlog,考试重点,key,Scrum；Sprint；Scrum Master；燃尽图；用户故事；3C原则；INVEST原则；Backlog,scrum-cycle；user-story-3c,ch3；focus,index.html#agile-scrum
+第03章,敏捷软件开发,agile-kanban,看板方法与 Scrum/看板 13 项对比,看板方法与 Scrum/看板 13 项对比,考试重点,key,看板；Scrum与看板对比；Velocity,kanban,ch3；focus,index.html#agile-kanban
+第03章,敏捷软件开发,agile-cicd-devops,CI/CD 与 DevOps 生命周期及变革,CI/CD 与 DevOps 生命周期及变革,考试重点,key,CI/CD；持续集成；持续交付；持续测试；DevOps,cicd-devops,ch3；focus,index.html#agile-cicd-devops
+第04章,可行性研究与项目开发计划,feas-initiation,项目立项：4 过程与 3 种结论,项目立项概述：4 个过程与 3 种结论,考试重点,key,项目立项；项目发起；项目论证；可行性研究结论,project-initiation,ch4；focus,index.html#feas-initiation
+第04章,可行性研究与项目开发计划,feas-dimensions,可行性研究的任务（8 维度）与技术/操作可行性,可行性研究的任务（8 维度）与技术/操作可行性,考试重点,key,技术可行性；操作可行性；经济可行性,feasibility-8dims,ch4；focus,index.html#feas-dimensions
+第04章,可行性研究与项目开发计划,feas-economics,经济可行性：现值、回收期与纯收入,经济可行性：成本估算、货币时间价值、回收期与纯收入,考试重点,key,货币时间价值；现在值；投资回收期；纯收入；代码行技术；任务分解技术,cash-flow,ch4；focus,index.html#feas-economics
+第04章,可行性研究与项目开发计划,feas-steps-plan,可行性研究 5 步骤与制定项目开发计划,可行性研究 5 步骤与制定项目开发计划,考试重点,key,可行性研究步骤；项目开发计划；高层逻辑模型,feasibility-steps,ch4；focus,index.html#feas-steps-plan
+第05章,结构化分析,sa-req-overview,需求分析：Why/What/How 与需求分类,需求分析概述：Why/What/How、需求分类与原则,考试重点,key,需求分析；功能性需求；非功能性需求；SRS,req-overview,ch5；focus,index.html#sa-req-overview
+第05章,结构化分析,sa-req-process,需求 4 步骤、评审、管理与原型,需求分析 4 步骤、评审、管理、4 种方法与原型设计,考试重点,key,需求获取；需求评审；正式技术评审；需求管理；可追踪性；功能分解,req-steps,ch5；focus,index.html#sa-req-process
+第05章,结构化分析,sa-method,结构化分析方法（SA）与实施步骤,结构化分析方法（SA）与实施步骤,考试重点,key,结构化分析；SA法；具体模型；逻辑模型,sa-4steps,ch5；focus,index.html#sa-method
+第05章,结构化分析,sa-modeling-core,结构化分析建模总览（核心数据字典）,结构化分析建模总览：核心数据字典与 3 大模型,核心必考 #,core,结构化分析建模；数据字典；功能建模；数据建模；行为建模,sa-model-hub,ch5；focus,index.html#sa-modeling-core
+第05章,结构化分析,sa-dfd,功能建模与 DFD 数据流图（定货系统）,功能建模与 DFD 数据流图：符号、分层、避错与定货系统实例,核心必考 #,core,DFD；数据流图；环境图；外部实体；加工；数据存储；父子平衡,dfd-order-top；dfd-order-l1；dfd-order-l2；dfd-errors,ch5；focus,index.html#sa-dfd
+第05章,结构化分析,sa-er,数据建模与 E-R 图（转关系模型）,数据建模与 E-R 图：概念结构及转关系模型,核心必考 #,core,E-R图；实体；属性；联系；1:1；1:N；M:N；ER转关系模型,er-relations-3；er-store-chen,ch5；focus,index.html#sa-er
+第05章,结构化分析,sa-behavior-dd,行为建模（状态转换图）与数据字典,行为建模（状态转换图）与数据字典,考试重点,key,状态转换图；初态；终态；事件；数据字典符号,std-library；dd-symbols,ch5,index.html#sa-behavior-dd
+第05章,结构化分析,sa-process-spec,加工规格说明：PDL、判定表与判定树,加工规格说明：PDL、判定表与判定树,考试重点,key,基本加工；加工规格说明；判定表；判定树,decision-tree-ab,ch5,index.html#sa-process-spec
+第05章,结构化分析,sa-extra-tools,层次方框图、Warnier 图与 IPO 图,结构化分析其他图形工具：层次方框图、Warnier 图与 IPO 图,课件完整覆盖,base,层次方框图；Warnier图；IPO图,hierarchy-box；warnier-news；ipo-diagram,ch5,index.html#sa-extra-tools
+第06章,结构优化设计,sd-concepts,软件设计的意义、目标与两种分类,软件设计的意义、目标与两种分类,考试重点,key,软件设计；概要设计；详细设计；体系结构设计；构件设计；部署设计,design-taxonomy,ch6；focus,index.html#sd-concepts
+第06章,结构优化设计,sd-principles,软件设计原理与原则（6 大原则）,软件设计原理与原则（6 大原则）,考试重点,key,模块化；抽象；逐步求精；信息隐藏；复用性设计；灵活性设计,modular-abstraction；information-hiding,ch6；focus,index.html#sd-principles
+第06章,结构优化设计,sd-cohesion-coupling,模块独立性：7 种耦合与 7 种内聚,模块独立性：7 种耦合与 7 种内聚,考试重点,key,耦合；内聚；数据耦合；特征耦合；控制耦合；公共耦合；内容耦合；功能内聚；顺序内聚；通信内聚；过程内聚,coupling-7；cohesion-7；coupling-refactor,ch6；focus,index.html#sd-cohesion-coupling
+第06章,结构优化设计,sd-sa-relation,结构化设计与结构化分析的关系图,结构化设计与结构化分析的关系图（映射全解）,核心必考 #,core,结构化分析与设计关系；数据设计；体系结构设计；接口设计；过程设计,sa-to-sd-map,ch6；focus,index.html#sd-sa-relation
+第06章,结构优化设计,sd-arch-tools,层次图、HIPO 图与结构图,体系结构图形工具：层次图、HIPO 图与结构图,考试重点,key,HIPO图；层次图；结构图；数据信息；控制信息,hipo-sales；structure-chart-symbols,ch6,index.html#sd-arch-tools
+第06章,结构优化设计,sd-dataflow-design,面向数据流设计：变换分析与事务分析,面向数据流的设计方法：变换分析与事务分析,考试重点,key,变换型数据流；事务型数据流；变换分析；事务分析,transform-analysis；transaction-analysis,ch6,index.html#sd-dataflow-design
+第06章,结构优化设计,sd-jackson,面向数据结构设计：Jackson 图,面向数据结构的设计方法：Jackson 图,课件完整覆盖,base,Jackson方法；顺序型；选择型；循环型,jackson-structure,ch6,index.html#sd-jackson
+第06章,结构优化设计,sd-db-data,数据库结构设计与数据设计,数据库结构设计与数据设计,课件完整覆盖,base,概念结构设计；逻辑结构设计；物理结构设计；物理数据层,db-design-5steps,ch6,index.html#sd-db-data
+第06章,结构优化设计,sd-interface-ui,接口设计、用户界面设计与 UX/UI 区别,接口设计、用户界面设计与 UX/UI 区别,课件完整覆盖,base,用户接口；外部接口；内部接口；心智模型；UX设计；UI设计,ui-ux-compare,ch6,index.html#sd-interface-ui
+第06章,结构优化设计,sd-flowchart,程序流程图（过程设计）,过程设计：程序流程图（# 核心）,核心必考 #,core,程序流程图；先判定型循环；后判定型循环,flowchart-5ctrl；flowchart-exercises,ch6；focus,index.html#sd-flowchart
+第06章,结构优化设计,sd-ns-diagram,盒图 / N-S 图（过程设计）,过程设计：盒图 / N-S 图（# 核心）,核心必考 #,core,N-S图；盒图；功能域；调用外部子函数,ns-symbols,ch6；focus,index.html#sd-ns-diagram
+第06章,结构优化设计,sd-pad-pdl,PAD 图与 PDL（过程设计）,过程设计：PAD 图（# 核心）与 PDL 过程设计语言,核心必考 #,core,PAD图；问题分析图；PDL；过程设计语言,pad-symbols,ch6；focus,index.html#sd-pad-pdl
+第06章,结构优化设计,sd-three-convert,三图转换（流程图↔N-S↔PAD）与评审,过程设计专题：三图转换（流程图 ↔ N-S ↔ PAD ↔ PDL）与设计评审,核心必考 #,core,三图转换；程序流程图转N-S；N-S转PAD；软件设计评审,trigraph-x1456-flow；trigraph-x1456-ns；trigraph-x1456-pad,ch6；focus,index.html#sd-three-convert
+第07章,面向对象方法与 UML,oo-concepts,面向对象基本概念、特征、优势与实施步骤,面向对象基本概念、特征、优势与实施步骤,常规了解（非特别重点）,base,对象；类；消息；封装；继承；多态；重写；OOA；OOD,oo-pillars,ch7；focus,index.html#oo-concepts
+第07章,面向对象方法与 UML,uml-overview,UML 简述、应用范围与 9 种图分类,UML 简述、应用范围与 9 种图分类,常规了解（非特别重点）,base,UML；静态建模机制；动态建模机制；UML九种图,uml-9-taxonomy,ch7；focus,index.html#uml-overview
+第07章,面向对象方法与 UML,uml-usecase,用例图（UML 静态建模）,静态建模：用例图（考试重点）,考试重点,key,用例图；参与者；include；extend；泛化关系,uml-usecase-ticket,ch7；focus,index.html#uml-usecase
+第07章,面向对象方法与 UML,uml-class-object,类图（类间关系）、对象图与包图,静态建模：类图（类间关系）、对象图与包图（考试重点）,考试重点,key,类图；对象图；包图；关联；聚合；组合；依赖；泛化；实现；重数；导航性,uml-class-lib；uml-relations-full；uml-object-lib,ch7；focus,index.html#uml-class-object
+第07章,面向对象方法与 UML,uml-dynamic,动态图：顺序、协作、状态与活动图,动态建模机制：顺序图、协作图、状态图与活动图,常规了解（非特别重点）,base,顺序图；协作图；通信图；状态图；活动图；分叉节点；结合节点；泳道,uml-seq-login；uml-collab-login；uml-state-order；uml-activity-swim,ch7,index.html#uml-dynamic
+第07章,面向对象方法与 UML,uml-physical,物理架构图：组件图与部署图,物理架构机制：组件图与部署图,常规了解（非特别重点）,base,组件图；部署图；逻辑架构；物理架构,uml-component-lib；uml-deployment-lib,ch7,index.html#uml-physical
+第10章,软件实现,impl-languages,编程语言发展与分类及选型 7 因素,编程语言发展与分类及选型 7 因素,课件完整覆盖,base,机器语言；汇编语言；高级语言；超高级语言；编程语言选型,lang-evolution,ch10,index.html#impl-languages
+第10章,软件实现,impl-style,编程风格与编码规范（8 大要素）,编程风格与编码规范（8 大要素）,课件完整覆盖,base,编程风格；程序版式；效率,coding-style-8,ch10,index.html#impl-style
+第10章,软件实现,impl-oo-reuse-quality,面向对象实现、代码重用与代码质量评价,面向对象实现、代码重用与代码质量评价,课件完整覆盖,base,代码重用；开源许可证；代码质量标准,code-reuse-quality,ch10,index.html#impl-oo-reuse-quality
+第11章,软件测试与维护,test-basics-models,软件测试基础、10 条原则、V/W/H 模型与测试分类,软件测试基础、10 条原则、V/W/H 模型与测试分类,考试重点,key,软件测试原则；V模型；W模型；H模型；可用性测试；可靠性测试,vwh-models；test-taxonomy,ch11；focus,index.html#test-basics-models
+第11章,软件测试与维护,test-cases-methods,测试用例设计策略、静态测试与动态测试,测试用例设计策略、静态测试与动态测试,考试重点,key,测试用例；静态测试；动态测试；审查；走查,static-dynamic-test,ch11；focus,index.html#test-cases-methods
+第11章,软件测试与维护,test-blackbox-eq,黑盒：等价类划分法（报表日期例）,黑盒测试：等价类划分法（# 核心必考）,核心必考 #,core,黑盒测试；等价类划分法；有效等价类；无效等价类,eq-date-partition,ch11；focus,index.html#test-blackbox-eq
+第11章,软件测试与维护,test-blackbox-bv-other,黑盒：边界值、因果图、决策表与场景法,黑盒测试：边界值分析法（重点）与因果图/决策表/场景法,考试重点,key,边界值分析法；错误推测法；因果图法；决策表法；场景法；基本流；备选流,boundary-values；cause-effect-symbols；scenario-flows,ch11；focus,index.html#test-blackbox-bv-other
+第11章,软件测试与维护,test-whitebox-static,白盒基础：代码检查、静态分析与插桩,白盒测试基础：代码检查、静态结构分析与程序插桩,课件完整覆盖,base,白盒测试；玻璃盒测试；代码检查法；静态结构分析法；程序插桩,whitebox-overview,ch11,index.html#test-whitebox-static
+第11章,软件测试与维护,test-whitebox-coverage,白盒：逻辑覆盖法 6 级详解,白盒测试：逻辑覆盖法 6 级详解与例题辨析（# 核心必考）,核心必考 #,core,逻辑覆盖法；语句覆盖；判定覆盖；条件覆盖；判定/条件覆盖；条件组合覆盖；路径覆盖,logic-cov-flow；coverage-levels,ch11；focus,index.html#test-whitebox-coverage
+第11章,软件测试与维护,test-whitebox-path,白盒：基本路径法与各图映射转换,白盒测试：基本路径法与各图之间的映射转换（# 核心必考）,核心必考 #,core,基本路径法；控制流图；环形复杂度；McCabe方法；独立路径；复合条件拆分；灰盒测试,cfg-from-flowchart；cfg-from-pdl；cfg-compound-split,ch11；focus,index.html#test-whitebox-path
+第11章,软件测试与维护,test-stages,测试步骤：单元/集成/系统/验收与回归,软件测试一般步骤：单元、集成、系统、验收与回归测试,考试重点,key,单元测试；驱动模块；桩模块；自顶向下集成；自底向上集成；三明治集成；性能测试；压力测试；容量测试；α测试；β测试；回归测试,test-4stages；integration-strategies,ch11,index.html#test-stages
+第11章,软件测试与维护,test-oo-auto-debug,面向对象测试、自动化测试与软件调试,面向对象测试、自动化测试与软件调试,课件完整覆盖,base,自动化测试；软件调试；强行排错法；回溯法；原因排除法,debug-3ways,ch11,index.html#test-oo-auto-debug
+第11章,软件测试与维护,maint-process-types,软件部署交付、维护过程、4 类维护与可维护性,软件部署交付、维护过程、4 类维护与可维护性,课件完整覆盖,base,纠错性维护；适应性维护；完善性维护；预防性维护；可维护性；可理解性；可测试性；可修改性,maintenance-types；maintainability-3,ch11,index.html#maint-process-types
+第11章,软件测试与维护,maint-side-ops-reeng,维护的副作用、软件运维与软件再工程,维护的副作用、软件运维与软件再工程,课件完整覆盖,base,维护副作用；软件运维；软件再工程；重构；正向工程；逆向工程,reengineering-loop,ch11,index.html#maint-side-ops-reeng

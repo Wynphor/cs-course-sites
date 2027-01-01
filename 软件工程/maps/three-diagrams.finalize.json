@@ -5,16 +5,16 @@
   "status": "pass",
   "type": "explainer",
   "quality": "showcase",
-  "startedAt": "2026-11-19T14:03:22.079Z",
+  "startedAt": "2026-12-28T13:49:54.931Z",
   "specification": {
-    "path": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\软件工程\\maps\\process.archify.md",
-    "sha256": "5edbddc28709334d0d42b90daeb9f0ad7ec10ea86bf2f922f5d367b2795a41a2",
-    "bytes": 1634
+    "path": "C:\\Users\\Lenovo\\Desktop\\workspaces\\Programs\\archify\\软件工程\\maps\\three-diagrams.archify.md",
+    "sha256": "adf5ee4d6466b2c043ce8fe6fbbd162cc700c341be3540ee24573562610552f6",
+    "bytes": 2014
   },
   "artifact": {
-    "path": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\软件工程\\maps\\process.html",
-    "sha256": "65ff503c6d3b9a19cfa53ca9ee82565830d12b03fb68bb0b1c9d1f027172dff2",
-    "bytes": 516123
+    "path": "C:\\Users\\Lenovo\\Desktop\\workspaces\\Programs\\archify\\软件工程\\maps\\three-diagrams.html",
+    "sha256": "f67fa01fba701f402f6d55e40589ba60ed433d405aba501281b7d910644c18c9",
+    "bytes": 517880
   },
   "stages": {
     "browser-check": {
@@ -28,11 +28,11 @@
       "execution": "embedded-in-deliver",
       "command": [
         "D:\\Program Files\\nodejs\\node.exe",
-        "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\软件工程\\vendor\\archify\\archify\\bin\\archify.mjs",
+        "C:\\Users\\Lenovo\\Desktop\\workspaces\\Programs\\archify\\软件工程\\vendor\\archify\\archify\\bin\\archify.mjs",
         "deliver",
         "explainer",
-        "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\软件工程\\maps\\process.archify.md",
-        "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\软件工程\\maps\\process.html",
+        "C:\\Users\\Lenovo\\Desktop\\workspaces\\Programs\\archify\\软件工程\\maps\\three-diagrams.archify.md",
+        "C:\\Users\\Lenovo\\Desktop\\workspaces\\Programs\\archify\\软件工程\\maps\\three-diagrams.html",
         "--quality",
         "showcase",
         "--json"
@@ -42,8 +42,8 @@
         "ok": true,
         "command": "validate",
         "specification": {
-          "sha256": "5edbddc28709334d0d42b90daeb9f0ad7ec10ea86bf2f922f5d367b2795a41a2",
-          "bytes": 1634
+          "sha256": "adf5ee4d6466b2c043ce8fe6fbbd162cc700c341be3540ee24573562610552f6",
+          "bytes": 2014
         },
         "validation": {
           "checksPassed": 4,
@@ -58,45 +58,45 @@
     "deliver": {
       "status": "pass",
       "exitCode": 0,
-      "durationMs": 1050,
+      "durationMs": 3223,
       "command": [
         "D:\\Program Files\\nodejs\\node.exe",
-        "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\软件工程\\vendor\\archify\\archify\\bin\\archify.mjs",
+        "C:\\Users\\Lenovo\\Desktop\\workspaces\\Programs\\archify\\软件工程\\vendor\\archify\\archify\\bin\\archify.mjs",
         "deliver",
         "explainer",
-        "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\软件工程\\maps\\process.archify.md",
-        "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\软件工程\\maps\\process.html",
+        "C:\\Users\\Lenovo\\Desktop\\workspaces\\Programs\\archify\\软件工程\\maps\\three-diagrams.archify.md",
+        "C:\\Users\\Lenovo\\Desktop\\workspaces\\Programs\\archify\\软件工程\\maps\\three-diagrams.html",
         "--quality",
         "showcase",
         "--json"
       ],
       "receipt": {
         "schemaVersion": 1,
-        "receiptId": "2dc64a77-6f6b-44f8-a84c-9dc6bfb9d3d0",
+        "receiptId": "c5d05de8-4eb1-46cc-abff-5f14ed5b5bc2",
         "ok": true,
         "command": "deliver",
         "type": "explainer",
-        "input": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\软件工程\\maps\\process.archify.md",
-        "output": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\软件工程\\maps\\process.html",
+        "input": "C:\\Users\\Lenovo\\Desktop\\workspaces\\Programs\\archify\\软件工程\\maps\\three-diagrams.archify.md",
+        "output": "C:\\Users\\Lenovo\\Desktop\\workspaces\\Programs\\archify\\软件工程\\maps\\three-diagrams.html",
         "explainer": {
-          "preparedSha256": "f04507f5707f8754f8c5e7cc3b74ba49e114f1083aa416cbcd09ba708da95ee8",
+          "preparedSha256": "0d7e2e6bbbd1db2822340c8f14e64b806136d49edd4b3c757c4e586d76f802fa",
           "dependencies": [
             {
               "kind": "diagram-spec",
               "id": "main-flow",
               "inline": true,
-              "sha256": "478c6c5c189330f7e55077ceff8f583e666e78f96d10970c2c16b40c1062d60d",
-              "bytes": 897
+              "sha256": "2e8d47a700857d0cb473e98638b6d838f206bcbe1b8728648f03a8a98f492f75",
+              "bytes": 968
             }
           ]
         },
         "specification": {
-          "sha256": "5edbddc28709334d0d42b90daeb9f0ad7ec10ea86bf2f922f5d367b2795a41a2",
-          "bytes": 1634
+          "sha256": "adf5ee4d6466b2c043ce8fe6fbbd162cc700c341be3540ee24573562610552f6",
+          "bytes": 2014
         },
         "artifact": {
-          "sha256": "65ff503c6d3b9a19cfa53ca9ee82565830d12b03fb68bb0b1c9d1f027172dff2",
-          "bytes": 516123
+          "sha256": "f67fa01fba701f402f6d55e40589ba60ed433d405aba501281b7d910644c18c9",
+          "bytes": 517880
         },
         "validation": {
           "checksPassed": 4,
@@ -122,28 +122,28 @@
     "check": {
       "status": "pass",
       "exitCode": 0,
-      "durationMs": 412,
+      "durationMs": 732,
       "command": [
         "D:\\Program Files\\nodejs\\node.exe",
-        "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\软件工程\\vendor\\archify\\archify\\bin\\archify.mjs",
+        "C:\\Users\\Lenovo\\Desktop\\workspaces\\Programs\\archify\\软件工程\\vendor\\archify\\archify\\bin\\archify.mjs",
         "check",
-        "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\软件工程\\maps\\process.html",
+        "C:\\Users\\Lenovo\\Desktop\\workspaces\\Programs\\archify\\软件工程\\maps\\three-diagrams.html",
         "--require-provenance"
       ],
       "receipt": {
         "ok": true,
-        "file": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\软件工程\\maps\\process.html",
+        "file": "C:\\Users\\Lenovo\\Desktop\\workspaces\\Programs\\archify\\软件工程\\maps\\three-diagrams.html",
         "family": "explainer",
         "artifact": {
-          "sha256": "65ff503c6d3b9a19cfa53ca9ee82565830d12b03fb68bb0b1c9d1f027172dff2",
-          "bytes": 516123
+          "sha256": "f67fa01fba701f402f6d55e40589ba60ed433d405aba501281b7d910644c18c9",
+          "bytes": 517880
         },
         "checks": [
           {
             "name": "explainer_structure",
             "ok": true,
             "details": [
-              "37 unique DOM IDs"
+              "36 unique DOM IDs"
             ]
           },
           {
@@ -180,10 +180,10 @@
               "id": "main-flow",
               "receipt": {
                 "ok": true,
-                "file": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\archify-explainer-check-TLtFgb\\child.html",
+                "file": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\archify-explainer-check-8rPs5B\\child.html",
                 "artifact": {
-                  "sha256": "1dacf10f5d7c1a79f20fd68e2eff4cabed826e80dd44fc7c18e99918677ccf45",
-                  "bytes": 828255
+                  "sha256": "b6670797feb942f291b4b8c4be209363aa5c97aea056de58b5d36bc7bd786761",
+                  "bytes": 828507
                 },
                 "checks": [
                   {
@@ -305,7 +305,7 @@
         },
         "diagnostics": [],
         "provenance": "current",
-        "deliveryReceiptId": "2dc64a77-6f6b-44f8-a84c-9dc6bfb9d3d0"
+        "deliveryReceiptId": "c5d05de8-4eb1-46cc-abff-5f14ed5b5bc2"
       }
     }
   },
@@ -315,12 +315,12 @@
   },
   "diagnostics": [],
   "evidence": {
-    "receipt": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\软件工程\\maps\\process.finalize.json",
-    "summaryReceipt": "C:\\Users\\Lenovo\\Desktop\\新建文件夹\\软件工程\\maps\\process.finalize-summary.json"
+    "receipt": "C:\\Users\\Lenovo\\Desktop\\workspaces\\Programs\\archify\\软件工程\\maps\\three-diagrams.finalize.json",
+    "summaryReceipt": "C:\\Users\\Lenovo\\Desktop\\workspaces\\Programs\\archify\\软件工程\\maps\\three-diagrams.finalize-summary.json"
   },
   "visualReview": "not-requested",
-  "finishedAt": "2026-11-19T14:03:24.475Z",
-  "durationMs": 2396,
+  "finishedAt": "2026-12-28T13:50:04.717Z",
+  "durationMs": 9786,
   "update": {
     "status": "unavailable",
     "installedVersion": null,

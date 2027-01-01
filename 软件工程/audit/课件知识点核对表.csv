@@ -1,0 +1,21 @@
+﻿重点分组,重点文档条目,站内分级,对应小节ID,核对状态
+软件测试 / 黑盒,等价类划分法#,核心必考 #,test-blackbox-eq,已对齐并覆盖
+软件测试 / 黑盒,边界值分析法,考试重点,test-blackbox-bv-other,已对齐并覆盖
+软件测试 / 白盒,逻辑覆盖法#,核心必考 #,test-whitebox-coverage,已对齐并覆盖
+软件测试 / 白盒,基本路径法 -> 各图之间的映射转换,核心必考 #,test-whitebox-path,已对齐并覆盖
+软件过程,软件生命周期,考试重点,proc-lifecycle,已对齐并覆盖
+软件过程,开发模型,考试重点,proc-classic-models；proc-modern-models；proc-compare-select,已对齐并覆盖
+敏捷开发,敏捷开发,考试重点,agile-manifesto；agile-xp；agile-scrum；agile-kanban；agile-cicd-devops,已对齐并覆盖
+可行性研究与项目开发计划,可行性研究与项目开发计划,考试重点,feas-initiation；feas-dimensions；feas-economics；feas-steps-plan,已对齐并覆盖
+结构化分析,需求分析,考试重点,sa-req-overview；sa-req-process；sa-method,已对齐并覆盖
+结构化分析,结构化分析建模#,核心必考 #,sa-modeling-core,已对齐并覆盖
+结构化分析,E-R图,核心必考 #,sa-er,已对齐并覆盖
+结构化分析,DFD数据流图 / 功能建模,核心必考 #,sa-dfd,已对齐并覆盖
+结构优化设计,与结构分析的关系图,核心必考 #,sd-sa-relation,已对齐并覆盖
+结构优化设计,过程设计（三图转换）程序流程图#,核心必考 #,sd-flowchart；sd-three-convert,已对齐并覆盖
+结构优化设计,过程设计（三图转换）盒图（N-S图）#,核心必考 #,sd-ns-diagram；sd-three-convert,已对齐并覆盖
+结构优化设计,过程设计（三图转换）PAD图#,核心必考 #,sd-pad-pdl；sd-three-convert,已对齐并覆盖
+结构优化设计,软件设计原理，原则,考试重点,sd-principles；sd-cohesion-coupling,已对齐并覆盖
+面向对象方法与UML,用例图（文档点名）,考试重点,uml-usecase,已对齐并覆盖
+面向对象方法与UML,类图（类之间的关系，文档点名）,考试重点,uml-class-object,已对齐并覆盖
+面向对象方法与UML,对象图（文档点名）,考试重点,uml-class-object,已对齐并覆盖

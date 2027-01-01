@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "c5d05de8-4eb1-46cc-abff-5f14ed5b5bc2",
+  "status": "current",
+  "command": "deliver",
+  "type": "explainer",
+  "input": "C:\\Users\\Lenovo\\Desktop\\workspaces\\Programs\\archify\\软件工程\\maps\\three-diagrams.archify.md",
+  "output": "C:\\Users\\Lenovo\\Desktop\\workspaces\\Programs\\archify\\软件工程\\maps\\three-diagrams.html",
+  "specification": {
+    "sha256": "adf5ee4d6466b2c043ce8fe6fbbd162cc700c341be3540ee24573562610552f6",
+    "bytes": 2014
+  },
+  "artifact": {
+    "sha256": "f67fa01fba701f402f6d55e40589ba60ed433d405aba501281b7d910644c18c9",
+    "bytes": 517880
+  },
+  "explainer": {
+    "preparedSha256": "0d7e2e6bbbd1db2822340c8f14e64b806136d49edd4b3c757c4e586d76f802fa",
+    "dependencies": [
+      {
+        "kind": "diagram-spec",
+        "id": "main-flow",
+        "inline": true,
+        "sha256": "2e8d47a700857d0cb473e98638b6d838f206bcbe1b8728648f03a8a98f492f75",
+        "bytes": 968
+      }
+    ]
+  }
+}

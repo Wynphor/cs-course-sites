@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "e4408072-5333-4ce8-97bd-d5c068368603",
+  "status": "current",
+  "command": "deliver",
+  "type": "explainer",
+  "input": "C:\\Users\\Lenovo\\Desktop\\workspaces\\Programs\\archify\\软件工程\\maps\\sa-sd.archify.md",
+  "output": "C:\\Users\\Lenovo\\Desktop\\workspaces\\Programs\\archify\\软件工程\\maps\\sa-sd.html",
+  "specification": {
+    "sha256": "ce6ebef8fa4941ad284667a38f61138cc0e1f6fad54f566636b9473639675d48",
+    "bytes": 2143
+  },
+  "artifact": {
+    "sha256": "4bf6172399928bfea63c6622e008e26024e330b0843c700cfd123718d8e01679",
+    "bytes": 518884
+  },
+  "explainer": {
+    "preparedSha256": "eded0a518c21328aa9e271fdc0be3c2e3fa6925ce26d76c5771c4a60a249a332",
+    "dependencies": [
+      {
+        "kind": "diagram-spec",
+        "id": "main-flow",
+        "inline": true,
+        "sha256": "ef4785c6dac8711094703a56ea4d1d628689377a92cf3684756ac6076ca2e1a6",
+        "bytes": 1009
+      }
+    ]
+  }
+}

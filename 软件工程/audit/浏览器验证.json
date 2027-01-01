@@ -1,62 +1,29 @@
 {
   "status": "passed",
-  "date": "2026-11-19T14:23:33.952Z",
+  "date": "2026-12-28T14:05:59.729Z",
   "offline": true,
-  "sections": 83,
-  "uniqueSVG": 106,
-  "desktopChecked": 83,
-  "mobileChecked": 83,
+  "chapters": 9,
+  "sections": 60,
+  "uniqueSVG": 97,
+  "desktopChecked": 60,
+  "mobileChecked": 60,
   "bodyImages": 0,
   "errors": [],
   "httpRequests": [],
+  "geometryOutside": [],
+  "possibleTextCollisions": [],
   "checks": [
     {
-      "id": "engineering",
+      "id": "se-software",
       "images": 0,
       "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
+      "svg": 2,
+      "tables": 2,
+      "sources": 1,
       "answer": true
     },
     {
-      "id": "case-contract",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "lifecycle",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "process-models",
-      "images": 0,
-      "overflow": false,
-      "svg": 4,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "agile",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "scrum",
+      "id": "se-crisis",
       "images": 0,
       "overflow": false,
       "svg": 1,
@@ -65,7 +32,34 @@
       "answer": true
     },
     {
-      "id": "kanban-xp",
+      "id": "se-engineering",
+      "images": 0,
+      "overflow": false,
+      "svg": 2,
+      "tables": 1,
+      "sources": 1,
+      "answer": true
+    },
+    {
+      "id": "se-methods-tools",
+      "images": 0,
+      "overflow": false,
+      "svg": 1,
+      "tables": 2,
+      "sources": 1,
+      "answer": true
+    },
+    {
+      "id": "se-ethics",
+      "images": 0,
+      "overflow": false,
+      "svg": 1,
+      "tables": 1,
+      "sources": 1,
+      "answer": true
+    },
+    {
+      "id": "proc-lifecycle",
       "images": 0,
       "overflow": false,
       "svg": 1,
@@ -74,124 +68,25 @@
       "answer": true
     },
     {
-      "id": "professional",
+      "id": "proc-classic-models",
       "images": 0,
       "overflow": false,
-      "svg": 1,
-      "tables": 1,
+      "svg": 4,
+      "tables": 0,
       "sources": 2,
       "answer": true
     },
     {
-      "id": "feasibility",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "economics",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "requirements-types",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "elicitation",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "analysis-priority",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "specification",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "stories-usecases",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "requirements-validation",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "traceability",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "analysis-models",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "dfd-context",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "dfd-levels",
+      "id": "proc-modern-models",
       "images": 0,
       "overflow": false,
       "svg": 3,
-      "tables": 1,
+      "tables": 0,
       "sources": 2,
       "answer": true
     },
     {
-      "id": "data-dictionary",
+      "id": "proc-compare-select",
       "images": 0,
       "overflow": false,
       "svg": 1,
@@ -200,7 +95,7 @@
       "answer": true
     },
     {
-      "id": "decision-models",
+      "id": "agile-manifesto",
       "images": 0,
       "overflow": false,
       "svg": 1,
@@ -209,7 +104,169 @@
       "answer": true
     },
     {
-      "id": "er-model",
+      "id": "agile-xp",
+      "images": 0,
+      "overflow": false,
+      "svg": 1,
+      "tables": 2,
+      "sources": 2,
+      "answer": true
+    },
+    {
+      "id": "agile-scrum",
+      "images": 0,
+      "overflow": false,
+      "svg": 2,
+      "tables": 2,
+      "sources": 2,
+      "answer": true
+    },
+    {
+      "id": "agile-kanban",
+      "images": 0,
+      "overflow": false,
+      "svg": 1,
+      "tables": 1,
+      "sources": 2,
+      "answer": true
+    },
+    {
+      "id": "agile-cicd-devops",
+      "images": 0,
+      "overflow": false,
+      "svg": 1,
+      "tables": 1,
+      "sources": 2,
+      "answer": true
+    },
+    {
+      "id": "feas-initiation",
+      "images": 0,
+      "overflow": false,
+      "svg": 1,
+      "tables": 1,
+      "sources": 2,
+      "answer": true
+    },
+    {
+      "id": "feas-dimensions",
+      "images": 0,
+      "overflow": false,
+      "svg": 1,
+      "tables": 1,
+      "sources": 2,
+      "answer": true
+    },
+    {
+      "id": "feas-economics",
+      "images": 0,
+      "overflow": false,
+      "svg": 1,
+      "tables": 4,
+      "sources": 2,
+      "answer": true
+    },
+    {
+      "id": "feas-steps-plan",
+      "images": 0,
+      "overflow": false,
+      "svg": 1,
+      "tables": 1,
+      "sources": 2,
+      "answer": true
+    },
+    {
+      "id": "sa-req-overview",
+      "images": 0,
+      "overflow": false,
+      "svg": 1,
+      "tables": 1,
+      "sources": 2,
+      "answer": true
+    },
+    {
+      "id": "sa-req-process",
+      "images": 0,
+      "overflow": false,
+      "svg": 1,
+      "tables": 1,
+      "sources": 2,
+      "answer": true
+    },
+    {
+      "id": "sa-method",
+      "images": 0,
+      "overflow": false,
+      "svg": 1,
+      "tables": 0,
+      "sources": 2,
+      "answer": true
+    },
+    {
+      "id": "sa-modeling-core",
+      "images": 0,
+      "overflow": false,
+      "svg": 1,
+      "tables": 1,
+      "sources": 2,
+      "answer": true
+    },
+    {
+      "id": "sa-dfd",
+      "images": 0,
+      "overflow": false,
+      "svg": 4,
+      "tables": 2,
+      "sources": 2,
+      "answer": true
+    },
+    {
+      "id": "sa-er",
+      "images": 0,
+      "overflow": false,
+      "svg": 2,
+      "tables": 2,
+      "sources": 2,
+      "answer": true
+    },
+    {
+      "id": "sa-behavior-dd",
+      "images": 0,
+      "overflow": false,
+      "svg": 2,
+      "tables": 1,
+      "sources": 1,
+      "answer": true
+    },
+    {
+      "id": "sa-process-spec",
+      "images": 0,
+      "overflow": false,
+      "svg": 1,
+      "tables": 1,
+      "sources": 1,
+      "answer": true
+    },
+    {
+      "id": "sa-extra-tools",
+      "images": 0,
+      "overflow": false,
+      "svg": 3,
+      "tables": 1,
+      "sources": 1,
+      "answer": true
+    },
+    {
+      "id": "sd-concepts",
+      "images": 0,
+      "overflow": false,
+      "svg": 1,
+      "tables": 1,
+      "sources": 2,
+      "answer": true
+    },
+    {
+      "id": "sd-principles",
       "images": 0,
       "overflow": false,
       "svg": 2,
@@ -218,7 +275,16 @@
       "answer": true
     },
     {
-      "id": "relational-mapping",
+      "id": "sd-cohesion-coupling",
+      "images": 0,
+      "overflow": false,
+      "svg": 3,
+      "tables": 2,
+      "sources": 2,
+      "answer": true
+    },
+    {
+      "id": "sd-sa-relation",
       "images": 0,
       "overflow": false,
       "svg": 1,
@@ -227,39 +293,102 @@
       "answer": true
     },
     {
-      "id": "normalization",
+      "id": "sd-arch-tools",
       "images": 0,
       "overflow": false,
-      "svg": 1,
+      "svg": 2,
       "tables": 1,
-      "sources": 2,
+      "sources": 1,
       "answer": true
     },
     {
-      "id": "model-consistency",
+      "id": "sd-dataflow-design",
       "images": 0,
       "overflow": false,
-      "svg": 1,
+      "svg": 2,
       "tables": 1,
-      "sources": 2,
+      "sources": 1,
       "answer": true
     },
     {
-      "id": "oo-foundations",
+      "id": "sd-jackson",
       "images": 0,
       "overflow": false,
       "svg": 1,
-      "tables": 1,
-      "sources": 2,
+      "tables": 0,
+      "sources": 1,
       "answer": true
     },
     {
-      "id": "uml-map",
+      "id": "sd-db-data",
       "images": 0,
       "overflow": false,
       "svg": 1,
       "tables": 1,
       "sources": 1,
+      "answer": true
+    },
+    {
+      "id": "sd-interface-ui",
+      "images": 0,
+      "overflow": false,
+      "svg": 1,
+      "tables": 1,
+      "sources": 1,
+      "answer": true
+    },
+    {
+      "id": "sd-flowchart",
+      "images": 0,
+      "overflow": false,
+      "svg": 2,
+      "tables": 1,
+      "sources": 2,
+      "answer": true
+    },
+    {
+      "id": "sd-ns-diagram",
+      "images": 0,
+      "overflow": false,
+      "svg": 1,
+      "tables": 1,
+      "sources": 2,
+      "answer": true
+    },
+    {
+      "id": "sd-pad-pdl",
+      "images": 0,
+      "overflow": false,
+      "svg": 1,
+      "tables": 0,
+      "sources": 2,
+      "answer": true
+    },
+    {
+      "id": "sd-three-convert",
+      "images": 0,
+      "overflow": false,
+      "svg": 3,
+      "tables": 2,
+      "sources": 2,
+      "answer": true
+    },
+    {
+      "id": "oo-concepts",
+      "images": 0,
+      "overflow": false,
+      "svg": 1,
+      "tables": 1,
+      "sources": 2,
+      "answer": true
+    },
+    {
+      "id": "uml-overview",
+      "images": 0,
+      "overflow": false,
+      "svg": 1,
+      "tables": 1,
+      "sources": 2,
       "answer": true
     },
     {
@@ -272,286 +401,61 @@
       "answer": true
     },
     {
-      "id": "uml-class",
-      "images": 0,
-      "overflow": false,
-      "svg": 2,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "uml-object",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 1,
-      "answer": true
-    },
-    {
-      "id": "uml-sequence",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 1,
-      "answer": true
-    },
-    {
-      "id": "uml-activity",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 1,
-      "answer": true
-    },
-    {
-      "id": "uml-state",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 1,
-      "answer": true
-    },
-    {
-      "id": "uml-modules",
+      "id": "uml-class-object",
       "images": 0,
       "overflow": false,
       "svg": 3,
-      "tables": 1,
-      "sources": 1,
-      "answer": true
-    },
-    {
-      "id": "uml-advanced-structure",
-      "images": 0,
-      "overflow": false,
-      "svg": 2,
-      "tables": 1,
-      "sources": 1,
-      "answer": true
-    },
-    {
-      "id": "uml-advanced-interaction",
-      "images": 0,
-      "overflow": false,
-      "svg": 3,
-      "tables": 1,
-      "sources": 1,
-      "answer": true
-    },
-    {
-      "id": "design-levels",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "modularity",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "cohesion-coupling",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
       "tables": 2,
       "sources": 2,
       "answer": true
     },
     {
-      "id": "structured-design",
+      "id": "uml-dynamic",
       "images": 0,
       "overflow": false,
       "svg": 4,
       "tables": 1,
-      "sources": 2,
+      "sources": 1,
       "answer": true
     },
     {
-      "id": "architecture-styles",
-      "images": 0,
-      "overflow": false,
-      "svg": 3,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "quality-architecture",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "solid",
+      "id": "uml-physical",
       "images": 0,
       "overflow": false,
       "svg": 2,
       "tables": 1,
-      "sources": 2,
+      "sources": 1,
       "answer": true
     },
     {
-      "id": "design-patterns",
-      "images": 0,
-      "overflow": false,
-      "svg": 3,
-      "tables": 2,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "data-interface-design",
+      "id": "impl-languages",
       "images": 0,
       "overflow": false,
       "svg": 1,
       "tables": 1,
-      "sources": 2,
+      "sources": 1,
       "answer": true
     },
     {
-      "id": "jackson-design",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 0,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "algorithm-example",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 2,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "flowchart",
+      "id": "impl-style",
       "images": 0,
       "overflow": false,
       "svg": 1,
       "tables": 1,
-      "sources": 2,
+      "sources": 1,
       "answer": true
     },
     {
-      "id": "ns-diagram",
-      "images": 0,
-      "overflow": false,
-      "svg": 2,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "pad-pdl",
+      "id": "impl-oo-reuse-quality",
       "images": 0,
       "overflow": false,
       "svg": 1,
       "tables": 1,
-      "sources": 2,
+      "sources": 1,
       "answer": true
     },
     {
-      "id": "formal-contracts",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "construction",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "review-refactor",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "interface-usability",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "quality-model",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "reliability",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "verification-validation",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "test-process",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "blackbox-equivalence",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "rule-combinations",
+      "id": "test-basics-models",
       "images": 0,
       "overflow": false,
       "svg": 2,
@@ -560,7 +464,7 @@
       "answer": true
     },
     {
-      "id": "scenario-state-tests",
+      "id": "test-cases-methods",
       "images": 0,
       "overflow": false,
       "svg": 1,
@@ -569,61 +473,7 @@
       "answer": true
     },
     {
-      "id": "whitebox-cfg",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "coverage-criteria",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "defects-automation",
-      "images": 0,
-      "overflow": false,
-      "svg": 2,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "wbs",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "estimation",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "function-points",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "cocomo",
+      "id": "test-blackbox-eq",
       "images": 0,
       "overflow": false,
       "svg": 1,
@@ -632,271 +482,89 @@
       "answer": true
     },
     {
-      "id": "network-critical",
+      "id": "test-blackbox-bv-other",
+      "images": 0,
+      "overflow": false,
+      "svg": 3,
+      "tables": 1,
+      "sources": 2,
+      "answer": true
+    },
+    {
+      "id": "test-whitebox-static",
+      "images": 0,
+      "overflow": false,
+      "svg": 1,
+      "tables": 1,
+      "sources": 1,
+      "answer": true
+    },
+    {
+      "id": "test-whitebox-coverage",
       "images": 0,
       "overflow": false,
       "svg": 2,
-      "tables": 3,
+      "tables": 2,
       "sources": 2,
       "answer": true
     },
     {
-      "id": "gantt-pert",
+      "id": "test-whitebox-path",
       "images": 0,
       "overflow": false,
-      "svg": 1,
-      "tables": 1,
+      "svg": 3,
+      "tables": 2,
       "sources": 2,
       "answer": true
     },
     {
-      "id": "risk",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "earned-value",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "team-control",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "configuration",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "change-control",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 0,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "version-control",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "ci-cd",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "release-operations",
+      "id": "test-stages",
       "images": 0,
       "overflow": false,
       "svg": 2,
       "tables": 1,
-      "sources": 2,
+      "sources": 1,
       "answer": true
     },
     {
-      "id": "maintenance-types",
+      "id": "test-oo-auto-debug",
       "images": 0,
       "overflow": false,
       "svg": 1,
       "tables": 1,
-      "sources": 2,
+      "sources": 1,
       "answer": true
     },
     {
-      "id": "reengineering",
+      "id": "maint-process-types",
+      "images": 0,
+      "overflow": false,
+      "svg": 2,
+      "tables": 1,
+      "sources": 1,
+      "answer": true
+    },
+    {
+      "id": "maint-side-ops-reeng",
       "images": 0,
       "overflow": false,
       "svg": 1,
       "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "reuse-components",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
-      "answer": true
-    },
-    {
-      "id": "security-privacy",
-      "images": 0,
-      "overflow": false,
-      "svg": 1,
-      "tables": 1,
-      "sources": 2,
+      "sources": 1,
       "answer": true
     }
   ],
-  "geometryOutside": [],
-  "possibleTextCollisions": [],
-  "interactions": [
-    "搜索与定位",
-    "图表筛选",
-    "SVG放大",
-    "答案展开",
-    "进度保存",
-    "存储禁用降级",
-    "DFD层次",
-    "需求追踪",
-    "排序边界",
-    "COCOMO非法输入",
-    "关键路径切换与多关键路径",
-    "Archify本地嵌入",
-    "打印PDF",
-    "复制后file://打开"
-  ],
-  "portablePath": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\se-independent-MH2J0m",
-  "visualReview": "截图已生成；人工审阅另见验证说明，不以自动检查替代。",
   "postReviewChecks": {
     "status": "passed",
-    "date": "2026-11-19T14:34:27.728Z",
-    "sections": [
-      {
-        "id": "engineering",
-        "images": 0,
-        "overflow": false,
-        "svg": 1,
-        "tables": 1,
-        "sources": 2,
-        "answer": true
-      },
-      {
-        "id": "case-contract",
-        "images": 0,
-        "overflow": false,
-        "svg": 1,
-        "tables": 1,
-        "sources": 2,
-        "answer": true
-      },
-      {
-        "id": "er-model",
-        "images": 0,
-        "overflow": false,
-        "svg": 2,
-        "tables": 1,
-        "sources": 2,
-        "answer": true
-      },
-      {
-        "id": "cocomo",
-        "images": 0,
-        "overflow": false,
-        "svg": 1,
-        "tables": 3,
-        "sources": 2,
-        "answer": true
-      },
-      {
-        "id": "gantt-pert",
-        "images": 0,
-        "overflow": false,
-        "svg": 1,
-        "tables": 1,
-        "sources": 2,
-        "answer": true
-      },
-      {
-        "id": "network-critical",
-        "images": 0,
-        "overflow": false,
-        "svg": 2,
-        "tables": 3,
-        "sources": 2,
-        "answer": true
-      },
-      {
-        "id": "interface-usability",
-        "images": 0,
-        "overflow": false,
-        "svg": 1,
-        "tables": 1,
-        "sources": 2,
-        "answer": true
-      }
-    ],
-    "figures": [
-      {
-        "id": "gantt",
-        "outside": []
-      },
-      {
-        "id": "aon-network",
-        "outside": []
-      },
-      {
-        "id": "ui-wireframe",
-        "outside": []
-      },
-      {
-        "id": "er-crow",
-        "outside": []
-      },
-      {
-        "id": "dfd-context",
-        "outside": []
-      }
-    ],
-    "sourceLinks": [
-      "sources/%E6%95%99%E6%9D%90+%E8%AF%BE%E4%BB%B6/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%AF%BC%E8%AE%BA%20%E7%AC%AC6%E7%89%88%20%E7%94%B5%E5%AD%90%E6%95%99%E6%9D%90.pdf",
-      "sources/%E6%95%99%E6%9D%90+%E8%AF%BE%E4%BB%B6/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%AF%BC%E8%AE%BA%EF%BC%88%E7%AC%AC%E5%85%AD%E7%89%88%EF%BC%89%E8%AF%BE%E4%BB%B6--%E6%95%99%E6%9D%90%E9%85%8D%E5%A5%97.ppt",
-      "sources/%E5%AE%9E%E9%AA%8C%E4%BA%94/%E5%AE%9E%E9%AA%8C%E4%BA%94%20%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1.docx",
-      "sources/%E6%95%99%E6%9D%90+%E8%AF%BE%E4%BB%B6/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%AF%BC%E8%AE%BA%EF%BC%88%E7%AC%AC%E5%85%AD%E7%89%88%EF%BC%89%E8%AF%BE%E4%BB%B6--%E6%95%99%E6%9D%90%E9%85%8D%E5%A5%97.ppt",
-      "sources/%E5%AE%9E%E9%AA%8C%E4%B8%80/%E5%AE%9E%E9%AA%8C%E4%B8%80%20Visio%E7%9A%84%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8.doc",
-      "sources/%E5%AE%9E%E9%AA%8C%E4%B8%80/%E5%AE%9E%E9%AA%8C%E4%B8%80%20Visio%E7%9A%84%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8.vsdx",
-      "sources/%E5%AE%9E%E9%AA%8C%E4%BA%94/Nassi-Schneiderman.VSS",
-      "sources/%E5%AE%9E%E9%AA%8C%E4%BA%94/PAD%E6%B5%81%E7%A8%8B%E5%9B%BE.vss",
-      "sources/%E5%AE%9E%E9%AA%8C%E4%BA%94/%E5%9B%BE3-5%20%E4%BC%AA%E7%A0%81%E7%A8%8B%E5%BA%8F%E6%B5%81%E7%A8%8B%E5%9B%BE.vsdx",
-      "sources/%E5%AE%9E%E9%AA%8C%E4%BA%94/%E5%9B%BE3-6%20%E4%BC%AA%E7%A0%81%E7%9B%92%E5%9B%BE.vsdx",
-      "sources/%E5%AE%9E%E9%AA%8C%E4%BA%94/%E5%9B%BE3-7%20%E4%BB%8E%E5%A4%A7%E5%88%B0%E5%B0%8F%E5%8A%9F%E8%83%BDN-S%E5%9B%BE.vsdx",
-      "sources/%E5%AE%9E%E9%AA%8C%E4%BA%94/%E5%9B%BE3-8%20%E4%BB%8E%E5%A4%A7%E5%88%B0%E5%B0%8F%E5%8A%9F%E8%83%BDPAD%E5%9B%BE.vsdx",
-      "sources/%E5%AE%9E%E9%AA%8C%E4%BA%94/%E5%9B%BE3-9%20%E7%99%BB%E5%BD%95%E6%A8%A1%E5%9D%97%E7%A8%8B%E5%BA%8F%E6%B5%81%E7%A8%8B%E5%9B%BE.vsdx",
-      "sources/%E5%AE%9E%E9%AA%8C%E4%BA%94/%E5%AE%9E%E9%AA%8C%E4%BA%94%20%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1.doc",
-      "sources/%E5%AE%9E%E9%AA%8C%E4%BA%94/%E5%AE%9E%E9%AA%8C%E4%BA%94%20%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1.docx",
-      "sources/%E5%AE%9E%E9%AA%8C%E5%9B%9B/%E5%AE%9E%E9%AA%8C%E5%9B%9B%20%E9%9C%80%E6%B1%82%E5%88%86%E6%9E%902.docx",
-      "sources/%E5%AE%9E%E9%AA%8C%E5%9B%9B/%E5%AE%9E%E9%AA%8C%E5%9B%9B%20%E9%9C%80%E6%B1%82%E5%88%86%E6%9E%90%EF%BC%882%EF%BC%89.vsdx",
-      "sources/%E6%95%99%E6%9D%90+%E8%AF%BE%E4%BB%B6/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%AF%BC%E8%AE%BA%20%E7%AC%AC6%E7%89%88%20%E7%94%B5%E5%AD%90%E6%95%99%E6%9D%90.pdf",
-      "sources/%E6%95%99%E6%9D%90+%E8%AF%BE%E4%BB%B6/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%AF%BC%E8%AE%BA%EF%BC%88%E7%AC%AC%E5%85%AD%E7%89%88%EF%BC%89%E8%AF%BE%E4%BB%B6--%E6%95%99%E6%9D%90%E9%85%8D%E5%A5%97.ppt",
-      "audit/逐项复算.json",
-      "audit/模型一致性.json",
-      "audit/知识覆盖清单.csv",
-      "audit/图表清单.csv",
-      "audit/浏览器验证.json",
-      "使用说明.md",
-      "ARCHIFY_VERSION.txt"
+    "date": "2026-12-28T14:06:03.236Z",
+    "sourceLinksCount": 18,
+    "printSectionsCount": 60,
+    "archifyMaps": [
+      "sa-sd",
+      "three-diagrams",
+      "testing-map"
     ],
     "errors": []
   },
-  "courseDataSHA256": "14ca159abda8ce6391bc06bd64344b64659de645bc0462c4d3388e7a30c077d0"
+  "courseDataSHA256": "ea24fb4893d4b981f7971221d5840a360a5652e33915ecae898dbd5d351022ad"
 }

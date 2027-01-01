@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "explainer",
+  "quality": "showcase",
+  "specification": {
+    "path": "C:\\Users\\Lenovo\\Desktop\\workspaces\\Programs\\archify\\软件工程\\maps\\three-diagrams.archify.md",
+    "sha256": "adf5ee4d6466b2c043ce8fe6fbbd162cc700c341be3540ee24573562610552f6",
+    "bytes": 2014
+  },
+  "artifact": {
+    "path": "C:\\Users\\Lenovo\\Desktop\\workspaces\\Programs\\archify\\软件工程\\maps\\three-diagrams.html",
+    "sha256": "f67fa01fba701f402f6d55e40589ba60ed433d405aba501281b7d910644c18c9",
+    "bytes": 517880
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "not-run"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "C:\\Users\\Lenovo\\Desktop\\workspaces\\Programs\\archify\\软件工程\\maps\\three-diagrams.finalize.json",
+    "summaryReceipt": "C:\\Users\\Lenovo\\Desktop\\workspaces\\Programs\\archify\\软件工程\\maps\\three-diagrams.finalize-summary.json"
+  },
+  "visualReview": "not-requested",
+  "durationMs": 9786,
+  "browserCheck": {
+    "requested": false,
+    "ran": false
+  }
+}
